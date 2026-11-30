@@ -1,19 +1,19 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-27T10:30:04Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T10:32:27Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 47 (FIRE 20, ABSTAIN 27) over 17 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 27, SEALED 47, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 6, SKIP_REPEAT_90D 4; coverage gaps 1.
+Sets 48 (FIRE 20, ABSTAIN 28) over 18 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 27, SEALED 48, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 6, SKIP_REPEAT_90D 4; coverage gaps 1.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
-| FIRE | 0 | 0 | n/a | n/a | n/a | n/a |
-| ABSTAIN | 0 | 0 | n/a | n/a | n/a | n/a |
+| FIRE | 1 | 1 | -1.57% | +5.62% | n/a | n/a |
+| ABSTAIN | 1 | 1 | +7.16% | +4.61% | n/a | n/a |
 
 Primaries (`research/CATALYST_REGISTER_v1/prereg_2.json`), looks at [60, 120, 240, 480, 960, 1920] FIRE pairs, t at least [3.75, 3.0, 3.0, 3.0, 3.0, 3.0]:
 - MEAN (plan net minus twins' mean): **accumulating (no look reached)**
-- WIN_RATE (plan beats twins' median): 0 of 0 (n/a), t n/a: **accumulating (no look reached)**
+- WIN_RATE (plan beats twins' median): 1 of 1 (100.0%), t n/a: **accumulating (no look reached)**
 
 ## IDX_INDEX (descriptive)
 
@@ -24,34 +24,34 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 82 over 17 signal sessions; events seen: SEALED 82, SKIP_REPEAT_90D 68, SKIP_NO_TICKER 83, SKIP_NOT_IN_UNIVERSE 50, SKIP_NOT_OPERATING 1; coverage gaps 1.
-- MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
-- WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
+Sets 84 over 18 signal sessions; events seen: SEALED 84, SKIP_REPEAT_90D 71, SKIP_NO_TICKER 84, SKIP_NOT_IN_UNIVERSE 50, SKIP_NOT_OPERATING 1; coverage gaps 1.
+- MEAN (signed edge over the twins) +1.67% over 1 pairs: **accumulating (no look reached)**
+- WIN_RATE 1 of 1 (100.0%): **accumulating (no look reached)**
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
-Sets 312 over 15 signal sessions; events seen: SEALED 312, SKIP_NOT_IN_UNIVERSE 11, SKIP_NOT_PURCHASE 10665, SKIP_LATE 41, SKIP_NO_TICKER 5, SKIP_NOT_OPERATING 13, SKIP_REPEAT_90D 147; coverage gaps 1.
+Sets 319 over 16 signal sessions; events seen: SEALED 319, SKIP_NOT_IN_UNIVERSE 11, SKIP_NOT_PURCHASE 10905, SKIP_LATE 41, SKIP_NO_TICKER 5, SKIP_NOT_OPERATING 13, SKIP_REPEAT_90D 150; coverage gaps 1.
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
-Sets 312 over 15 signal sessions; events seen: SEALED 312; coverage gaps 0.
+Sets 319 over 16 signal sessions; events seen: SEALED 319; coverage gaps 0.
 Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 142, FIRE 170
+- Classes: ABSTAIN 146, FIRE 173
 - Descriptive H20_FIRE: n/a over 0 pairs
 - Descriptive H20_ABSTAIN: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 45 over 16 signal sessions; events seen: SEALED 45; coverage gaps 0.
+Sets 46 over 17 signal sessions; events seen: SEALED 46; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 23, FIRE 22
+- Classes: ABSTAIN 24, FIRE 22
 - Descriptive H20_ABSTAIN: n/a over 0 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -59,25 +59,25 @@ Decision sample: FIRE sets, window H20, 0 distinct entry week(s).
 ## DOCUMENT_CLASS (pooled, pre-registered; `KOD-CATALYST-REGISTER-v1-PREREG-3-DOCUMENT-CLASS`)
 
 Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paired excess signed by direction; window H20, FIRE sets.
-- MEAN (signed edge over the twins) n/a over 0 pairs in 0 sessions: **accumulating (no look reached)**
-- Win rate (descriptive, never a primary): none yet
-- By family: SEC13D 0 (n/a), DILUTION_8K 0 (n/a), FORM4 0 (n/a)
-- By price band: close_ge_20 0 (n/a), close_lt_20 0 (n/a), close_unknown 0 (n/a)
+- MEAN (signed edge over the twins) +3.65% over 2 pairs in 1 sessions: **accumulating (no look reached)**
+- Win rate (descriptive, never a primary): 2 of 2 (100.0%)
+- By family: SEC13D 1 (+5.62%), DILUTION_8K 1 (+1.67%), FORM4 0 (n/a)
+- By price band: close_ge_20 2 (+3.65%), close_lt_20 0 (n/a), close_unknown 0 (n/a)
 
 ## Calibration
 
 | Family | Statement | n | Realised | Mean prior | Twins | Brier | Brier at 0.5 |
 |---|---|---|---|---|---|---|---|
-| SEC13D | GAIN0_20 | 0 | | | | | |
-| SEC13D | BEATS_TWINS_20 | 0 | | | | | |
-| SEC13D | FADE10_20 | 0 | | | | | |
-| SEC13D | RUN30_20 | 0 | | | | | |
+| SEC13D | GAIN0_20 | 2 | 0.50 | 0.55 | 0.50 | 0.253 | 0.250 |
+| SEC13D | BEATS_TWINS_20 | 2 | 1.00 | 0.50 | n/a | 0.250 | 0.250 |
+| SEC13D | FADE10_20 | 2 | 0.00 | 0.50 | 0.20 | 0.250 | 0.250 |
+| SEC13D | RUN30_20 | 2 | 0.00 | 0.50 | 0.10 | 0.250 | 0.250 |
 | IDX_INDEX | WITH_FLOW_RUNUP | 14 | 0.64 | 0.50 | n/a | 0.250 | 0.250 |
 | IDX_INDEX | REVERSAL_POST20 | 14 | 0.79 | 0.50 | n/a | 0.250 | 0.250 |
-| DILUTION_8K | LOSES_TO_TWINS_20 | 0 | | | | | |
-| DILUTION_8K | GAIN0_20 | 0 | | | | | |
-| DILUTION_8K | FADE10_20 | 0 | | | | | |
-| DILUTION_8K | RUN30_20 | 0 | | | | | |
+| DILUTION_8K | LOSES_TO_TWINS_20 | 1 | 1.00 | 0.55 | n/a | 0.202 | 0.250 |
+| DILUTION_8K | GAIN0_20 | 1 | 0.00 | 0.50 | 0.60 | 0.250 | 0.250 |
+| DILUTION_8K | FADE10_20 | 1 | 0.00 | 0.50 | 0.20 | 0.250 | 0.250 |
+| DILUTION_8K | RUN30_20 | 1 | 0.00 | 0.50 | 0.00 | 0.250 | 0.250 |
 | FORM4 | BEATS_TWINS_20 | 0 | | | | | |
 | FORM4 | GAIN0_20 | 0 | | | | | |
 | FORM4 | FADE10_20 | 0 | | | | | |
@@ -99,112 +99,112 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## DILUTION_RECENT tags on Speculation Register sets
 
-391 tags: 94 true, 1 unknown.
+423 tags: 100 true, 1 unknown.
 
 ## Latest sets
 
-### FORM4_SHARP NANO (Forge Nano Holdings, Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0000950142-26-003161`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 3.97 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0000950142-26-003161` by Smith Shane (Pres. of Forge Battery, Inc.); purchases USD 250,647; top executive no; holding up n/a.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 2; routine owners 0 of 1; parent CAT-FORM4-0000950142-26-003161.
-Twins (band+liq+mom+dd): VYGR 1.78, SEV 1.5, FISN 2.83, PRQR 1.235, AVIR 3.88, AIRG 3.56, GCTS 1.22, LUCK 3.84, DTI 1.66, XNET 3.075, MGNX 2.36, NEPH 2.83, CVM 1.57, BBDO 2.21, GANX 1.1, SEAT 2.06, WHWK 3.15, ATYR 4.77, OSTX 1.12, WRAP 1.13.
+### DILUTION_8K GURE - event `0001493152-26-054508`, accepted 2026-11-27T16:45:12-05:00, sealed 2026-11-27T23:04:38Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-DILUTION_8K-0001493152-26-054508`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 2.7 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): OKYO 1.35, TXMD 1.79, MGIH 1.17, ISPR 1.27, LND 3.15.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 IESC (IES Holdings, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001048268-26-000191`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 178.64 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001048268-26-000191` (1 filing(s)) by Gendell David B. (director).
+Coverage **FIRE**; purchases USD 653,000, owners 1, top executive no, lag 3 days.
+Twins (band+liq+mom+dd): MSTR 81.62, GRAL 106.54, RDDT 93.83, NTNX 46.5, TWST 109.88.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 WRD (WeRide Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001104659-26-132349`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 3.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001104659-26-132349` (1 filing(s)) by Han Tony Xu (Chairman and CEO).
+Coverage **FIRE**; purchases USD 593,912, owners 1, top executive yes, lag 3 days.
+Twins (band+liq+mom+dd): RILY 2.96, SPCE 1.14, DDD 1.5, IAUX 1.17, CRBP 3.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 GLBS (GLOBUS MARITIME LTD) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001104659-26-132362`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 2.66 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001104659-26-132362` (1 filing(s)) by Feidakis Georgios (director).
+Coverage **FIRE**; purchases USD 220,500, owners 1, top executive no, lag 3 days.
+Twins (band+liq+mom+dd): CEPL 2.59, MGNX 2.35, ARMP 3.06, COYA 3.61, IKT 1.65.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 BETA (BETA Technologies, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001193125-26-480448`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 17.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001193125-26-480448` (1 filing(s)) by Stone Michael Robert (director).
+Coverage **FIRE**; purchases USD 1,601,932, owners 1, top executive no, lag 0 days.
+Twins (band+liq+mom+dd): NNE 9.54, WOLF 18.63, CMPS 9.57, GRPN 10.88, INIO 13.02.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 QTRX (Quanterix Corp) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001207928-26-000012`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 1.875 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001207928-26-000012` (1 filing(s)) by DONNELLY WILLIAM P (director).
+Coverage **FIRE**; purchases USD 542,500, owners 1, top executive no, lag 3 days.
+Twins (band+liq+mom+dd): NUCL 2.65, RCT 1.49, CNTN 1.29, LICN 1.01, KGEI 4.33.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 THFF (FIRST FINANCIAL CORP /IN/) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001300058-26-000002`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 74.13 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001300058-26-000002` (1 filing(s)) by Brighton William Curtis (director).
+Coverage **FIRE**; purchases USD 73,239, owners 1, top executive no, lag 2 days.
+Twins (band+liq+mom+dd): QCRH 98.68, SRCE 87.01, KFRC 56.01, STAA 24.68, WABC 58.5.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4 CCG (Cheche Group Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4-0001493152-26-054493`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 11.2 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
+Form 4 `0001493152-26-054493` (1 filing(s)) by Zhang Lei (Chief Executive Officer).
+Coverage **FIRE**; purchases USD 1,243,200, owners 1, top executive yes, lag 2 days.
+Twins (band+liq+mom+dd): COE 11.5, ATRA 8.52, MDRR 10.48, MFI 8.575, ASPS 5.58.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### FORM4_SHARP IESC (IES Holdings, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001048268-26-000191`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 178.64 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001048268-26-000191` by Gendell David B. (director); purchases USD 653,000; top executive no; holding up +33.3%.
+Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 1; routine owners 0 of 1; parent CAT-FORM4-0001048268-26-000191.
+Twins (band+liq+mom+dd): MSTR 81.62, GRAL 106.54, RDDT 93.83, NTNX 46.5, TWST 109.88, LRCX 192.69, LITE 514.63, P 101.46, KLAC 140.86, TEAM 145.95, PRIM 58.02, KRMN 30.91, HOOD 67.92, AMAT 322.04, AXON 363.48, MTSI 209.55, GLW 105.08, DOCN 73.48, ORCL 107.13, MP 35.81.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP NOVT (NOVANTA INC) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001076930-26-000090`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 109.53 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001076930-26-000090` by Wilson Frank Anders (director); purchases USD 52,200; top executive no; holding up n/a.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001076930-26-000090.
-Twins (band+liq+mom+dd): NBR 73.31, HRI 136.64, DGII 53.3, ALGM 27.13, IDCC 254.475, GEF 68.26, UVV 32.55, PNTG 34.77, DFTX 31.09, AGIO 31.5, NUTX 165.95, LOPE 114.59, MUR 32.56, LIFE 32.56, BLLN 94.15, POWI 41.4, ECO 81.59, LMND 37.99, CRC 44.66, NE 37.97.
+### FORM4_SHARP WRD (WeRide Inc.) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001104659-26-132349`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 3.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001104659-26-132349` by Han Tony Xu (Chairman and CEO); purchases USD 593,912; top executive yes; holding up +121.2%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001104659-26-132349.
+Twins (band+liq+mom+dd): RILY 2.96, SPCE 1.14, DDD 1.5, IAUX 1.17, CRBP 3, NB 2.39, AIOT 1.99, MNTN 4.99, HSLV 3.51, LZ 4.8, RLMD 2.83, GSM 2.47, TOYO 3.62, DUOT 2.775, TLRY 1.9, SLDP 1.43, USDE 4, FWDI 3.56, LTRX 3.65, TBLA 2.01.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP TMC (TMC the metals Co Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-131894`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 1.94 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-131894` by Karkar Andrei (director), ERAS Capital LLC (officer); purchases USD 805,000; top executive no; holding up +0.8%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 2; parent CAT-FORM4-0001104659-26-131894.
-Twins (band+liq+mom+dd): GDRX 2.38, BYND 4.45, TMQ 1.4, UROY 2.27, HYLN 1.97, SGML 3.98, ABR 1.26, XTND 1.39, XGN 3.97, LAES 1.07, SERV 2.29, DC 3.61, AIOT 1.99, DDD 1.4, BNC 3.04, VRRM 1.77, WVE 3.04, DFDV 2.245, MITT 4.22, LAR 3.33.
+### FORM4_SHARP GLBS (GLOBUS MARITIME LTD) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001104659-26-132362`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 2.66 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001104659-26-132362` by Feidakis Georgios (director); purchases USD 220,500; top executive no; holding up +1.4%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001104659-26-132362.
+Twins (band+liq+mom+dd): CEPL 2.59, MGNX 2.35, ARMP 3.06, COYA 3.61, IKT 1.65, LODE 1.42, LUCK 3.92, ELTX 1.6, ATLX 1.59, IXHL 2.55, SEV 1.53, NTHI 3.03, GANX 1.035, RGP 2.76, XNET 3.24, CSHR 4.1, EQ 1.27, EDSA 2.34, CVM 1.38, WRAP 1.14.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP PATK (PATRICK INDUSTRIES INC) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001189422-26-000034`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 85.49 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001189422-26-000034` by WELCH M SCOTT (director); purchases USD 432,941; top executive no; holding up +3.3%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 2; routine owners 0 of 1; parent CAT-FORM4-0001189422-26-000034.
-Twins (band+liq+mom+dd): SBRA 21.16, SIBN 24.79, FTDR 93.87, ITRI 100.81, EPR 60.5, VNT 45.51, COGT 36.08, HASI 37.61, THO 79.32, ULS 77.02, PRM 29.02, SKWD 64.73, GIB 83.46, TEX 59.01, LEVI 24.49, ADUS 122.53, LZB 30.24, WWW 25.34, BIRK 35.73, AXTA 36.06.
+### FORM4_SHARP BETA (BETA Technologies, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001193125-26-480448`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 17.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001193125-26-480448` by Stone Michael Robert (director); purchases USD 1,601,932; top executive no; holding up +5.6%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-480448.
+Twins (band+liq+mom+dd): NNE 9.54, WOLF 18.63, CMPS 9.57, GRPN 10.88, INIO 13.02, SMMT 10.63, BKV 17.54, VOYG 19.42, XE 8.31, BFLY 5.79, RSI 11.72, SNDX 10.03, SSL 12, EROC 5.37, MUX 9.93, UMAC 9.57, ALM 7.34, WYFI 6.58, SRPT 14.91, UUUU 5.71.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP ADV (Advantage Solutions Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-478513`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 27.85 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-478513` by PEACOCK DAVID A (Chief Executive Officer); purchases USD 50,000; top executive yes; holding up +0.9%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-478513.
-Twins (band+liq+mom+dd): BSAC 30.83, WS 36.75, ITIC 266.39, FTK 23.88, NGS 28.2, ODC 69.26, AD 28.2, XRN 27.38, TCBX 37.52, USLM 104.68, BCH 36.67, BGSI 75.87, CSV 31.32, ZBIO 27.13, SAH 58.6, FOR 23.27, BWLP 22.67, DMC 25.05, KARO 60.12, CENTA 32.52.
+### FORM4_SHARP QTRX (Quanterix Corp) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001207928-26-000012`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 1.875 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001207928-26-000012` by DONNELLY WILLIAM P (director); purchases USD 542,500; top executive no; holding up +251.5%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001207928-26-000012.
+Twins (band+liq+mom+dd): NUCL 2.65, RCT 1.49, CNTN 1.29, LICN 1.01, KGEI 4.33, ELVA 3.8, VENU 1.08, NMAD 2.88, OWLT 3.11, SION 3.185, OSTX 1.06, TTGT 2.1, MOB 1.41, VATE 3.78, TLSI 2.28, CABO 2.07, NKLR 1.98, KULR 1.41, ARAI 1.72, PRQR 1.23.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP ROAD (Construction Partners, Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-478515`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 72.12 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-478515` by Fleming Ned N III (director); purchases USD 180,331; top executive no; holding up n/a.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-478515.
-Twins (band+liq+mom+dd): FLNG 24.26, CE 45.44, WDS 20.21, ARQT 29.59, JOE 65.87, BOH 67.23, RHI 39.4, BCC 67.63, UGI 34.27, ESLT 662.03, PLSE 47.86, BPOP 146.79, SHOO 39.76, ZD 50.47, UNF 232.8, AX 87.05, TFPM 29.07, PJT 146.11, PLAB 25.03, BLTE 138.34.
+### FORM4_SHARP THFF (FIRST FINANCIAL CORP /IN/) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001300058-26-000002`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 74.13 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001300058-26-000002` by Brighton William Curtis (director); purchases USD 73,239; top executive no; holding up +4.2%.
+Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 1; parent CAT-FORM4-0001300058-26-000002.
+Twins (band+liq+mom+dd): QCRH 98.68, SRCE 87.01, KFRC 56.01, STAA 24.68, WABC 58.5, VEON 82.42, ALX 242.95, PLBC 61.97, VTOL 39.73, CCNE 33.92, WCCB 61.46, AMAL 48.52, OBK 51.93, VTMX 35.29, NBBK 21.55, IBCP 35.45, SMBC 67.91, CSR 56.78, MCBS 35.18, CBU 63.18.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
-### FORM4_SHARP AVD (AMERICAN VANGUARD CORP) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-478691`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 0.7825 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-478691` by Gottschalk Patrick E (director); purchases USD 98,098; top executive no; holding up +44.5%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-478691.
-Twins (band+liq+mom+dd): WHLR 0.4081, MIST 0.36, SDEV 0.4981, CRMN 0.9141, ANVS 0.8548, OPTT 0.1918, YMAT 0.8136, EU 0.5105, ECX 0.5849, PLRX 0.6321, LDI 0.4711, ZENA 0.4686, ASTI 0.7521, STEM 0.58, CDT 0.2192, MBOT 0.7539, SPRO 0.8441, CHRS 0.379, REKR 0.1806, BIVI 0.9021.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP CLW (Clearwater Paper Corp) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001414260-26-000006`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 16.76 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001414260-26-000006` by TOELDTE ALEXANDER (director); purchases USD 125,688; top executive no; holding up n/a.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001414260-26-000006.
-Twins (band+liq+mom+dd): PANL 8.34, FOSL 8.27, MNSO 10.46, TTI 6.07, TRTX 6.67, INNV 9.38, PTLO 6.17, AMCX 8.935, EVC 8.77, CMCO 18.49, OCS 8.47, VEL 15.93, OPRT 10.73, MRTN 11.675, SCZM 7.51, FRPH 18.59, CRVS 10.94, OPFI 6, OLMA 8.2, AEYE 12.36.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP EMPD (Empery Digital Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001683168-26-009142`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 2.19 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001683168-26-009142` by READ IAN C (director); purchases USD 535,110; top executive no; holding up n/a.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001683168-26-009142.
-Twins (band+liq+mom+dd): IMPP 3.93, GRDX 3.09, SRI 4.29, MIND 2.33, SRTS 2.08, ATOM 2.165, ZNTL 1.65, NXDT 3.34, NAGE 1.905, SCYX 2.56, DERM 3.45, METCB 2.79, BWEN 2.08, DAVA 1.15, GTBP 3.45, NRXS 4.82, SPAI 2.23, SUJA 4.85, SLE 4.01, FAC 3.63.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP GRWG (GrowGeneration Corp.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001725239-26-000006`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 1.02 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001725239-26-000006` by Lampert Darren (CEO); purchases USD 99,013; top executive yes; holding up +5.4%.
-Coverage **ABSTAIN** (ROUTINE); dilution filings 0; routine owners 1 of 1; parent CAT-FORM4-0001725239-26-000006.
-Twins (band+liq+mom+dd): NKTX 1.12, NRXS 4.82, CNXU 1.55, TONX 2.26, RENT 1.89, AMPG 1.725, PROK 1.21, USIO 1.9, IMDX 2.265, GLOO 2.37, GFUZ 4.22, SMTK 1.02, DERM 3.45, INDO 2.04, TENX 1.35, IXHL 2.16, UPLD 1.53, MRDN 4.24, ARAI 1.485, LFMD 1.4.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP EXE (EXPAND ENERGY Corp) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001730935-26-000015`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 86.77 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001730935-26-000015` by Teunissen Marcel (EVP & CFO); purchases USD 81,560; top executive yes; holding up +9.0%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001730935-26-000015.
-Twins (band+liq+mom+dd): CHWY 20.47, RVMD 175.67, BAC 48.54, AVGO 300.86, HUBS 210.21, IVZ 28.1, APH 73.08, FRO 47.65, IT 184.8, AU 77.94, MGY 23.08, TENB 45.7, DTM 115.7, GFI 34.06, FANG 180.15, NWSA 26.08, URI 1015.72, OKE 86.45, VEEV 271.9, MOD 136.34.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP BFS (SAUL CENTERS, INC.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001804456-26-000004`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 28.45 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001804456-26-000004` by Pearson David Todd (President & COO); purchases USD 99,719; top executive yes; holding up +4.7%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001804456-26-000004.
-Twins (band+liq+mom+dd): BGSI 75.87, NBTX 29.15, USLM 104.68, MSBI 29.13, MLR 47.69, IMKTA 74.57, IIIN 26.7, BAR 35.19, FTK 23.88, EIG 45.84, CMP 22.1, VTOL 38.43, PBAM 80.14, REX 33.74, PLOW 37.62, FSBC 41.94, PKE 23.27, ZBIO 27.13, RIGL 44.63, CWCO 24.74.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP NRGV (Energy Vault Holdings, Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0001898769-26-000011`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 3.06 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001898769-26-000011` by Piconi Robert (Chief Executive Officer); purchases USD 60,750; top executive yes; holding up +0.2%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 1; parent CAT-FORM4-0001898769-26-000011.
-Twins (band+liq+mom+dd): DCH 4.2, INTR 4.01, VZLA 2.86, NUVB 4.31.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP KDK (Kodiak AI, Inc.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0002080471-26-000003`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 1.23 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0002080471-26-000003` by Burnette Donald L. (Chief Executive Officer); purchases USD 2,213,400; top executive yes; holding up +7.4%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 2; routine owners 0 of 1; parent CAT-FORM4-0002080471-26-000003.
-Twins (band+liq+mom+dd): ARTV 3.95, LENZ 2.99, CTMX 2.24, TOYO 3.41, AIV 1.46, SPRY 3.1, PSEC 1.43, CWH 4.41, INDI 1.56, RLMD 2.89, ACRS 3.735, RCKT 2.43.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP SHMD (SCHMID Group N.V.) - filed 2026-11-25, sealed 2026-11-26T10:36:34Z, cutoff 2026-11-27T14:15:00Z
-Set `CAT-FORM4_SHARP-0002125667-26-000005`, scan `SCAN-US-2026-11-25-G2_RET30`; signal close 1.89 on 2026-11-25; entry: the entry session's opening print (2026-11-27). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0002125667-26-000005` by Schuetz Arthur Josef Hermann (CFO Schmid Group N.V.); purchases USD 103,885,740,000; top executive yes; holding up +142.5%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0002125667-26-000005.
-Twins (band+liq+mom+dd): GYRE 4.14, PSNY 2.4, IMDX 2.265, CNXU 1.55, TTGT 2.08, PODC 1.77, BMM 2.47, IXHL 2.16, FRMM 2.35, HOVR 1.07, SSII 1.24, HURA 1.28, ALTI 1.31, OWLT 3.08, GSIT 2.605, AIXI 1.46, UPLD 1.53, GEOS 2.23, DFNS 1.21, CYAB 1.53.
+### FORM4_SHARP CCG (Cheche Group Inc.) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
+Set `CAT-FORM4_SHARP-0001493152-26-054493`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 11.2 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001493152-26-054493` by Zhang Lei (Chief Executive Officer); purchases USD 1,243,200; top executive yes; holding up n/a.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001493152-26-054493.
+Twins (band+liq+mom+dd): COE 11.5, ATRA 8.52, MDRR 10.48, MFI 8.575, ASPS 5.58, ONMD 5.72, AEMD 5.72, VHI 15.55, BNR 14.2, AERT 6.19, XLO 8, NSYS 10.99, TVGN 6.74, UG 7.18, MTC 5.35, PHOE 19.5.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
