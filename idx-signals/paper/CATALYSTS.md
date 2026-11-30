@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T23:07:25Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T23:09:07Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -9,7 +9,7 @@ Sets 52 (FIRE 22, ABSTAIN 30) over 19 signal sessions; events seen: SKIP_NOT_IN_
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
 | FIRE | 1 | 1 | -1.57% | +5.62% | n/a | n/a |
-| ABSTAIN | 1 | 1 | +7.16% | +4.61% | n/a | n/a |
+| ABSTAIN | 3 | 2 | -16.50% | -15.49% | -0.69 | 0.6931 |
 
 Primaries (`research/CATALYST_REGISTER_v1/prereg_2.json`), looks at [60, 120, 240, 480, 960, 1920] FIRE pairs, t at least [3.75, 3.0, 3.0, 3.0, 3.0, 3.0]:
 - MEAN (plan net minus twins' mean): **accumulating (no look reached)**
@@ -25,14 +25,14 @@ Sets 14 over 1 sessions.
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
 Sets 84 over 18 signal sessions; events seen: SEALED 84, SKIP_REPEAT_90D 75, SKIP_NO_TICKER 92, SKIP_NOT_IN_UNIVERSE 53, SKIP_NOT_OPERATING 1; coverage gaps 1.
-- MEAN (signed edge over the twins) +1.67% over 1 pairs: **accumulating (no look reached)**
-- WIN_RATE 1 of 1 (100.0%): **accumulating (no look reached)**
+- MEAN (signed edge over the twins) +10.90% over 4 pairs: **accumulating (no look reached)**
+- WIN_RATE 3 of 4 (75.0%): **accumulating (no look reached)**
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
 Sets 319 over 16 signal sessions; events seen: SEALED 319, SKIP_NOT_IN_UNIVERSE 11, SKIP_NOT_PURCHASE 10905, SKIP_LATE 41, SKIP_NO_TICKER 5, SKIP_NOT_OPERATING 13, SKIP_REPEAT_90D 150; coverage gaps 1.
-- MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
-- WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
+- MEAN (signed edge over the twins) -1.96% over 9 pairs: **accumulating (no look reached)**
+- WIN_RATE 3 of 9 (33.3%): **accumulating (no look reached)**
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
@@ -41,8 +41,8 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
 - Classes: ABSTAIN 146, FIRE 173
-- Descriptive H20_FIRE: n/a over 0 pairs
-- Descriptive H20_ABSTAIN: n/a over 0 pairs
+- Descriptive H20_FIRE: -5.15% over 4 pairs
+- Descriptive H20_ABSTAIN: +0.30% over 5 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
@@ -52,47 +52,47 @@ Decision sample: FIRE sets, window H20, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
 - Classes: ABSTAIN 26, FIRE 24
-- Descriptive H20_ABSTAIN: n/a over 0 pairs
+- Descriptive H20_ABSTAIN: -9.29% over 2 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
 
 ## DOCUMENT_CLASS (pooled, pre-registered; `KOD-CATALYST-REGISTER-v1-PREREG-3-DOCUMENT-CLASS`)
 
 Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paired excess signed by direction; window H20, FIRE sets.
-- MEAN (signed edge over the twins) +3.65% over 2 pairs in 1 sessions: **accumulating (no look reached)**
-- Win rate (descriptive, never a primary): 2 of 2 (100.0%)
-- By family: SEC13D 1 (+5.62%), DILUTION_8K 1 (+1.67%), FORM4 0 (n/a)
-- By price band: close_ge_20 2 (+3.65%), close_lt_20 0 (n/a), close_unknown 0 (n/a)
+- MEAN (signed edge over the twins) +2.26% over 14 pairs in 2 sessions: **accumulating (no look reached)**
+- Win rate (descriptive, never a primary): 7 of 14 (50.0%)
+- By family: SEC13D 1 (+5.62%), DILUTION_8K 4 (+10.90%), FORM4 9 (-1.96%)
+- By price band: close_ge_20 11 (-0.73%), close_lt_20 3 (+13.23%), close_unknown 0 (n/a)
 
 ## Calibration
 
 | Family | Statement | n | Realised | Mean prior | Twins | Brier | Brier at 0.5 |
 |---|---|---|---|---|---|---|---|
-| SEC13D | GAIN0_20 | 2 | 0.50 | 0.55 | 0.50 | 0.253 | 0.250 |
-| SEC13D | BEATS_TWINS_20 | 2 | 1.00 | 0.50 | n/a | 0.250 | 0.250 |
-| SEC13D | FADE10_20 | 2 | 0.00 | 0.50 | 0.20 | 0.250 | 0.250 |
-| SEC13D | RUN30_20 | 2 | 0.00 | 0.50 | 0.10 | 0.250 | 0.250 |
+| SEC13D | GAIN0_20 | 4 | 0.25 | 0.55 | 0.55 | 0.278 | 0.250 |
+| SEC13D | BEATS_TWINS_20 | 4 | 0.50 | 0.50 | n/a | 0.250 | 0.250 |
+| SEC13D | FADE10_20 | 4 | 0.50 | 0.50 | 0.25 | 0.250 | 0.250 |
+| SEC13D | RUN30_20 | 4 | 0.00 | 0.50 | 0.05 | 0.250 | 0.250 |
 | IDX_INDEX | WITH_FLOW_RUNUP | 14 | 0.64 | 0.50 | n/a | 0.250 | 0.250 |
 | IDX_INDEX | REVERSAL_POST20 | 14 | 0.79 | 0.50 | n/a | 0.250 | 0.250 |
-| DILUTION_8K | LOSES_TO_TWINS_20 | 1 | 1.00 | 0.55 | n/a | 0.202 | 0.250 |
-| DILUTION_8K | GAIN0_20 | 1 | 0.00 | 0.50 | 0.60 | 0.250 | 0.250 |
-| DILUTION_8K | FADE10_20 | 1 | 0.00 | 0.50 | 0.20 | 0.250 | 0.250 |
-| DILUTION_8K | RUN30_20 | 1 | 0.00 | 0.50 | 0.00 | 0.250 | 0.250 |
-| FORM4 | BEATS_TWINS_20 | 0 | | | | | |
-| FORM4 | GAIN0_20 | 0 | | | | | |
-| FORM4 | FADE10_20 | 0 | | | | | |
-| FORM4 | RUN30_20 | 0 | | | | | |
+| DILUTION_8K | LOSES_TO_TWINS_20 | 4 | 0.75 | 0.55 | n/a | 0.227 | 0.250 |
+| DILUTION_8K | GAIN0_20 | 4 | 0.00 | 0.50 | 0.35 | 0.250 | 0.250 |
+| DILUTION_8K | FADE10_20 | 4 | 0.50 | 0.50 | 0.50 | 0.250 | 0.250 |
+| DILUTION_8K | RUN30_20 | 4 | 0.00 | 0.50 | 0.05 | 0.250 | 0.250 |
+| FORM4 | BEATS_TWINS_20 | 9 | 0.33 | 0.50 | n/a | 0.250 | 0.250 |
+| FORM4 | GAIN0_20 | 9 | 0.22 | 0.50 | 0.51 | 0.250 | 0.250 |
+| FORM4 | FADE10_20 | 9 | 0.11 | 0.50 | 0.20 | 0.250 | 0.250 |
+| FORM4 | RUN30_20 | 9 | 0.00 | 0.50 | 0.02 | 0.250 | 0.250 |
 | FORM4_SHARP | BEATS_TWINS_60 | 0 | | | | | |
 | FORM4_SHARP | GAIN0_60 | 0 | | | | | |
-| FORM4_SHARP | BEATS_TWINS_20 | 0 | | | | | |
-| FORM4_SHARP | GAIN0_20 | 0 | | | | | |
-| FORM4_SHARP | FADE10_20 | 0 | | | | | |
-| FORM4_SHARP | RUN30_20 | 0 | | | | | |
-| FORM4_SHARP | MECH_SECOND_BUY_20 | 0 | | | | | |
-| SEC13D_V2 | GAIN0_20 | 0 | | | | | |
-| SEC13D_V2 | BEATS_TWINS_20 | 0 | | | | | |
-| SEC13D_V2 | FADE10_20 | 0 | | | | | |
-| SEC13D_V2 | RUN30_20 | 0 | | | | | |
+| FORM4_SHARP | BEATS_TWINS_20 | 9 | 0.33 | 0.50 | n/a | 0.250 | 0.250 |
+| FORM4_SHARP | GAIN0_20 | 9 | 0.22 | 0.50 | 0.45 | 0.250 | 0.250 |
+| FORM4_SHARP | FADE10_20 | 9 | 0.11 | 0.50 | 0.18 | 0.250 | 0.250 |
+| FORM4_SHARP | RUN30_20 | 9 | 0.00 | 0.50 | 0.01 | 0.250 | 0.250 |
+| FORM4_SHARP | MECH_SECOND_BUY_20 | 2 | 1.00 | 0.50 | n/a | 0.250 | 0.250 |
+| SEC13D_V2 | GAIN0_20 | 2 | 0.00 | 0.55 | 0.26 | 0.303 | 0.250 |
+| SEC13D_V2 | BEATS_TWINS_20 | 2 | 0.50 | 0.50 | n/a | 0.250 | 0.250 |
+| SEC13D_V2 | FADE10_20 | 2 | 1.00 | 0.50 | 0.60 | 0.250 | 0.250 |
+| SEC13D_V2 | RUN30_20 | 2 | 0.00 | 0.50 | 0.09 | 0.250 | 0.250 |
 | SEC13D_V2 | GAIN0_60 | 0 | | | | | |
 | SEC13D_V2 | BEATS_TWINS_60 | 0 | | | | | |
 | SEC13D_V2 | MECH_13DA_UP_60 | 0 | | | | | |
