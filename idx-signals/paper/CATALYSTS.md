@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T23:04:49Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T23:05:22Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 46 over 17 signal sessions; events seen: SEALED 46; coverage gaps 0.
+Sets 50 over 18 signal sessions; events seen: SEALED 50; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 24, FIRE 22
+- Classes: ABSTAIN 26, FIRE 24
 - Descriptive H20_ABSTAIN: n/a over 0 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -102,34 +102,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 423 tags: 100 true, 1 unknown.
 
 ## Latest sets
-
-### FORM4 BETA (BETA Technologies, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001193125-26-480448`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 17.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001193125-26-480448` (1 filing(s)) by Stone Michael Robert (director).
-Coverage **FIRE**; purchases USD 1,601,932, owners 1, top executive no, lag 0 days.
-Twins (band+liq+mom+dd): NNE 9.54, WOLF 18.63, CMPS 9.57, GRPN 10.88, INIO 13.02.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 QTRX (Quanterix Corp) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001207928-26-000012`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 1.875 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001207928-26-000012` (1 filing(s)) by DONNELLY WILLIAM P (director).
-Coverage **FIRE**; purchases USD 542,500, owners 1, top executive no, lag 3 days.
-Twins (band+liq+mom+dd): NUCL 2.65, RCT 1.49, CNTN 1.29, LICN 1.01, KGEI 4.33.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 THFF (FIRST FINANCIAL CORP /IN/) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001300058-26-000002`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 74.13 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001300058-26-000002` (1 filing(s)) by Brighton William Curtis (director).
-Coverage **FIRE**; purchases USD 73,239, owners 1, top executive no, lag 2 days.
-Twins (band+liq+mom+dd): QCRH 98.68, SRCE 87.01, KFRC 56.01, STAA 24.68, WABC 58.5.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 CCG (Cheche Group Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001493152-26-054493`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 11.2 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001493152-26-054493` (1 filing(s)) by Zhang Lei (Chief Executive Officer).
-Coverage **FIRE**; purchases USD 1,243,200, owners 1, top executive yes, lag 2 days.
-Twins (band+liq+mom+dd): COE 11.5, ATRA 8.52, MDRR 10.48, MFI 8.575, ASPS 5.58.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
 ### FORM4_SHARP IESC (IES Holdings, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:32:16Z, cutoff 2026-11-30T14:15:00Z
 Set `CAT-FORM4_SHARP-0001048268-26-000191`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 178.64 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
@@ -207,4 +179,32 @@ Filing `0000921895-26-003268` by McDonald Robert W. IV; Item 4 intent words: boa
 Coverage **ABSTAIN** (MICROCAP); pre-entry move +0.00%, market value USD 19.0M, dilution filings 0.
 Twins (band+liq+mom+dd): PNAQ 9.9, LSE 5.206, FMAC 10.16, SCAT 9.96, LBTYB 12.85.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D_V2 AIRS (Airsculpt Technologies, Inc.) - accepted 2026-11-30T16:03:20-05:00, sealed 2026-11-30T23:05:15Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D_V2-0000921895-26-003263`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 0.9187 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000921895-26-003263` by Rollins Aaron; cover page max 19.9% of class; strong intent: sale of the; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 67.9M from XBRL; parent CAT-SEC13D-0000921895-26-003263.
+Twins (band+liq+mom+dd): BDMD 0.1074, SURG 0.1048, RYDE 0.27, MIST 0.3998, ELPW 0.673, LASE 0.5633, EU 0.5527, YMAT 0.7003, WWR 0.3569, CGC 0.462, CRMN 0.7662, WETO 0.6101, CRBU 0.355, LX 0.512, BSEM 0.569, CHRS 0.457, THRY 0.8344, RC 0.5401, CENN 0.1011, XTIA 0.7501.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 AVZO (Avenzo Therapeutics, Inc.) - accepted 2026-11-30T16:13:13-05:00, sealed 2026-11-30T23:05:15Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D_V2-0001072613-26-000934`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 5.3 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001072613-26-000934` by SR ONE CAPITAL MANAGEMENT, LLC; cover page max 9.7% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (MICROCAP); market value USD 28.5M from XBRL; parent CAT-SEC13D-0001072613-26-000934.
+Twins (band+liq+mom+dd): PED 9.38, NREF 11.95, NOA 9, NSLR 5.26, SPCB 6.85, ACFN 14.66, ACR 8.3, MAAS 10.13, OCC 8.64, RVII 12.94, OESX 10.79, SAR 11.05, DMRC 6.02, BALY 9.12, PXS 5.03, BDSX 8.57, KZIA 5.32, TRAK 5.87, BWAY 9.62, FC 13.33.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 ALDX (Aldeyra Therapeutics, Inc.) - accepted 2026-11-30T17:48:56-05:00, sealed 2026-11-30T23:05:15Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-482346`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 0.9594 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-482346` by Brady Todd C; cover page max 8.5% of class; strong intent: none; Item 5(c): 1 price(s).
+Coverage **FIRE**; market value USD 57.9M from XBRL; parent CAT-SEC13D-0001193125-26-482346.
+Twins (band+liq+mom+dd): LABT 0.2459, RPID 0.745, LUCD 0.4298, IBIO 0.8718, PZG 0.96, RANI 0.613, NMRA 0.3786, NPWR 0.85, BMEA 0.6575, STXS 0.9589, TNYA 0.4039, ORGO 0.8048, NSPR 0.5101.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 CMCT (Creative Media & Community Trust Corp) - accepted 2026-11-30T17:58:36-05:00, sealed 2026-11-30T23:05:15Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D_V2-0000921895-26-003268`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 5.82 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000921895-26-003268` by McDonald Robert W. IV; cover page max 5.1% of class; strong intent: sale of the; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (MICROCAP); market value USD 19.0M from XBRL; parent CAT-SEC13D-0000921895-26-003268.
+Twins (band+liq+mom+dd): PNAQ 9.9, LSE 5.206, FMAC 10.16, SCAT 9.96, LBTYB 12.85, KFFB 5.61, COCH 7.09, CLST 17.6, XSLL 10.06, ALPX 10, KPET 10.09, JXG 13.35, QSEA 10.8, ICCC 11.94, XCH 7.3, WSBK 13.78, TLNC 10.3071, FUSB 16.59, TCBS 18.16, NSYS 11.95.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
