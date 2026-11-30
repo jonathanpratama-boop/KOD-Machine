@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T10:32:27Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-11-30T23:04:49Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 48 (FIRE 20, ABSTAIN 28) over 18 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 27, SEALED 48, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 6, SKIP_REPEAT_90D 4; coverage gaps 1.
+Sets 52 (FIRE 22, ABSTAIN 30) over 19 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 29, SEALED 52, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 6, SKIP_REPEAT_90D 4; coverage gaps 1.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -103,34 +103,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### DILUTION_8K GURE - event `0001493152-26-054508`, accepted 2026-11-27T16:45:12-05:00, sealed 2026-11-27T23:04:38Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-054508`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 2.7 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): OKYO 1.35, TXMD 1.79, MGIH 1.17, ISPR 1.27, LND 3.15.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 IESC (IES Holdings, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001048268-26-000191`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 178.64 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001048268-26-000191` (1 filing(s)) by Gendell David B. (director).
-Coverage **FIRE**; purchases USD 653,000, owners 1, top executive no, lag 3 days.
-Twins (band+liq+mom+dd): MSTR 81.62, GRAL 106.54, RDDT 93.83, NTNX 46.5, TWST 109.88.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 WRD (WeRide Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001104659-26-132349`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 3.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001104659-26-132349` (1 filing(s)) by Han Tony Xu (Chairman and CEO).
-Coverage **FIRE**; purchases USD 593,912, owners 1, top executive yes, lag 3 days.
-Twins (band+liq+mom+dd): RILY 2.96, SPCE 1.14, DDD 1.5, IAUX 1.17, CRBP 3.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 GLBS (GLOBUS MARITIME LTD) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
-Set `CAT-FORM4-0001104659-26-132362`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 2.66 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
-Form 4 `0001104659-26-132362` (1 filing(s)) by Feidakis Georgios (director).
-Coverage **FIRE**; purchases USD 220,500, owners 1, top executive no, lag 3 days.
-Twins (band+liq+mom+dd): CEPL 2.59, MGNX 2.35, ARMP 3.06, COYA 3.61, IKT 1.65.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
 ### FORM4 BETA (BETA Technologies, Inc.) - filed 2026-11-27, sealed 2026-11-30T10:31:23Z, cutoff 2026-11-30T14:15:00Z
 Set `CAT-FORM4-0001193125-26-480448`, scan `SCAN-US-2026-11-27-G2_RET30`; signal close 17.16 on 2026-11-27; entry: the entry session's opening print (2026-11-30). Windows: H20: entry +1, hold 20.
 Form 4 `0001193125-26-480448` (1 filing(s)) by Stone Michael Robert (director).
@@ -207,4 +179,32 @@ Form 4 `0001493152-26-054493` by Zhang Lei (Chief Executive Officer); purchases 
 Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001493152-26-054493.
 Twins (band+liq+mom+dd): COE 11.5, ATRA 8.52, MDRR 10.48, MFI 8.575, ASPS 5.58, ONMD 5.72, AEMD 5.72, VHI 15.55, BNR 14.2, AERT 6.19, XLO 8, NSYS 10.99, TVGN 6.74, UG 7.18, MTC 5.35, PHOE 19.5.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
+
+### SEC13D AIRS (Airsculpt Technologies, Inc.) - accepted 2026-11-30T16:03:20-05:00, sealed 2026-11-30T23:04:43Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D-0000921895-26-003263`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 0.9187 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20.
+Filing `0000921895-26-003263` by Rollins Aaron; Item 4 intent words: board, acquisition, sale of the, director.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 67.9M, dilution filings 0.
+Twins (band+liq+mom+dd): BDMD 0.1074, SURG 0.1048, RYDE 0.27, MIST 0.3998, ELPW 0.673.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D AVZO (Avenzo Therapeutics, Inc.) - accepted 2026-11-30T16:13:13-05:00, sealed 2026-11-30T23:04:43Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D-0001072613-26-000934`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 5.3 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20.
+Filing `0001072613-26-000934` by SR ONE CAPITAL MANAGEMENT, LLC; Item 4 intent words: board, merger, acquisition, director.
+Coverage **ABSTAIN** (MICROCAP); pre-entry move +0.00%, market value USD 28.5M, dilution filings 0.
+Twins (band+liq+mom+dd): PED 9.38, NREF 11.95, NOA 9, NSLR 5.26, SPCB 6.85.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D ALDX (Aldeyra Therapeutics, Inc.) - accepted 2026-11-30T17:48:56-05:00, sealed 2026-11-30T23:04:43Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D-0001193125-26-482346`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 0.9594 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20.
+Filing `0001193125-26-482346` by Brady Todd C; Item 4 intent words: board, merger, acquisition, director.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 57.9M, dilution filings 0.
+Twins (band+liq+mom+dd): LABT 0.2459, RPID 0.745, LUCD 0.4298, IBIO 0.8718, PZG 0.96.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D CMCT (Creative Media & Community Trust Corp) - accepted 2026-11-30T17:58:36-05:00, sealed 2026-11-30T23:04:43Z, cutoff 2026-12-01T14:15:00Z
+Set `CAT-SEC13D-0000921895-26-003268`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 5.82 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20.
+Filing `0000921895-26-003268` by McDonald Robert W. IV; Item 4 intent words: board, sale of the, director.
+Coverage **ABSTAIN** (MICROCAP); pre-entry move +0.00%, market value USD 19.0M, dilution filings 0.
+Twins (band+liq+mom+dd): PNAQ 9.9, LSE 5.206, FMAC 10.16, SCAT 9.96, LBTYB 12.85.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
