@@ -4,33 +4,65 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-11-27T23:02:25.829606Z; latest US scan session: 2026-11-27.
-- Latest compatible LEARNER v2.4 forecast: 2026-11-27T22:58:18Z (signal session 2026-11-27).
+- Assessed 2026-11-30T23:02:25.552566Z; latest US scan session: 2026-11-30.
+- Latest compatible LEARNER v2.4 forecast: 2026-11-30T22:58:55Z (signal session 2026-11-30).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-11-27T23:02:25Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-11-30T23:02:25Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
 - **What does it do?** For every US stock that just closed +30%, KOD says DONT_BUY when its dump-tomorrow probability is 0.46 or more, otherwise BUY_OK. The KOD book buys every BUY_OK at the next open and sells five sessions later; $1,000 a position, real costs.
-- **Evidence so far?** 318 spikes planned, 153 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
+- **Evidence so far?** 350 spikes planned, 153 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
 - **What counts as success?** Two separate questions, each at the planned look: DONT_BUY works if the skipped spikes do worse than the bought ones (95% bound below zero); the KOD book makes money if its average trade is above zero (95% bound above zero).
 
 ## The books
 
 | Book | What it holds | Positions | Open | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|---:|
-| KOD | every BUY_OK | 289 | 126 | 138 | 35 | $-10,981 | -7.96% |
-| ALL | every spike | 318 | 139 | 153 | 38 | $-15,291 | -9.99% |
-| AVOIDED | every DONT_BUY (kept out) | 29 | 13 | 15 | 3 | $-4,310 | -28.73% |
+| KOD | every BUY_OK | 317 | 154 | 138 | 35 | $-10,981 | -7.96% |
+| ALL | every spike | 350 | 171 | 153 | 38 | $-15,291 | -9.99% |
+| AVOIDED | every DONT_BUY (kept out) | 33 | 17 | 15 | 3 | $-4,310 | -28.73% |
 | OWNER | spikes you confirmed BUY | 0 | 0 | 0 | 0 | $+0 | - |
 
 ## Every spike
 
 | Signal | Ticker | Dump tomorrow | KOD | You | Status | Net |
 |---|---|---:|---|---|---|---:|
+| 2026-11-30 | XELB | 0.20 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | WKHS | 0.16 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | WHLR | 0.53 | DONT_BUY | - | OPEN | - |
+| 2026-11-30 | TOPS | 0.27 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | TLSA | 0.15 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | SMMT | 0.14 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | SLGL | 0.37 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | RETO | 0.45 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | QUCY | 0.25 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | PWCM | 0.22 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | NIVF | 0.76 | DONT_BUY | - | OPEN | - |
+| 2026-11-30 | NIPG | 0.26 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | MNDR | 0.23 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | MCRP | 0.17 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | LICN | 0.59 | DONT_BUY | - | OPEN | - |
+| 2026-11-30 | KPRX | 0.20 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | HCAI | 0.53 | DONT_BUY | - | OPEN | - |
+| 2026-11-30 | EPSM | 0.17 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | DTCX | 0.17 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | DOGZ | 0.19 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | DDC | 0.21 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | DAVA | 0.15 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | CNTY | 0.22 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | CIRC | 0.27 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | CIGL | 0.22 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | CBIO | 0.18 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | CABO | 0.25 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | BTQ | 0.16 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | BGL | 0.26 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | APUS | 0.27 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | AIRS | 0.15 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | AEI | 0.23 | BUY_OK | - | OPEN | - |
 | 2026-11-27 | YAAS | 0.47 | DONT_BUY | - | OPEN | - |
 | 2026-11-27 | XCUR | 0.25 | BUY_OK | - | OPEN | - |
 | 2026-11-27 | WXM | 0.26 | BUY_OK | - | OPEN | - |
@@ -353,7 +385,7 @@ Generated 2026-11-27T23:02:25Z. Paper only: no orders, no money. Protocol: `rese
 
 ## Secondary view: split-unit assessments (display only, the frozen verdict above is unchanged)
 
-30 of 318 planned spikes are split artifacts on current evidence (21 confirmed, 9 probable): a reverse split left the previous close in pre-split units, so the recorded +30% day did not happen. 7 are unresolved and stay in every view. 1 carried an artifact tag that current evidence does not support. Ledgers: `paper/split_flags.jsonl` (rule `SPLIT_ARTIFACT_V11`, the tag at the time) and `paper/split_assessments.jsonl` (rule `SPLIT_UNITS_V1`, research/SPLIT_REVISIONS_v1).
+34 of 350 planned spikes are split artifacts on current evidence (25 confirmed, 9 probable): a reverse split left the previous close in pre-split units, so the recorded +30% day did not happen. 4 are unresolved and stay in every view. 1 carried an artifact tag that current evidence does not support. Ledgers: `paper/split_flags.jsonl` (rule `SPLIT_ARTIFACT_V11`, the tag at the time) and `paper/split_assessments.jsonl` (rule `SPLIT_UNITS_V1`, research/SPLIT_REVISIONS_v1).
 
 | Spike | Session | Tag at the time | Tag recorded before entry cutoff | Current assessment | Assessed |
 |---|---|---|---|---|---|
@@ -393,25 +425,27 @@ Generated 2026-11-27T23:02:25Z. Paper only: no orders, no money. Protocol: `rese
 | RBNE | 2026-11-24 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-25 |
 | FNUC | 2026-11-25 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-27 |
 | RMTX | 2026-11-25 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
-| GMEX | 2026-11-27 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
-| HUDI | 2026-11-27 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
-| SGLY | 2026-11-27 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
-| SPRC | 2026-11-27 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
-| YAAS | 2026-11-27 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-27 |
+| GMEX | 2026-11-27 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-30 |
+| HUDI | 2026-11-27 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-30 |
+| SGLY | 2026-11-27 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-30 |
+| SPRC | 2026-11-27 | INDETERMINATE | yes | REAL_MOVE_UNITS_CONTAMINATED | 2026-11-30 |
+| YAAS | 2026-11-27 | INDETERMINATE | yes | ARTIFACT_CONFIRMED | 2026-11-30 |
+| DDC | 2026-11-30 | NOT_FLAGGED | yes | STALE_PREVIOUS | 2026-11-30 |
+| NIVF | 2026-11-30 | INDETERMINATE | yes | UNEXPLAINED_EXTREME_MOVE | 2026-11-30 |
 
 The same books three ways. As frozen counts every planned spike. Known at the time leaves out only the spikes whose artifact tag was recorded before their entry cutoff: it is what a filter could have done on the day. Corrected leaves out the spikes that current evidence classes as artifacts: it uses evidence that arrived later and is not a filter that was available before the trade. This is a disclosure, not a second verdict: the planned look and the bounds above are computed on every planned spike, as frozen.
 
 | Book | View | Positions | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|
-| KOD | As frozen | 289 | 138 | 35 | $-10,981 | -7.96% |
-| KOD | Known at the time | 281 | 131 | 33 | $-9,064 | -6.92% |
-| KOD | Corrected | 264 | 129 | 33 | $-8,704 | -6.75% |
-| ALL | As frozen | 318 | 153 | 38 | $-15,291 | -9.99% |
-| ALL | Known at the time | 310 | 146 | 36 | $-13,374 | -9.16% |
-| ALL | Corrected | 288 | 139 | 34 | $-12,740 | -9.17% |
-| AVOIDED | As frozen | 29 | 15 | 3 | $-4,310 | -28.73% |
-| AVOIDED | Known at the time | 29 | 15 | 3 | $-4,310 | -28.73% |
-| AVOIDED | Corrected | 24 | 10 | 1 | $-4,036 | -40.36% |
+| KOD | As frozen | 317 | 138 | 35 | $-10,981 | -7.96% |
+| KOD | Known at the time | 309 | 131 | 33 | $-9,064 | -6.92% |
+| KOD | Corrected | 291 | 129 | 33 | $-8,704 | -6.75% |
+| ALL | As frozen | 350 | 153 | 38 | $-15,291 | -9.99% |
+| ALL | Known at the time | 342 | 146 | 36 | $-13,374 | -9.16% |
+| ALL | Corrected | 316 | 139 | 34 | $-12,740 | -9.17% |
+| AVOIDED | As frozen | 33 | 15 | 3 | $-4,310 | -28.73% |
+| AVOIDED | Known at the time | 33 | 15 | 3 | $-4,310 | -28.73% |
+| AVOIDED | Corrected | 25 | 10 | 1 | $-4,036 | -40.36% |
 | OWNER | As frozen | 0 | 0 | 0 | $+0 | - |
 | OWNER | Known at the time | 0 | 0 | 0 | $+0 | - |
 | OWNER | Corrected | 0 | 0 | 0 | $+0 | - |
