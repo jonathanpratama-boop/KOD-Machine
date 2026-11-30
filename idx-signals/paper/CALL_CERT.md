@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-11-27T23:01:19Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-11-30T23:01:42Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 328 live forecasts, 56 calls, 19 wrong of 45 (42.2%); p that the true rate exceeds 50%: 0.884.
+- **Evidence so far:** 360 live forecasts, 60 calls, 21 wrong of 51 (41.2%); p that the true rate exceeds 50%: 0.920.
 
 ## The bar
 
@@ -18,35 +18,67 @@ Generated 2026-11-27T23:01:19Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | YAAS | 0.604 | 0.543 | **DUMP** | 0.466 | pending |
-| 2026-11-27 | XCUR | 0.381 | 0.543 | - | 0.248 | pending |
-| 2026-11-27 | WXM | 0.333 | 0.543 | - | 0.264 | pending |
-| 2026-11-27 | UFG | 0.279 | 0.543 | - | 0.238 | pending |
-| 2026-11-27 | SPRC | 0.629 | 0.543 | **DUMP** | 0.603 | pending |
-| 2026-11-27 | SIDU | 0.284 | 0.543 | - | 0.166 | pending |
-| 2026-11-27 | SGLY | 0.671 | 0.543 | **DUMP** | 0.546 | pending |
-| 2026-11-27 | SCLX | 0.375 | 0.543 | - | 0.244 | pending |
-| 2026-11-27 | RETO | 0.504 | 0.543 | - | 0.425 | pending |
-| 2026-11-27 | RAYA | 0.373 | 0.543 | - | 0.208 | pending |
-| 2026-11-27 | POM | 0.401 | 0.543 | - | 0.268 | pending |
-| 2026-11-27 | PDC | 0.270 | 0.543 | - | 0.161 | pending |
-| 2026-11-27 | NXAT | 0.441 | 0.543 | - | 0.310 | pending |
-| 2026-11-27 | MPU | 0.403 | 0.543 | - | 0.232 | pending |
-| 2026-11-27 | MNDR | 0.271 | 0.543 | - | 0.221 | pending |
+| 2026-11-30 | XELB | 0.342 | 0.544 | - | 0.199 | pending |
+| 2026-11-30 | WKHS | 0.416 | 0.544 | - | 0.163 | pending |
+| 2026-11-30 | WHLR | 0.478 | 0.544 | - | 0.529 | pending |
+| 2026-11-30 | TOPS | 0.500 | 0.544 | - | 0.274 | pending |
+| 2026-11-30 | TLSA | 0.322 | 0.544 | - | 0.151 | pending |
+| 2026-11-30 | SMMT | 0.263 | 0.544 | - | 0.136 | pending |
+| 2026-11-30 | SLGL | 0.575 | 0.544 | **DUMP** | 0.372 | pending |
+| 2026-11-30 | RETO | 0.622 | 0.544 | **DUMP** | 0.449 | pending |
+| 2026-11-30 | QUCY | 0.449 | 0.544 | - | 0.254 | pending |
+| 2026-11-30 | PWCM | 0.418 | 0.544 | - | 0.223 | pending |
+| 2026-11-30 | NIVF | 0.773 | 0.544 | **DUMP** | 0.765 | pending |
+| 2026-11-30 | NIPG | 0.400 | 0.544 | - | 0.259 | pending |
+| 2026-11-30 | MNDR | 0.374 | 0.544 | - | 0.234 | pending |
+| 2026-11-30 | MCRP | 0.330 | 0.544 | - | 0.166 | pending |
+| 2026-11-30 | LICN | 0.597 | 0.544 | **DUMP** | 0.589 | pending |
+| 2026-11-30 | KPRX | 0.404 | 0.544 | - | 0.200 | pending |
+| 2026-11-30 | HCAI | 0.526 | 0.544 | - | 0.534 | pending |
+| 2026-11-30 | EPSM | 0.361 | 0.544 | - | 0.166 | pending |
+| 2026-11-30 | DTCX | 0.301 | 0.544 | - | 0.166 | pending |
+| 2026-11-30 | DOGZ | 0.403 | 0.544 | - | 0.192 | pending |
+| 2026-11-30 | DDC | 0.259 | 0.544 | - | 0.207 | pending |
+| 2026-11-30 | DAVA | 0.323 | 0.544 | - | 0.155 | pending |
+| 2026-11-30 | CNTY | 0.444 | 0.544 | - | 0.222 | pending |
+| 2026-11-30 | CIRC | 0.458 | 0.544 | - | 0.267 | pending |
+| 2026-11-30 | CIGL | 0.420 | 0.544 | - | 0.224 | pending |
+| 2026-11-30 | CBIO | 0.330 | 0.544 | - | 0.181 | pending |
+| 2026-11-30 | CABO | 0.381 | 0.544 | - | 0.253 | pending |
+| 2026-11-30 | BTQ | 0.324 | 0.544 | - | 0.157 | pending |
+| 2026-11-30 | BGL | 0.516 | 0.544 | - | 0.264 | pending |
+| 2026-11-30 | APUS | 0.455 | 0.544 | - | 0.265 | pending |
+| 2026-11-30 | AIRS | 0.285 | 0.544 | - | 0.146 | pending |
+| 2026-11-30 | AEI | 0.403 | 0.544 | - | 0.229 | pending |
+| 2026-11-27 | YAAS | 0.604 | 0.543 | **DUMP** | 0.466 | did not dump |
+| 2026-11-27 | XCUR | 0.381 | 0.543 | - | 0.248 | did not dump |
+| 2026-11-27 | WXM | 0.333 | 0.543 | - | 0.264 | dumped |
+| 2026-11-27 | UFG | 0.279 | 0.543 | - | 0.238 | dumped |
+| 2026-11-27 | SPRC | 0.629 | 0.543 | **DUMP** | 0.603 | dumped |
+| 2026-11-27 | SIDU | 0.284 | 0.543 | - | 0.166 | did not dump |
+| 2026-11-27 | SGLY | 0.671 | 0.543 | **DUMP** | 0.546 | dumped |
+| 2026-11-27 | SCLX | 0.375 | 0.543 | - | 0.244 | did not dump |
+| 2026-11-27 | RETO | 0.504 | 0.543 | - | 0.425 | did not dump |
+| 2026-11-27 | RAYA | 0.373 | 0.543 | - | 0.208 | dumped |
+| 2026-11-27 | POM | 0.401 | 0.543 | - | 0.268 | did not dump |
+| 2026-11-27 | PDC | 0.270 | 0.543 | - | 0.161 | did not dump |
+| 2026-11-27 | NXAT | 0.441 | 0.543 | - | 0.310 | dumped |
+| 2026-11-27 | MPU | 0.403 | 0.543 | - | 0.232 | dumped |
+| 2026-11-27 | MNDR | 0.271 | 0.543 | - | 0.221 | did not dump |
 | 2026-11-27 | LOT | 0.337 | 0.543 | - | 0.214 | pending |
-| 2026-11-27 | KIDZ | 0.318 | 0.543 | - | 0.219 | pending |
-| 2026-11-27 | HUDI | 0.564 | 0.543 | **DUMP** | 0.381 | pending |
-| 2026-11-27 | GOVX | 0.451 | 0.543 | - | 0.374 | pending |
-| 2026-11-27 | GMEX | 0.585 | 0.543 | **DUMP** | 0.525 | pending |
-| 2026-11-27 | FOFO | 0.442 | 0.543 | - | 0.245 | pending |
-| 2026-11-27 | FISN | 0.220 | 0.543 | - | 0.195 | pending |
-| 2026-11-27 | ECX | 0.191 | 0.543 | - | 0.107 | pending |
-| 2026-11-27 | DOGZ | 0.386 | 0.543 | - | 0.219 | pending |
-| 2026-11-27 | DCX | 0.586 | 0.543 | **DUMP** | 0.553 | pending |
-| 2026-11-27 | BBCI | 0.358 | 0.543 | - | 0.290 | pending |
-| 2026-11-27 | AMOD | 0.378 | 0.543 | - | 0.275 | pending |
-| 2026-11-27 | AIIO | 0.421 | 0.543 | - | 0.369 | pending |
-| 2026-11-27 | AEHL | 0.493 | 0.543 | - | 0.292 | pending |
+| 2026-11-27 | KIDZ | 0.318 | 0.543 | - | 0.219 | dumped |
+| 2026-11-27 | HUDI | 0.564 | 0.543 | **DUMP** | 0.381 | did not dump |
+| 2026-11-27 | GOVX | 0.451 | 0.543 | - | 0.374 | did not dump |
+| 2026-11-27 | GMEX | 0.585 | 0.543 | **DUMP** | 0.525 | dumped |
+| 2026-11-27 | FOFO | 0.442 | 0.543 | - | 0.245 | did not dump |
+| 2026-11-27 | FISN | 0.220 | 0.543 | - | 0.195 | did not dump |
+| 2026-11-27 | ECX | 0.191 | 0.543 | - | 0.107 | did not dump |
+| 2026-11-27 | DOGZ | 0.386 | 0.543 | - | 0.219 | did not dump |
+| 2026-11-27 | DCX | 0.586 | 0.543 | **DUMP** | 0.553 | dumped |
+| 2026-11-27 | BBCI | 0.358 | 0.543 | - | 0.290 | did not dump |
+| 2026-11-27 | AMOD | 0.378 | 0.543 | - | 0.275 | dumped |
+| 2026-11-27 | AIIO | 0.421 | 0.543 | - | 0.369 | did not dump |
+| 2026-11-27 | AEHL | 0.493 | 0.543 | - | 0.292 | did not dump |
 | 2026-11-25 | TRAW | 0.367 | 0.538 | - | 0.239 | pending |
 | 2026-11-25 | TOPP | 0.332 | 0.538 | - | 0.213 | did not dump |
 | 2026-11-25 | TMCR | 0.317 | 0.538 | - | 0.218 | did not dump |
