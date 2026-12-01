@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T23:07:14Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T23:07:37Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -24,7 +24,7 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 84 over 18 signal sessions; events seen: SEALED 84, SKIP_REPEAT_90D 75, SKIP_NO_TICKER 92, SKIP_NOT_IN_UNIVERSE 53, SKIP_NOT_OPERATING 1; coverage gaps 1.
+Sets 86 over 19 signal sessions; events seen: SEALED 86, SKIP_REPEAT_90D 77, SKIP_NO_TICKER 99, SKIP_NOT_IN_UNIVERSE 53, SKIP_NOT_OPERATING 1; coverage gaps 1.
 - MEAN (signed edge over the twins) +10.90% over 4 pairs: **accumulating (no look reached)**
 - WIN_RATE 3 of 4 (75.0%): **accumulating (no look reached)**
 
@@ -102,20 +102,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 459 tags: 110 true, 1 unknown.
 
 ## Latest sets
-
-### FORM4_SHARP KYMR (Kymera Therapeutics, Inc.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-482201`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 173 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-482201` by BAKER BROS. ADVISORS LP (director), 667, L.P. (director), Baker Bros. Advisors (GP) LLC (director), Baker Brothers Life Sciences LP (director), BAKER FELIX (director), BAKER JULIAN (director), BBA 860W S Fund, L.P. (director), BBA 860W G Fund, L.P. (director); purchases USD 624,999,973; top executive no; holding up n/a.
-Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 8; parent CAT-FORM4-0001193125-26-482201.
-Twins (band+liq+mom+dd): FISV 58.59, TLN 372.4, TSLA 413.73, TROW 105.25, ZBH 108.7, CRUS 116.62, NI 45.02, EVR 296.25, DKS 150.55, SOLS 65.59, TMUS 169.1, MET 100.86, HTHT 51.88, CELH 32.16, PH 930.88, CTRE 37.77, ELAN 26.33, G 45.24, ABNB 178.11, ALGN 161.7.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP MOBI (Mobia Medical, Inc.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-482442`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 14.47 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-482442` by Ellison Douglas T (Chief Commercial Officer); purchases USD 139,440; top executive no; holding up +763.4%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-482442.
-Twins (band+liq+mom+dd): PROV 18.29, APXT 10.21, VEEA 6.3, III 6.35, LAW 6.18, JENA 10.49, BIII 10.28, ADSE 11.05, AFRI 12.79, PACH 10.44, SGC 13.96, TVAI 10.545, GLRE 16.11, GENC 17.51, EGAN 6.1, GNE 18.38, BNAI 10.73, FNRN 17.23, JRSH 7.51, BOC 14.36.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
 ### FORM4_SHARP DOCN (DigitalOcean Holdings, Inc.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
 Set `CAT-FORM4_SHARP-0001193846-26-000015`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 76.93 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
@@ -207,4 +193,18 @@ Filing `0002163488-26-000002` by Prospero Holding Ltd; cover page max 0.1% of cl
 Coverage **FIRE**; market value USD 5,778.6M from COVER_PAGE; parent CAT-SEC13D-0002163488-26-000002.
 Twins (band+liq+mom+dd): PRZO 0.3871, DARE 0.33, BEEM 0.635, QNME 0.1306, MDXH 0.135, CNET 0.6435, DRMA 0.421, HTLM 0.8305, RENX 0.76, NEON 0.57, AIFC 0.1227, MYSE 0.8038, FFR 0.6, BRAG 0.621, DTSS 0.4901, BGL 0.1028, GNLN 0.5733, FRSX 0.4124, CABR 0.5597, UXIN 0.7269.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### DILUTION_8K IBIO - event `0001420720-26-000041`, accepted 2026-12-01T06:05:13-05:00, sealed 2026-12-01T23:07:34Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-DILUTION_8K-0001420720-26-000041`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 0.8717 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.20%.
+Twins (band+liq+mom+dd): RPID 0.7446, ALDX 0.9653, CRDF 0.8952, OPTU 0.6941, CMPX 0.8374.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K RIG - event `0001104659-26-133435`, accepted 2026-12-01T17:20:42-05:00, sealed 2026-12-01T23:07:34Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-DILUTION_8K-0001104659-26-133435`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 5.21 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): ACI 12.08, BZ 14.09, OWL 9.61, AGNC 7.92, BBWI 18.19.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
