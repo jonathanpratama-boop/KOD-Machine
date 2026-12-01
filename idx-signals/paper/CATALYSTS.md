@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T23:06:52Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T23:07:14Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 50 over 18 signal sessions; events seen: SEALED 50; coverage gaps 0.
+Sets 52 over 19 signal sessions; events seen: SEALED 52; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 26, FIRE 24
+- Classes: ABSTAIN 27, FIRE 25
 - Descriptive H20_ABSTAIN: -9.29% over 2 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -102,20 +102,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 459 tags: 110 true, 1 unknown.
 
 ## Latest sets
-
-### FORM4_SHARP PFLT (PennantPark Floating Rate Capital Ltd.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-482016`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 6.52 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-482016` by PENN ARTHUR H (Chairman and CEO); purchases USD 206,936; top executive yes; holding up +9.3%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-482016.
-Twins (band+liq+mom+dd): NEXA 10.86, WLTH 9.89, PAYP 13.38, SENS 8.8, DEC 13.15, NVGS 19.98, SLRC 11.03, MAX 13.59, KYIV 11.88, INMD 12.88, DHC 7.28, ZUMZ 14.27, DAKT 18.49, GAIN 14.14, BBNX 16.16, EVI 19.81, BCSF 10.58, AVO 10.96, APC 14.57, HLIT 10.24.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP INR (INFINITY NATURAL RESOURCES, INC.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-482017`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 11.8 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-482017` by Cobb Steven Barrow (director), GRAY STEVEN D (director); purchases USD 363,388; top executive no; holding up +52.7%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 2; parent CAT-FORM4-0001193125-26-482017.
-Twins (band+liq+mom+dd): TTAM 11.22, GENB 12.34, NTGR 19.88, KRRO 12.37, XZO 14.19, RELL 16.39, EBS 5.4, KRNT 15.28, SVC 5.58, FVRR 7.3, OIS 8.04, EAF 8.99, SD 12.18, SOPH 6.66, MTUS 16.78, MEI 11.15, GPRK 8.93, MTRX 8.02, MBUU 19.71, CMRE 12.57.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
 
 ### FORM4_SHARP KYMR (Kymera Therapeutics, Inc.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
 Set `CAT-FORM4_SHARP-0001193125-26-482201`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 173 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
@@ -207,4 +193,18 @@ Filing `0002163488-26-000002` by Prospero Holding Ltd; Item 4 intent words: boar
 Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +3.00%, market value n/a, dilution filings 0.
 Twins (band+liq+mom+dd): PRZO 0.3871, DARE 0.33, BEEM 0.635, QNME 0.1306, MDXH 0.135.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D_V2 LFS (LEIFRAS Co., Ltd.) - accepted 2026-12-01T06:02:48-05:00, sealed 2026-12-01T23:07:09Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-132975`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 1.82 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-132975` by Oriental Land Innovations Co., Ltd.; cover page max 20.0% of class; strong intent: nominate; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (MICROCAP); market value USD 47.6M from XBRL; parent CAT-SEC13D-0001104659-26-132975.
+Twins (band+liq+mom+dd): HBNB 4.44, CLPR 2.7, ROC 3.37, PETZ 1.02, CHNR 3.19, YHGJ 3.31, DSY 2.94, PCSA 1.56, MGIH 1.2, GAIA 1.26, RMCO 2.07, ICG 1.12, JFIN 1.24, ARTW 2.66, PULM 1.25, POCI 4.05, SMHB 3.01, OIO 1.67, ARKR 4.35, MCHX 1.18.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 LGHL (Lion Group Holding Ltd) - accepted 2026-12-01T06:57:03-05:00, sealed 2026-12-01T23:07:09Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-SEC13D_V2-0002163488-26-000002`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 0.9878 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0002163488-26-000002` by Prospero Holding Ltd; cover page max 0.1% of class; strong intent: none; Item 5(c): 31 price(s).
+Coverage **FIRE**; market value USD 5,778.6M from COVER_PAGE; parent CAT-SEC13D-0002163488-26-000002.
+Twins (band+liq+mom+dd): PRZO 0.3871, DARE 0.33, BEEM 0.635, QNME 0.1306, MDXH 0.135, CNET 0.6435, DRMA 0.421, HTLM 0.8305, RENX 0.76, NEON 0.57, AIFC 0.1227, MYSE 0.8038, FFR 0.6, BRAG 0.621, DTSS 0.4901, BGL 0.1028, GNLN 0.5733, FRSX 0.4124, CABR 0.5597, UXIN 0.7269.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
