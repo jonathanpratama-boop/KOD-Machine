@@ -1,94 +1,94 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-11-30T10:28:49Z from `paper/speculations.jsonl`: 501 sets sealed, 825 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-01T10:28:23Z from `paper/speculations.jsonl`: 538 sets sealed, 891 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
-## IDX: 92 sets over 23 signal sessions (2026-10-29 .. 2026-11-30, 4.00 sets per scan)
+## IDX: 96 sets over 24 signal sessions (2026-10-29 .. 2026-12-01, 4.00 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 72 | 51 | 51 | 17 | -6.43% | -9.56% | -0.42% | -6.01% | -2.39 | 0.985 | - / next 60 | accumulating (no look reached) |
+| BASE5 | 75 | 54 | 54 | 18 | -5.83% | -8.41% | -0.02% | -5.81% | -2.42 | 0.987 | - / next 60 | accumulating (no look reached) |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.147 (register per-session sd) | 489 | 79 | 20 | 3 |
+| 0.144 (register per-session sd) | 465 | 75 | 19 | 2 |
 
-PATH20 windows resolved: 8; NEXT1: 87.
+PATH20 windows resolved: 12; NEXT1: 90.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 72 | 0.153 | 0.011 | 0.183 | 0.1304 | 0.2500 | 0.1486 |
-| FADE10_5 | 51 | 0.471 | 0.076 | 0.359 | 0.2616 | 0.2500 | 0.2538 |
-| GAIN0_5 | 51 | 0.255 | 0.463 | 0.311 | 0.1931 | 0.2500 | 0.2179 |
-| BEATS_TWINS_5 | 51 | 0.314 | 0.506 | 0.500 | 0.2500 | 0.2500 | 0.2441 |
-| RUN30_20 | 8 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| DOUBLE_20 | 8 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| DOWN10_1 | 86 | 0.000 | 0.000 | 0.134 | 0.0669 | 0.2500 | 0.0581 |
-| UP10_1 | 86 | 0.209 | 0.019 | 0.333 | 0.1766 | 0.2500 | 0.1734 |
-| BEATS_TWINS_1 | 86 | 0.384 | 0.495 | 0.500 | 0.2500 | 0.2500 | 0.2411 |
+| RUN30_5 | 75 | 0.147 | 0.013 | 0.183 | 0.1265 | 0.2500 | 0.1436 |
+| FADE10_5 | 54 | 0.444 | 0.072 | 0.359 | 0.2542 | 0.2500 | 0.2515 |
+| GAIN0_5 | 54 | 0.278 | 0.481 | 0.311 | 0.2017 | 0.2500 | 0.2275 |
+| BEATS_TWINS_5 | 54 | 0.315 | 0.504 | 0.500 | 0.2500 | 0.2500 | 0.2431 |
+| RUN30_20 | 12 | 0.167 | 0.017 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
+| DOUBLE_20 | 12 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
+| DOWN10_1 | 89 | 0.000 | 0.000 | 0.129 | 0.0646 | 0.2500 | 0.0562 |
+| UP10_1 | 89 | 0.213 | 0.018 | 0.329 | 0.1787 | 0.2500 | 0.1756 |
+| BEATS_TWINS_1 | 89 | 0.393 | 0.494 | 0.500 | 0.2500 | 0.2500 | 0.2432 |
 
-## US: 380 sets over 23 signal sessions (2026-10-27 .. 2026-11-27, 16.52 sets per scan)
+## US: 412 sets over 24 signal sessions (2026-10-27 .. 2026-11-30, 17.17 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 210 | 210 | 210 | 17 | -11.13% | -13.93% | -6.29% | -4.84% | -1.83 | 0.957 | 120 / next 240 | not eligible at the n>=120 look; continues |
+| BASE5 | 221 | 221 | 221 | 18 | -9.78% | -13.59% | -6.16% | -3.62% | -1.22 | 0.880 | 120 / next 240 | not eligible at the n>=120 look; continues |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.122 (register per-session sd) | 334 | 54 | 14 | 2 |
+| 0.136 (register per-session sd) | 419 | 67 | 17 | 2 |
 
-PATH20 windows resolved: 25; NEXT1: 293.
+PATH20 windows resolved: 35; NEXT1: 321.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 210 | 0.143 | 0.041 | 0.154 | 0.1226 | 0.2500 | 0.1352 |
-| FADE10_5 | 210 | 0.557 | 0.384 | 0.403 | 0.2705 | 0.2500 | 0.2517 |
-| GAIN0_5 | 210 | 0.243 | 0.264 | 0.425 | 0.2171 | 0.2500 | 0.1945 |
-| BEATS_TWINS_5 | 210 | 0.362 | 0.497 | 0.500 | 0.2500 | 0.2500 | 0.2421 |
-| RUN30_20 | 25 | 0.200 | 0.108 | 0.500 | 0.2500 | 0.2500 | 0.2606 |
-| DOUBLE_20 | 25 | 0.040 | 0.028 | 0.500 | 0.2500 | 0.2500 | 0.2004 |
-| DOWN10_1 | 293 | 0.287 | 0.071 | 0.318 | 0.2123 | 0.2500 | 0.2079 |
-| UP10_1 | 293 | 0.232 | 0.052 | 0.233 | 0.1888 | 0.2500 | 0.1909 |
-| BEATS_TWINS_1 | 283 | 0.470 | 0.495 | 0.500 | 0.2500 | 0.2500 | 0.2516 |
+| RUN30_5 | 221 | 0.154 | 0.046 | 0.154 | 0.1302 | 0.2500 | 0.1424 |
+| FADE10_5 | 221 | 0.552 | 0.377 | 0.403 | 0.2695 | 0.2500 | 0.2521 |
+| GAIN0_5 | 221 | 0.258 | 0.276 | 0.425 | 0.2193 | 0.2500 | 0.2015 |
+| BEATS_TWINS_5 | 221 | 0.371 | 0.495 | 0.500 | 0.2500 | 0.2500 | 0.2440 |
+| RUN30_20 | 35 | 0.171 | 0.117 | 0.500 | 0.2500 | 0.2500 | 0.2147 |
+| DOUBLE_20 | 35 | 0.029 | 0.026 | 0.500 | 0.2500 | 0.2500 | 0.1435 |
+| DOWN10_1 | 321 | 0.296 | 0.070 | 0.317 | 0.2154 | 0.2500 | 0.2115 |
+| UP10_1 | 321 | 0.237 | 0.057 | 0.232 | 0.1905 | 0.2500 | 0.1923 |
+| BEATS_TWINS_1 | 311 | 0.469 | 0.496 | 0.500 | 0.2500 | 0.2500 | 0.2514 |
 
-## CRYPTO: 29 sets over 20 signal sessions (2026-10-27 .. 2026-11-29, 0.85 sets per scan)
+## CRYPTO: 30 sets over 21 signal sessions (2026-10-27 .. 2026-11-30, 0.86 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 19 | 19 | 19 | 15 | -25.57% | -27.92% | -7.66% | -17.92% | -3.38 | 0.998 | - / next 60 | accumulating (no look reached) |
+| BASE5 | 20 | 20 | 20 | 16 | -25.37% | -26.44% | -7.14% | -18.23% | -3.69 | 0.999 | - / next 60 | accumulating (no look reached) |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.201 (register per-session sd) | 905 | 145 | 37 | 49 |
+| 0.194 (register per-session sd) | 851 | 137 | 35 | 47 |
 
-PATH20 windows resolved: 11; NEXT1: 26.
+PATH20 windows resolved: 12; NEXT1: 27.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 19 | 0.053 | 0.021 | 0.185 | 0.0673 | 0.2500 | 0.2500 |
-| FADE10_5 | 19 | 0.789 | 0.389 | 0.511 | 0.2438 | 0.2500 | 0.2500 |
-| GAIN0_5 | 19 | 0.158 | 0.168 | 0.314 | 0.1573 | 0.2500 | 0.2500 |
-| BEATS_TWINS_5 | 19 | 0.263 | 0.474 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| RUN30_20 | 11 | 0.091 | 0.073 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| DOUBLE_20 | 11 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| DOWN10_1 | 26 | 0.615 | 0.046 | 0.505 | 0.2450 | 0.2500 | 0.2407 |
-| UP10_1 | 26 | 0.231 | 0.038 | 0.474 | 0.2297 | 0.2500 | 0.2272 |
-| BEATS_TWINS_1 | 26 | 0.346 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2359 |
+| RUN30_5 | 20 | 0.050 | 0.020 | 0.185 | 0.0656 | 0.2500 | 0.2500 |
+| FADE10_5 | 20 | 0.800 | 0.370 | 0.511 | 0.2435 | 0.2500 | 0.2500 |
+| GAIN0_5 | 20 | 0.150 | 0.180 | 0.314 | 0.1544 | 0.2500 | 0.2500 |
+| BEATS_TWINS_5 | 20 | 0.250 | 0.470 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
+| RUN30_20 | 12 | 0.083 | 0.067 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
+| DOUBLE_20 | 12 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
+| DOWN10_1 | 27 | 0.630 | 0.044 | 0.509 | 0.2414 | 0.2500 | 0.2373 |
+| UP10_1 | 27 | 0.222 | 0.037 | 0.465 | 0.2232 | 0.2500 | 0.2207 |
+| BEATS_TWINS_1 | 27 | 0.333 | 0.496 | 0.500 | 0.2500 | 0.2500 | 0.2316 |
 
 ## Latest sealed sets (postcards from the future)
 
-### US DOGZ (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-DOGZ` (PASS), bound to ledger record `2d945a39584b`; set `63dba9034fca`.
-Signal close 0.352 (reference 0.2282); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): TURB 0.7187, MTEK 0.288, BRLS 0.7999, EDUC 0.83, BMR 0.8885.
+### US HCAI (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-HCAI` (PASS), bound to ledger record `f93b935843bb`; set `5a734e5d3910`.
+Signal close 3.7 (reference 2.4); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ZEPP 2.4, SKYE 1.36, CXAI 1.4, MBAI 2.16, NEXR 1.3.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -96,19 +96,19 @@ Twins (band+liq+mom+dd): TURB 0.7187, MTEK 0.288, BRLS 0.7999, EDUC 0.83, BMR 0.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US UFG (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-UFG` (PASS), bound to ledger record `d7846125518e`; set `de2fff3dc51c`.
-Signal close 2.41 (reference 1.72); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): ANTA 1.19, KNDI 3.03, BIAF 1.46, DSY 2.59, CISS 1.32.
+### US CIRC (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-CIRC` (PASS), bound to ledger record `df60bf296bae`; set `fba94e0f396e`.
+Signal close 0.36 (reference 0.137); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ZEO 0.25, MRM 0.431, CDTG 0.973, RAIN 0.657, RMSG 0.2083.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -116,19 +116,19 @@ Twins (band+liq+mom+dd): ANTA 1.19, KNDI 3.03, BIAF 1.46, DSY 2.59, CISS 1.32.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US DCX (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-DCX` (PASS), bound to ledger record `256c96eed326`; set `9351efa99ba9`.
-Signal close 1.17 (reference 0.483); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): NNNN 3.59, NXTT 4.31, SIEB 1.75, MCRB 1.86, WOK 1.095.
+### US DOGZ (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-DOGZ` (PASS), bound to ledger record `e2b9ae5afc74`; set `6e58f6437683`.
+Signal close 0.5432 (reference 0.352); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): TCRX 0.173, AZTR 0.75, IZM 0.68, CLLS 0.99, MSS 1.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -136,19 +136,19 @@ Twins (band+liq+mom+dd): NNNN 3.59, NXTT 4.31, SIEB 1.75, MCRB 1.86, WOK 1.095.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US POM (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-POM` (PASS), bound to ledger record `8b6f1a382cc6`; set `afc04753f5f1`.
-Signal close 3.12 (reference 1.61); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): GYRO 4.64, ICON 1.12, DFSC 3.765, YIBO 1.1499, ORIO 1.28.
+### US APUS (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-APUS` (PASS), bound to ledger record `71c904c6f831`; set `f4fbf1c463be`.
+Signal close 4.22 (reference 2.34); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): UPC 1.565, LEXX 4.46, MODD 2.08, HUDI 4.26, NNNN 3.95.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -156,19 +156,19 @@ Twins (band+liq+mom+dd): GYRO 4.64, ICON 1.12, DFSC 3.765, YIBO 1.1499, ORIO 1.2
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US MNDR (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-MNDR` (PASS), bound to ledger record `0e8f914f10f4`; set `8d2013a5963b`.
-Signal close 0.9216 (reference 0.505); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): GYGY 0.339, MSS 0.9899, BYSI 0.4728, TOPP 0.534, HPAI 0.231.
+### US BGL (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-BGL` (PASS), bound to ledger record `6d418967fc43`; set `1751796adfea`.
+Signal close 0.1743 (reference 0.088); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): UCL 0.324, KTTA 0.4935, IGC 0.2134, CNEY 0.4969, GHG 0.9518.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -176,19 +176,19 @@ Twins (band+liq+mom+dd): GYGY 0.339, MSS 0.9899, BYSI 0.4728, TOPP 0.534, HPAI 0
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US PDC (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-PDC` (PASS), bound to ledger record `1534d0b6253b`; set `6593021fd45d`.
-Signal close 0.77 (reference 0.519); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): CELU 0.618, RUBI 0.5244, IRIX 0.4159, ACTU 0.246, CHGA 0.7591.
+### US RETO (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-RETO` (PASS), bound to ledger record `bc478164ec4c`; set `3412a602e6d1`.
+Signal close 11.85 (reference 5.48); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): QVCG 8.87, PTHS 9.6, NFE 5.05, FCUV 5.4, NEGG 10.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -196,19 +196,19 @@ Twins (band+liq+mom+dd): CELU 0.618, RUBI 0.5244, IRIX 0.4159, ACTU 0.246, CHGA 
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US LOT (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-LOT` (PASS), bound to ledger record `e7a622e73847`; set `9923e5bb3fcb`.
-Signal close 0.2685 (reference 0.205); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): VTIX 0.4302, GENK 0.7341, CHGA 0.7591, VHUB 0.1862, ALAR 0.965.
+### US PWCM (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-PWCM` (PASS), bound to ledger record `11b63753bace`; set `a4f94e7d9051`.
+Signal close 0.48 (reference 0.351); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): SAEN 0.45, CWD 0.33, AURE 0.8256, GROV 0.7148, MDXH 0.1334.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -216,19 +216,19 @@ Twins (band+liq+mom+dd): VTIX 0.4302, GENK 0.7341, CHGA 0.7591, VHUB 0.1862, ALA
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US KIDZ (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-KIDZ` (PASS), bound to ledger record `df4a1d645f21`; set `05f040c22b33`.
-Signal close 1.03 (reference 0.649); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): EBON 1.38, IONR 2.275, JWEL 1.551, AZR 3.9, PODC 1.73.
+### US LICN (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-LICN` (PASS), bound to ledger record `7f51a4dd9200`; set `4a5be2533c75`.
+Signal close 1.35 (reference 1.01); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ARAI 2.01, FRMM 2.145, NSTR 1.32, ZSQR 1.6, IFRX 1.19.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -236,19 +236,19 @@ Twins (band+liq+mom+dd): EBON 1.38, IONR 2.275, JWEL 1.551, AZR 3.9, PODC 1.73.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US RETO (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-RETO` (PASS), bound to ledger record `dd30723dae9b`; set `6f3e17bec4c1`.
-Signal close 5.48 (reference 3.82); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom): JRI 11.08, TZOO 5.22, STHO 7.46, NUW 13.57, TVAI 10.5401.
+### US DDC (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-DDC` (PASS), bound to ledger record `1bfa322d8a28`; set `1432624df61e`.
+Signal close 1.36 (reference 0.691134); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): AZUL 4.23, HIHO 1.17, HOVR 1.24, CANG 1.45, CVM 1.39.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -256,19 +256,19 @@ Twins (band+liq+mom): JRI 11.08, TZOO 5.22, STHO 7.46, NUW 13.57, TVAI 10.5401.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US XCUR (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-XCUR` (PASS), bound to ledger record `2d302991a7d3`; set `7aee83e72c78`.
-Signal close 1.4 (reference 0.97); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): JCSE 1.69, BRIA 1.46, GYRO 4.64, YIBO 1.1499, PSHG 1.895.
+### US MNDR (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-MNDR` (PASS), bound to ledger record `66db3b844ed1`; set `5b8aabc3adba`.
+Signal close 1.38 (reference 0.922); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): SCOR 3.4, MNOV 1.61, SFWL 4.99, VCIG 3.1, CXAI 1.4.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -276,19 +276,19 @@ Twins (band+liq+mom+dd): JCSE 1.69, BRIA 1.46, GYRO 4.64, YIBO 1.1499, PSHG 1.89
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US NXAT (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-NXAT` (PASS), bound to ledger record `8fe9f34b794b`; set `0f6516474eaf`.
-Signal close 0.8604 (reference 0.645); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): PMAX 0.65, IMRN 0.925, AIMD 0.9373, UCL 0.2705, LNKS 0.6393.
+### US SLGL (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-SLGL` (PASS), bound to ledger record `7833a02867e5`; set `ae17a3353bf2`.
+Signal close 193.84 (reference 54.78); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): YORW 31.79, CCSI 40.88, MCFT 21.93, IRLA 41.62, COLL 24.51.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -296,19 +296,19 @@ Twins (band+liq+mom+dd): PMAX 0.65, IMRN 0.925, AIMD 0.9373, UCL 0.2705, LNKS 0.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US AEHL (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-AEHL` (PASS), bound to ledger record `44ede2a863b6`; set `62ff06937171`.
-Signal close 12.9 (reference 7.14); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): BNAI 9.38, TZOO 5.22, AUC 8.3, SLQT 7.62, PFL 6.78.
+### US NIPG (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-NIPG` (PASS), bound to ledger record `5dc2fea9bd63`; set `c994f68b2fe3`.
+Signal close 2.61 (reference 1.83); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ATHE 1.73, YAAS 3.95, AXIL 4.07, FATN 3.85, FKWL 1.49.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -316,19 +316,19 @@ Twins (band+liq+mom+dd): BNAI 9.38, TZOO 5.22, AUC 8.3, SLQT 7.62, PFL 6.78.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US AMOD (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-AMOD` (PASS), bound to ledger record `2c169b9f6e66`; set `68e834183a32`.
-Signal close 1.02 (reference 0.661); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): MKZR 1.04, UZX 1.02, TREO 2.54, LGVN 1.765, HIHO 1.15.
+### US CNTY (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-CNTY` (PASS), bound to ledger record `561d6eef0700`; set `b847dc4ddfd5`.
+Signal close 0.4901 (reference 0.31); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): AMST 0.5145, MNY 0.5149, BQ 0.4631, CTOR 0.5355, EVGN 0.3367.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -336,19 +336,19 @@ Twins (band+liq+mom+dd): MKZR 1.04, UZX 1.02, TREO 2.54, LGVN 1.765, HIHO 1.15.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US FOFO (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-FOFO` (PASS), bound to ledger record `b2e3032bf4b1`; set `4a94fb3eee49`.
-Signal close 2.56 (reference 1.86); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): YHGJ 3.54, BON 1.15, YIBO 1.1499, SANG 4.72, AYTU 2.67.
+### US CIGL (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-CIGL` (PASS), bound to ledger record `14ff3a1757df`; set `b0daf6dcb5a5`.
+Signal close 0.343 (reference 0.25); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ICMB 0.9577, PNBK 0.85, KTTA 0.4935, YCBD 0.3907, UCL 0.324.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -356,19 +356,19 @@ Twins (band+liq+mom+dd): YHGJ 3.54, BON 1.15, YIBO 1.1499, SANG 4.72, AYTU 2.67.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US RAYA (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-RAYA` (PASS), bound to ledger record `bff4a3552a17`; set `a842035a2c15`.
-Signal close 0.8747 (reference 0.655); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): LANV 0.55, XTNT 0.2221, MIRA 0.2111, INAB 0.781, AMSS 0.198.
+### US CBIO (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-CBIO` (PASS), bound to ledger record `aa88e0a05a34`; set `5680cc966dcd`.
+Signal close 18.97 (reference 13.06); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): VLRS 8.3, GRFS 8.58, ERII 7.08, RQI 11.65, JACK 15.13.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -376,19 +376,19 @@ Twins (band+liq+mom+dd): LANV 0.55, XTNT 0.2221, MIRA 0.2111, INAB 0.781, AMSS 0
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US MPU (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-MPU` (PASS), bound to ledger record `f5fe043bae15`; set `81a68b7a7c2e`.
-Signal close 7.18 (reference 5.03); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): FXAC 10.17, CCCT 9.85, LSE 5.35, TVA 10.69, OTAI 10.1.
+### US AEI (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-AEI` (PASS), bound to ledger record `dcccf14541d8`; set `aaef91bf620b`.
+Signal close 3.58 (reference 2.01); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): WYHG 3, SPHL 2.38, CXAI 1.4, LGCL 1.39, MNOV 1.61.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -396,19 +396,19 @@ Twins (band+liq+mom+dd): FXAC 10.17, CCCT 9.85, LSE 5.35, TVA 10.69, OTAI 10.1.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SCLX (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-SCLX` (PASS), bound to ledger record `3affd7dffdda`; set `f4f759d29ab9`.
-Signal close 0.909 (reference 0.645); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): TURB 0.7187, BCDA 0.7234, AZIO 0.3529, HKD 0.87, TELA 0.7201.
+### US EPSM (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-EPSM` (PASS), bound to ledger record `e7c620975c19`; set `4405d7df7566`.
+Signal close 1.02 (reference 0.765); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): NNNN 3.95, MBAI 2.16, BBCI 3.45, VCIG 3.1, SVRE 1.04.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -416,19 +416,19 @@ Twins (band+liq+mom+dd): TURB 0.7187, BCDA 0.7234, AZIO 0.3529, HKD 0.87, TELA 0
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US AIIO (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-AIIO` (PASS), bound to ledger record `65a495c57a86`; set `3ea42631b7be`.
-Signal close 7.33 (reference 5.17); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): AMTD 11.02, AP 6.3, AGCC 9.32, RYM 12.65, PTHS 9.94.
+### US SMMT (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-SMMT` (PASS), bound to ledger record `42780e47e5ee`; set `6453ade8efde`.
+Signal close 20.41 (reference 10.63); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): DECK 83.42, AFG 158.9, RYTM 117.8, FDX 316.04, CMS 70.83.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -436,19 +436,19 @@ Twins (band+liq+mom+dd): AMTD 11.02, AP 6.3, AGCC 9.32, RYM 12.65, PTHS 9.94.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US BBCI (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-BBCI` (PASS), bound to ledger record `72d4eeaf85cd`; set `d392d468d510`.
-Signal close 3.04 (reference 2.21); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): SVRE 1.23, UZX 1.02, AXNX 1.03, TREO 2.54, STKS 1.13.
+### US QUCY (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-QUCY` (PASS), bound to ledger record `ab4fdd6c63a4`; set `5491fe5419d3`.
+Signal close 0.9532 (reference 0.67); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): STXS 0.9589, ALDX 0.9594, TNYA 0.4039, RPID 0.745, BMEA 0.6575.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -456,19 +456,19 @@ Twins (band+liq+mom+dd): SVRE 1.23, UZX 1.02, AXNX 1.03, TREO 2.54, STKS 1.13.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SPRC (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-SPRC` (PASS), bound to ledger record `fd946e4a0e65`; set `8ae75694ebc0`.
-Signal close 1.4 (reference 0.179); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): VCIG 2.9, HIHO 1.15, TGL 2.63, UCAR 3.31, SWVL 4.32.
+### US BTQ (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-BTQ` (PASS), bound to ledger record `b39c434266f7`; set `5aaf73e416c6`.
+Signal close 1.86 (reference 1.36); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): PDYN 3.32, DNUT 3.1, CTMX 2.32, ECC 2.65, SERV 2.54.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -476,19 +476,19 @@ Twins (band+liq+mom+dd): VCIG 2.9, HIHO 1.15, TGL 2.63, UCAR 3.31, SWVL 4.32.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US GOVX (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-GOVX` (PASS), bound to ledger record `c4a86665cbcc`; set `1b5e3f354dcd`.
-Signal close 2.29 (reference 1.76); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): BGSF 3.51, NXGL 3.24, EZGO 1.42, PODC 1.73, NICM 4.09.
+### US KPRX (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-KPRX` (PASS), bound to ledger record `9b2556a5061a`; set `38f7032436ce`.
+Signal close 0.924 (reference 0.7); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): DCX 0.3472, TLPH 0.8591, PTIV 0.5108, PRSO 0.2617, CETX 0.5226.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -496,19 +496,19 @@ Twins (band+liq+mom+dd): BGSF 3.51, NXGL 3.24, EZGO 1.42, PODC 1.73, NICM 4.09.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SIDU (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-SIDU` (PASS), bound to ledger record `723e5c4d59df`; set `1439d70ccb2d`.
-Signal close 1.07 (reference 0.822); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): RWT 2.82, INDI 1.66, LAES 1.37, XTND 1.6, CWH 4.61.
+### US WKHS (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-WKHS` (PASS), bound to ledger record `39899345e637`; set `df533efc2da2`.
+Signal close 2.93 (reference 2.0); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): EDF 4.35, ORMP 3.79, SRG 1.59, RDNW 4.68, TUYA 1.52.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -516,19 +516,19 @@ Twins (band+liq+mom+dd): RWT 2.82, INDI 1.66, LAES 1.37, XTND 1.6, CWH 4.61.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US ECX (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-ECX` (PASS), bound to ledger record `1c8d3ba3d308`; set `d2c7bc8075f9`.
-Signal close 0.8069 (reference 0.585); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): HUMA 0.522, IBIO 0.9701, HRTX 0.3207, GNS 0.4292, FLNA 0.8236.
+### US TLSA (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-TLSA` (PASS), bound to ledger record `58ee32fe313d`; set `4761b0ea65fa`.
+Signal close 1.09 (reference 0.79); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): FPH 4.69, FLNT 3.5, NGEN 2.17, TSI 4.35, SNDL 1.36.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -536,19 +536,19 @@ Twins (band+liq+mom+dd): HUMA 0.522, IBIO 0.9701, HRTX 0.3207, GNS 0.4292, FLNA 
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US WXM (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-WXM` (PASS), bound to ledger record `3cbb268b0183`; set `1938ab650e7a`.
-Signal close 1.43 (reference 1.08); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): FCDH 2.38, DSY 2.59, WTF 1.6, ATHR 1.28, MLGO 1.64.
+### US CABO (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-CABO` (PASS), bound to ledger record `b3955c4a5640`; set `53049814f0f6`.
+Signal close 3.08 (reference 2.07); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): ATOM 2.69, GNPX 1.96, QMLS 2.19, CCIF 1.39, SCYX 2.625.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -556,19 +556,19 @@ Twins (band+liq+mom+dd): FCDH 2.38, DSY 2.59, WTF 1.6, ATHR 1.28, MLGO 1.64.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US HUDI (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-HUDI` (PASS), bound to ledger record `347820432be9`; set `c871d3e3063f`.
-Signal close 3.8 (reference 0.498); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): RECT 1.38, JL 4.64, RSSS 3.14, BRIA 1.46, ICON 1.12.
+### US DAVA (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-DAVA` (PASS), bound to ledger record `7b0c6de668f6`; set `5b4b66e76518`.
+Signal close 1.87 (reference 1.32); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): CRVO 2, MNTS 2.58, ZKH 2.04, PYXS 2.2, DTI 1.81.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -576,19 +576,19 @@ Twins (band+liq+mom+dd): RECT 1.38, JL 4.64, RSSS 3.14, BRIA 1.46, ICON 1.12.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US FISN (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-FISN` (PASS), bound to ledger record `305154aaa618`; set `edbc035d37f5`.
-Signal close 3.8 (reference 2.83); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): PYXS 2.12, AZUL 4.12, NERV 2.44, SPWR 1.88, FTFT 3.55.
+### US DTCX (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-DTCX` (PASS), bound to ledger record `1ab3c4a99bb8`; set `daced918b7ce`.
+Signal close 1.09 (reference 0.83); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): IVF 1.79, ODYS 1.77, TULP 2.21, LFT 3.79, WATR 1.27.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -596,19 +596,19 @@ Twins (band+liq+mom+dd): PYXS 2.12, AZUL 4.12, NERV 2.44, SPWR 1.88, FTFT 3.55.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US GMEX (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-GMEX` (PASS), bound to ledger record `6e4a6bf8a224`; set `70eeab7dc206`.
-Signal close 2.34 (reference 0.135); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): STKS 1.13, LEXX 4.32, NCRA 1.51, SWVL 4.32, MNOV 1.49.
+### US MCRP (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-MCRP` (PASS), bound to ledger record `03433a4771b8`; set `afca6fd74fac`.
+Signal close 0.422 (reference 0.322); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): AZTR 0.75, IVDA 0.2, AIFF 0.917, TELA 0.7926, WETH 0.805.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -616,19 +616,19 @@ Twins (band+liq+mom+dd): STKS 1.13, LEXX 4.32, NCRA 1.51, SWVL 4.32, MNOV 1.49.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US YAAS (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-YAAS` (PASS), bound to ledger record `554fe4eaa84c`; set `fd1e0a1c2db2`.
-Signal close 3.7 (reference 0.691); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): DSWL 3.075, PSHG 1.895, DFSC 3.765, ELOG 2.32, JL 4.64.
+### US XELB (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-XELB` (PASS), bound to ledger record `f09ae7707c20`; set `2ac39f007654`.
+Signal close 0.48 (reference 0.353); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): BRFH 0.85, PMAX 0.6211, PLAG 0.3562, CDTG 0.973, RAIN 0.657.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -636,19 +636,19 @@ Twins (band+liq+mom+dd): DSWL 3.075, PSHG 1.895, DFSC 3.765, ELOG 2.32, JL 4.64.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SGLY (2026-11-27) - sealed 2026-11-27T22:56:00Z, cutoff 2026-11-30T13:30:00Z
-Decision `SCAN-US-2026-11-27-G2_RET30-SGLY` (PASS), bound to ledger record `39bec2f135d9`; set `786574b8a505`.
-Signal close 4.03 (reference 0.35); entry: the next session's opening print.
-Tag: 29 flags today vs trailing median 14.0 -> hot_day = True.
-Twins (band+liq+mom+dd): DSWL 3.075, ICON 1.12, YIBO 1.1499, ELOG 2.32, SANG 4.72.
+### US TOPS (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-TOPS` (PASS), bound to ledger record `58fff654baec`; set `340be69a05b1`.
+Signal close 3.47 (reference 2.66); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): AWX 2.77, MGLD 1.98, DSWL 2.9923, YHGJ 3.48, DFSC 4.05.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -656,19 +656,79 @@ Twins (band+liq+mom+dd): DSWL 3.075, ICON 1.12, YIBO 1.1499, ELOG 2.32, SANG 4.7
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.299 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.225 | NEXT1 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO GNS (2026-11-29) - sealed 2026-11-30T00:27:08Z, cutoff 2026-11-30T02:00:00Z
-Decision `SCAN-CRYPTO-2026-11-29-G2_RET30-GNS` (PASS), bound to ledger record `650c6839b843`; set `c45073dac15b`.
-Signal close 0.418 (reference 0.254); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.37 at 2026-11-30T00:27:11Z.
+### US AIRS (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-AIRS` (PASS), bound to ledger record `08ae374c5b58`; set `b07503c00285`.
+Signal close 0.9187 (reference 0.658); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): BXBL 0.9102, LX 0.512, GPUS 0.1337, BATL 0.5794, CRBU 0.355.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.154 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### US NIVF (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-NIVF` (PASS), bound to ledger record `6de7c0e680e3`; set `2227c40ca088`.
+Signal close 1.25 (reference 0.014); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): PYXS 2.2, TMCR 2.57, HIHO 1.17, DTI 1.81, MNTS 2.58.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.154 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### US WHLR (2026-11-30) - sealed 2026-11-30T22:56:31Z, cutoff 2026-12-01T13:30:00Z
+Decision `SCAN-US-2026-11-30-G2_RET30-WHLR` (PASS), bound to ledger record `c1fd8aa45a20`; set `e4a6cae6f6e1`.
+Signal close 1.24 (reference 0.403); entry: the next session's opening print.
+Tag: 32 flags today vs trailing median 15.0 -> hot_day = True.
+Twins (band+liq+mom+dd): AIXI 1.52, LNSR 4.17, JRVR 2.79, GFUZ 4.58, NSTR 1.32.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.154 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.200 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.040 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.287 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.232 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### CRYPTO EUL (2026-11-30) - sealed 2026-12-01T00:27:12Z, cutoff 2026-12-01T02:00:00Z
+Decision `SCAN-CRYPTO-2026-11-30-G2_RET30-EUL` (PASS), bound to ledger record `a32b6ab50411`; set `cf1f9e8ac80e`.
+Signal close 1.32 (reference 0.687); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 1.286 at 2026-12-01T00:27:15Z.
 Tag: 1 flags today vs trailing median 1.0 -> hot_day = False.
-Twins (band+liq+mom+dd): SCR 0.0164, SNX 0.1405, COW 0.0965, TREE 0.0272, EDU 0.0471.
+Twins (band+liq): ENS 3.4, CVX 1.13, CRWVB 48.39, RKLBB 54.7, KSTRB 20.08.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -684,11 +744,11 @@ Twins (band+liq+mom+dd): SCR 0.0164, SNX 0.1405, COW 0.0965, TREE 0.0272, EDU 0.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### IDX KONI (2026-11-30) - sealed 2026-11-30T10:28:17Z, cutoff 2026-12-01T01:45:00Z
-Decision `SCAN-2026-11-30-F1_ARA-KONI` (PASS), bound to ledger record `6e4bd2676ad4`; set `733e040e4229`.
-Signal close 2030 (reference 1625.0); entry: the next session's closing auction, if traded and not locked at ARA.
+### IDX DOID (2026-12-01) - sealed 2026-12-01T10:27:52Z, cutoff 2026-12-02T01:45:00Z
+Decision `SCAN-2026-12-01-F1_ARA-DOID` (PASS), bound to ledger record `42b1e77187c3`; set `87bf009e568a`.
+Signal close 143 (reference 106.0); entry: the next session's closing auction, if traded and not locked at ARA.
 Tag: 4 flags today vs trailing median 5.0 -> hot_day = False.
-Twins (band+liq+mom+dd): BMHS 204, TALF 760, ALDO 1670, PEHA 280, LPIN 462.
+Twins (band+liq+mom+dd): RMKO 172, CARS 85, SDMU 54, PJHB 114, DSFI 73.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -699,16 +759,16 @@ Twins (band+liq+mom+dd): BMHS 204, TALF 760, ALDO 1670, PEHA 280, LPIN 462.
 | RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
 | DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
 | DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.205 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.209 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### IDX TFCO (2026-11-30) - sealed 2026-11-30T10:28:17Z, cutoff 2026-12-01T01:45:00Z
-Decision `SCAN-2026-11-30-F1_ARA-TFCO` (PASS), bound to ledger record `a8f293304f32`; set `0f1b733727d1`.
-Signal close 1360 (reference 1090.0); entry: the next session's closing auction, if traded and not locked at ARA.
+### IDX TFCO (2026-12-01) - sealed 2026-12-01T10:27:52Z, cutoff 2026-12-02T01:45:00Z
+Decision `SCAN-2026-12-01-F1_ARA-TFCO` (PASS), bound to ledger record `480f90736477`; set `961bf1dc26b8`.
+Signal close 1700 (reference 1360.0); entry: the next session's closing auction, if traded and not locked at ARA.
 Tag: 4 flags today vs trailing median 5.0 -> hot_day = False.
-Twins (band+liq+mom+dd): GOOD 264, LPCK 424, IMAS 690, UCID 380, IDPR 208.
+Twins (band+liq+mom+dd): AMOR 330, OBAT 242, KBLM 330, PANS 1550, GOOD 266.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -719,16 +779,16 @@ Twins (band+liq+mom+dd): GOOD 264, LPCK 424, IMAS 690, UCID 380, IDPR 208.
 | RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
 | DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
 | DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.205 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.209 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### IDX INPS (2026-11-30) - sealed 2026-11-30T10:28:17Z, cutoff 2026-12-01T01:45:00Z
-Decision `SCAN-2026-11-30-F1_ARA-INPS` (PASS), bound to ledger record `4b0268201c67`; set `f4bc203ff586`.
-Signal close 1705 (reference 1550.0); entry: the next session's closing auction, if traded and not locked at ARA.
+### IDX MSIE (2026-12-01) - sealed 2026-12-01T10:27:52Z, cutoff 2026-12-02T01:45:00Z
+Decision `SCAN-2026-12-01-F1_ARA-MSIE` (PASS), bound to ledger record `d446fad55026`; set `1da04aabc777`.
+Signal close 93 (reference 85.0); entry: the next session's closing auction, if traded and not locked at ARA.
 Tag: 4 flags today vs trailing median 5.0 -> hot_day = False.
-Twins (band+liq+mom+dd): TBIG 1320, VOKS 500, SOTS 650, YUPI 1290, SUNI 650.
+Twins (band+liq+mom+dd): KIOS 66, SLIS 58, JAWA 114, PLAN 52, SOFA 192.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -739,7 +799,27 @@ Twins (band+liq+mom+dd): TBIG 1320, VOKS 500, SOTS 650, YUPI 1290, SUNI 650.
 | RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
 | DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
 | DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.205 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.209 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### IDX INPS (2026-12-01) - sealed 2026-12-01T10:27:52Z, cutoff 2026-12-02T01:45:00Z
+Decision `SCAN-2026-12-01-F1_ARA-INPS` (PASS), bound to ledger record `909d6efbe66e`; set `042879fdb56e`.
+Signal close 1875 (reference 1705.0); entry: the next session's closing auction, if traded and not locked at ARA.
+Tag: 4 flags today vs trailing median 5.0 -> hot_day = False.
+Twins (band+liq+mom+dd): TBIG 1365, SOTS 660, PNIN 605, SUNI 655, VOKS 466.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.183 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.359 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.311 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.209 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
@@ -748,44 +828,44 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-11-25-G2_RET30-TOPP | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
-| US-2026-11-25-G2_RET30-FCUV | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.50 |
-| US-2026-11-25-G2_RET30-NXAT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.67, BEATS_TWINS_1=1 |
-| US-2026-11-25-G2_RET30-RAYA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=? |
-| US-2026-11-25-G2_RET30-ALGS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.50 |
-| US-2026-11-25-G2_RET30-SVRE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-11-25-G2_RET30-GLXG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.25, BEATS_TWINS_1=0/0.50 |
-| US-2026-11-25-G2_RET30-RADX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.50 |
-| US-2026-11-25-G2_RET30-DKI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
-| US-2026-11-25-G2_RET30-BYAH | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=1/0.40 |
-| US-2026-11-25-G2_RET30-KYNB | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
-| US-2026-11-25-G2_RET30-SLSN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
-| US-2026-11-25-G2_RET30-LONA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1 |
-| US-2026-11-25-G2_RET30-TRAW | NEXT1 | UNRESOLVABLE (recorded signal close 0.267 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
-| US-2026-11-25-G2_RET30-CGTX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0 |
-| US-2026-11-25-G2_RET30-BBCI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
-| US-2026-11-25-G2_RET30-TMCR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-11-25-G2_RET30-RMTX | NEXT1 | UNRESOLVABLE (recorded signal close 25.99 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
-| US-2026-11-25-G2_RET30-CURR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-11-25-G2_RET30-JDZG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.33, BEATS_TWINS_1=0 |
-| US-2026-11-25-G2_RET30-MWYN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-11-25-G2_RET30-FNUC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0 |
-| CRYPTO-2026-11-26-G2_RET30-INIT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| CRYPTO-2026-11-08-G2_RET30-GNS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-27-G2_RET30-PORTAL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| CRYPTO-2026-11-27-G2_RET30-HAEDAL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| CRYPTO-2026-11-27-G2_RET30-ACE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| CRYPTO-2026-11-09-G2_RET30-INIT | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-09-G2_RET30-SOXLB | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| 2026-11-02-F1_ARA-DFAM | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| 2026-11-02-F1_ARA-AKPI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| 2026-11-02-F1_ARA-ROCK | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| 2026-11-17-F1_ARA-NAYZ | BASE5 | RESOLVED | TRADED | -3.06% | -6.18% | +3.12% | RUN30_5=1/0.00, FADE10_5=0/0.40, GAIN0_5=0/0.20, BEATS_TWINS_5=1/0.60 |
-| 2026-11-19-F1_ARA-PTSP | BASE5 | RESOLVED | TRADED | -14.40% | -1.92% | -12.48% | RUN30_5=0/0.00, FADE10_5=1/0.20, GAIN0_5=0/0.80, BEATS_TWINS_5=0/0.60 |
-| 2026-11-20-F1_ARA-TGUK | BASE5 | RESOLVED | TRADED | -12.47% | -3.85% | -8.62% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
-| 2026-11-20-F1_ARA-YUPI | BASE5 | RESOLVED | TRADED | +11.24% | -0.82% | +12.07% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.20, BEATS_TWINS_5=1/0.60 |
-| 2026-11-20-F1_ARA-MASB | BASE5 | RESOLVED | TRADED | -10.40% | -1.60% | -8.80% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
-| 2026-11-27-F1_ARA-PSDN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| 2026-11-27-F1_ARA-SOSS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| 2026-11-27-F1_ARA-INPS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-11-27-G2_RET30-DCX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.40, BEATS_TWINS_1=0/0.60 |
+| US-2026-11-27-G2_RET30-POM | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| US-2026-11-27-G2_RET30-MNDR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.25, UP10_1=1/0.00, BEATS_TWINS_1=1/0.50 |
+| US-2026-11-27-G2_RET30-PDC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.25, BEATS_TWINS_1=1/0.50 |
+| US-2026-11-27-G2_RET30-LOT | NEXT1 | UNRESOLVABLE (recorded signal close 0.2685 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
+| US-2026-11-27-G2_RET30-KIDZ | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| US-2026-11-27-G2_RET30-RETO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
+| US-2026-11-27-G2_RET30-XCUR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.50 |
+| US-2026-11-27-G2_RET30-NXAT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.25, UP10_1=0/0.00, BEATS_TWINS_1=0/0.50 |
+| US-2026-11-27-G2_RET30-AEHL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
+| US-2026-11-27-G2_RET30-AMOD | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| US-2026-11-27-G2_RET30-FOFO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-11-27-G2_RET30-RAYA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.67, BEATS_TWINS_1=0 |
+| US-2026-11-27-G2_RET30-MPU | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0 |
+| US-2026-11-27-G2_RET30-SCLX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.50, BEATS_TWINS_1=1/0.50 |
+| US-2026-11-27-G2_RET30-AIIO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-11-27-G2_RET30-BBCI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
+| US-2026-11-27-G2_RET30-SPRC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
+| US-2026-11-27-G2_RET30-GOVX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.40 |
+| US-2026-11-27-G2_RET30-SIDU | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=1/0.40 |
+| US-2026-11-27-G2_RET30-ECX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.33, UP10_1=0/0.00, BEATS_TWINS_1=0 |
+| US-2026-11-27-G2_RET30-WXM | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.40, BEATS_TWINS_1=0/0.40 |
+| US-2026-11-27-G2_RET30-HUDI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-11-27-G2_RET30-FISN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
+| US-2026-11-27-G2_RET30-GMEX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| US-2026-11-27-G2_RET30-YAAS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1 |
+| US-2026-11-27-G2_RET30-SGLY | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.25, UP10_1=0/0.00, BEATS_TWINS_1=0/0.50 |
+| CRYPTO-2026-11-10-G2_RET30-INIT | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| CRYPTO-2026-11-24-G2_RET30-ATM | BASE5 | RESOLVED | TRADED | -21.49% | +2.65% | -24.14% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| CRYPTO-2026-11-29-G2_RET30-GNS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| 2026-11-03-F1_ARA-TMPO | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-03-F1_ARA-FLMC | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-03-F1_ARA-AIMS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-03-F1_ARA-BSWD | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-23-F1_ARA-TRIN | BASE5 | RESOLVED | TRADED | -4.71% | +7.97% | -12.68% | RUN30_5=0/0.20, FADE10_5=0/0.00, GAIN0_5=0/0.80, BEATS_TWINS_5=0/0.40 |
+| 2026-11-23-F1_ARA-CDIA | BASE5 | RESOLVED | TRADED | +8.66% | +8.10% | +0.56% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.80, BEATS_TWINS_5=0/0.60 |
+| 2026-11-23-F1_ARA-CUAN | BASE5 | RESOLVED | TRADED | +9.24% | +4.62% | +4.62% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.80, BEATS_TWINS_5=1/0.40 |
+| 2026-11-30-F1_ARA-KONI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| 2026-11-30-F1_ARA-TFCO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
+| 2026-11-30-F1_ARA-INPS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
 
