@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T10:34:48Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-01T23:06:52Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 52 (FIRE 22, ABSTAIN 30) over 19 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 29, SEALED 52, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 6, SKIP_REPEAT_90D 6; coverage gaps 1.
+Sets 54 (FIRE 22, ABSTAIN 32) over 20 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 31, SEALED 54, SKIP_NOT_OPERATING 11, SKIP_LATE 2, SKIP_NO_TICKER 7, SKIP_REPEAT_90D 6; coverage gaps 1.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -103,20 +103,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4_SHARP CUE (Cue Biopharma, Inc.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-481994`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 8.16 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-481994` by Sarraf Pasha (director); purchases USD 99,015; top executive no; holding up +46.9%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-481994.
-Twins (band+liq+mom+dd): HMH 11.94, CIM 6.84, CGEM 10.75, XPRO 12.32, ILPT 5.66, ADUR 8.42, FTH 9.32, PXED 18.95, SUPV 5.26, AGRO 8.37, ADIG 9.95, HPP 8.36, ODD 13.75, STDN 8.23, JANX 11.37, GLUE 9.23, ARCT 8.89, CLPT 7.47, NMAX 7.18, PRE 10.36.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP PNNT (PENNANTPARK INVESTMENT CORP) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-482015`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 3.04 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-482015` by PENN ARTHUR H (Chairman); purchases USD 202,882; top executive no; holding up +6.3%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-482015.
-Twins (band+liq+mom+dd): HNST 4.7, MLCO 4.4, CLNE 1.58, LRMR 3.29, GAU 1.96, ACB 4.23, EVGO 1.5, SABR 1.84, GEVO 1.68, GOGO 2.81, GROY 2.69, PLTK 2.31, HUCK 3.23, IRD 4.45, CIG 2.03, LXEO 3.97, AKAN 4.62, TSHA 4.19, IMRX 4.18, TV 2.1.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
 ### FORM4_SHARP PFLT (PennantPark Floating Rate Capital Ltd.) - filed 2026-11-30, sealed 2026-12-01T10:34:24Z, cutoff 2026-12-01T14:15:00Z
 Set `CAT-FORM4_SHARP-0001193125-26-482016`, scan `SCAN-US-2026-11-30-G2_RET30`; signal close 6.52 on 2026-11-30; entry: the entry session's opening print (2026-12-01). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001193125-26-482016` by PENN ARTHUR H (Chairman and CEO); purchases USD 206,936; top executive yes; holding up +9.3%.
@@ -207,4 +193,18 @@ Form 4 `0001900445-26-000008` by Zhang Jason Gechen (President); purchases USD 9
 Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 1; parent CAT-FORM4-0001900445-26-000008.
 Twins (band+liq+mom+dd): PURR 7.74, CIFR 6.32, RDW 6.73, PL 11.75, HIMS 15.42, CLSK 5.1, QBTS 8.12, FSLY 17.72, MARA 5.77, SKYD 6.54, CAI 18.18, BMNR 13.46, HBM 18.92, ASST 14.87, IOVA 7.19, FIG 17.07, EMBJ 19.1, IBRX 5.62, UMC 13.8, RGTI 8.91.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
+
+### SEC13D LFS (LEIFRAS Co., Ltd.) - accepted 2026-12-01T06:02:48-05:00, sealed 2026-12-01T23:06:49Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-SEC13D-0001104659-26-132975`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 1.82 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20.
+Filing `0001104659-26-132975` by Oriental Land Innovations Co., Ltd.; Item 4 intent words: board, acquisition, nominate, director.
+Coverage **ABSTAIN** (MICROCAP); pre-entry move +4.60%, market value USD 47.6M, dilution filings 0.
+Twins (band+liq+mom+dd): HBNB 4.44, CLPR 2.7, ROC 3.37, PETZ 1.02, CHNR 3.19.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D LGHL (Lion Group Holding Ltd) - accepted 2026-12-01T06:57:03-05:00, sealed 2026-12-01T23:06:49Z, cutoff 2026-12-02T14:15:00Z
+Set `CAT-SEC13D-0002163488-26-000002`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 0.9878 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20.
+Filing `0002163488-26-000002` by Prospero Holding Ltd; Item 4 intent words: board, acquisition.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +3.00%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): PRZO 0.3871, DARE 0.33, BEEM 0.635, QNME 0.1306, MDXH 0.135.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
