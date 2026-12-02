@@ -1,23 +1,23 @@
 # PREMOVE_SHADOW_v1: prospective shadow trial (paper only)
 
-Generated 2026-12-01T00:28:13Z from `paper/premove_shadow.jsonl`. Protocol `research/PREMOVE_SHADOW_v1/protocol.json`.
+Generated 2026-12-02T00:27:01Z from `paper/premove_shadow.jsonl`. Protocol `research/PREMOVE_SHADOW_v1/protocol.json`.
 
 **What are we predicting?** Each day, which five crypto pairs (not already up 10% today or 20% this week) will close above a volatility-scaled barrier (at least +10%) before closing below the mirror barrier, within 5 days.
 
 **What counts as success?** At the frozen end of the trial, the sequence arm beats the summary arm's early hit rate by at least 1% with a paired 95% interval above zero, and catches more distinct episodes. Order matters only if it also beats the shuffled control.
 
-**What evidence so far?** 31 days sealed, 26 resolved. Status: accumulating. No decision is taken before the end.
+**What evidence so far?** 32 days sealed, 27 resolved. Status: accumulating. No decision is taken before the end.
 
 Trial: decisions 2026-10-30 to 2027-10-29, final outcomes due 2027-11-05.
 
 | Arm (early population) | Alerts | Upside hits | Censored | Hit rate | Distinct episodes |
 |---|---:|---:|---:|---:|---:|
-| summary | 130 | 1 | 0 | 0.77% | 1 |
-| sequence | 130 | 1 | 0 | 0.77% | 1 |
-| shuffled | 130 | 1 | 0 | 0.77% | 1 |
+| summary | 135 | 2 | 0 | 1.48% | 1 |
+| sequence | 135 | 2 | 0 | 1.48% | 1 |
+| shuffled | 135 | 2 | 0 | 1.48% | 1 |
 
-Latest sealed day 2026-11-30 (422 early candidates):
+Latest sealed day 2026-12-01 (417 early candidates):
 
-- summary: BTTCUSDT, PDDBUSDT, AAPLBUSDT, NFLXBUSDT, SUNUSDT
-- sequence: BTTCUSDT, NFLXBUSDT, GMXUSDT, AAPLBUSDT, SUNUSDT
-- shuffled: BTTCUSDT, AAPLBUSDT, GMXUSDT, NFLXBUSDT, PDDBUSDT
+- summary: AAPLBUSDT, BTTCUSDT, PDDBUSDT, AMZNBUSDT, SUNUSDT
+- sequence: BTTCUSDT, AAPLBUSDT, SUNUSDT, PDDBUSDT, AMZNBUSDT
+- shuffled: BTTCUSDT, AAPLBUSDT, PDDBUSDT, RESOLVUSDT, SUNUSDT
