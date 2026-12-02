@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-02T23:06:11Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-02T23:06:42Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -24,7 +24,7 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 86 over 19 signal sessions; events seen: SEALED 86, SKIP_REPEAT_90D 77, SKIP_NO_TICKER 99, SKIP_NOT_IN_UNIVERSE 53, SKIP_NOT_OPERATING 1; coverage gaps 1.
+Sets 90 over 20 signal sessions; events seen: SEALED 90, SKIP_REPEAT_90D 77, SKIP_NO_TICKER 101, SKIP_NOT_IN_UNIVERSE 56, SKIP_NOT_OPERATING 1; coverage gaps 1.
 - MEAN (signed edge over the twins) +10.08% over 6 pairs: **accumulating (no look reached)**
 - WIN_RATE 4 of 6 (66.7%): **accumulating (no look reached)**
 
@@ -106,34 +106,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4_SHARP NAT (NORDIC AMERICAN TANKERS Ltd) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
-Set `CAT-FORM4_SHARP-0000919574-26-008314`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 6.78 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0000919574-26-008314` by Hansson Alexander (director); purchases USD 1,374,000; top executive no; holding up +3.2%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0000919574-26-008314.
-Twins (band+liq+mom+dd): ARR 11.74, FLG 10.17, NTLA 10.86, BXMT 10.54, DXC 14.71, TIC 10.07, MRVI 6.88, JMKE 17.85, SRAD 12.21, NOV 17.59, SBH 18.08, YELP 19.61, LKQ 19.41, CRK 12.98, HAPN 15.1, KT 16.35, BXDC 15.79, TALO 15.56, VIR 10.07, DOLE 12.89.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP TRMD (TORM plc) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
-Set `CAT-FORM4_SHARP-0000919574-26-008320`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 35.38 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0000919574-26-008320` by Smith Simon Mackenzie (director); purchases USD 100,491; top executive no; holding up n/a.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0000919574-26-008320.
-Twins (band+liq+mom+dd): GRBK 57.1, AX 86.17, DGII 57.46, WOR 58.6, CXT 54.5, NCNO 20.19, BL 26.37, NGVT 59.4, MC 52.79, YETI 36.91, OPLN 34.46, LEA 105.25, ROAD 76.52, SLDE 24.3, WK 67.21, TILE 31.05, OTEX 23.12, RHI 36.01, LINE 32.71, INSP 56.31.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP PLUG (PLUG POWER INC) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-133110`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 1.15 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-133110` by Crespo Jose Luis (CEO & President); purchases USD 108,500; top executive yes; holding up +32.5%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001104659-26-133110.
-Twins (band+liq+mom+dd): SMR 3.85, STLA 3.7, BTDR 3.94, NIO 2.68, ACHR 3.51, ONDS 4.31, JOBY 4.09.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### FORM4_SHARP BHR (Braemar Hotels & Resorts Inc.) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-133376`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 1.72 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-133376` by Stockton Richard J (President and CEO); purchases USD 88,000; top executive yes; holding up +4.3%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001104659-26-133376.
-Twins (band+liq+mom+dd): ENTX 3.62, POWW 2.79, VANI 1.34, IPSC 1.97, ELOG 2.49, LVWR 1.83, USEA 3.59, SABS 3.44, ARQ 3.06, NGEN 2.24, CMRC 3.49, AFCG 3.545, COSM 2.85, VTSI 4.35, RSSS 3.14, WKHS 3.6, SAGT 1.03, BOLD 2.67, SNDL 1.33, SJT 4.89.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
 ### FORM4_SHARP FLNC (Fluence Energy, Inc.) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
 Set `CAT-FORM4_SHARP-0001104659-26-133458`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 5.84 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001104659-26-133458` by BULLS HERMAN E (director); purchases USD 131,750; top executive no; holding up +14.7%.
@@ -210,4 +182,32 @@ Form 4 `0001683168-26-009210` by Evans Allan Thomas (Chief Executive Officer); p
 Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 3; routine owners 0 of 1; parent CAT-FORM4-0001683168-26-009210.
 Twins (band+liq+mom+dd): QMCO 13.79, AESI 5.77, DNA 7.66, XE 9.41, ETOR 19.37, QUBT 5.33, NVCR 10.975, OMDA 12.3, HMY 13.85, AADX 8.83, BETA 18.6, GPRE 11.08, SSL 11.9, ACCV 11.88, IE 6.19, NRIX 14.85, UEC 6.39, ALHC 6.155, CSIQ 5.3, OMER 14.7.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
+
+### DILUTION_8K SLE - event `0001437749-26-038615`, accepted 2026-12-02T08:00:17-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
+Set `CAT-DILUTION_8K-0001437749-26-038615`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 4.38 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +2.82%.
+Twins (band+liq+mom+dd): LUNG 2.68, LZM 3.65, BCYC 3.4, TLYS 4.14, OM 3.84.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K NTRP - event `0001493152-26-054912`, accepted 2026-12-02T08:00:23-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
+Set `CAT-DILUTION_8K-0001493152-26-054912`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 1.095 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +27.33%.
+Twins (band+liq+mom+dd): HUDI 4.095, GNPX 2.2, CREX 2.05, HTCR 1.26, AQMS 1.33.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K ACHR - event `0001104659-26-133615`, accepted 2026-12-02T08:07:47-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
+Set `CAT-DILUTION_8K-0001104659-26-133615`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 3.51 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): PLUG 1.215, NIO 2.52, BTDR 4.1, SMR 3.84.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K ZETA - event `0001193125-26-485185`, accepted 2026-12-02T16:05:14-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
+Set `CAT-DILUTION_8K-0001193125-26-485185`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 37.05 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): MSI 560.12, TOST 35.08, RPM 106.58, GILD 174.21, RCL 330.65.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
