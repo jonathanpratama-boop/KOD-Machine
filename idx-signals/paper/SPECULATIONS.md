@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-02T23:02:35Z from `paper/speculations.jsonl`: 604 sets sealed, 1044 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-03T00:27:41Z from `paper/speculations.jsonl`: 606 sets sealed, 1044 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 49; NEXT1: 390.
 | UP10_1 | 390 | 0.233 | 0.063 | 0.233 | 0.1870 | 0.2500 | 0.1885 |
 | BEATS_TWINS_1 | 380 | 0.445 | 0.499 | 0.500 | 0.2500 | 0.2500 | 0.2490 |
 
-## CRYPTO: 30 sets over 21 signal sessions (2026-10-27 .. 2026-11-30, 0.83 sets per scan)
+## CRYPTO: 32 sets over 22 signal sessions (2026-10-27 .. 2026-12-02, 0.86 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -66,7 +66,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.191 (register per-session sd) | 820 | 132 | 33 | 44 |
+| 0.191 (register per-session sd) | 820 | 132 | 33 | 42 |
 
 PATH20 windows resolved: 12; NEXT1: 28.
 
@@ -544,11 +544,11 @@ Twins (band+liq+mom+dd): IIF 24.01, MGRT 151, BME 47.38, ASIC 26.65, NRP 119.3.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO EUL (2026-11-30) - sealed 2026-12-01T00:27:12Z, cutoff 2026-12-01T02:00:00Z
-Decision `SCAN-CRYPTO-2026-11-30-G2_RET30-EUL` (PASS), bound to ledger record `a32b6ab50411`; set `cf1f9e8ac80e`.
-Signal close 1.32 (reference 0.687); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 1.286 at 2026-12-01T00:27:15Z.
-Tag: 1 flags today vs trailing median 1.0 -> hot_day = False.
-Twins (band+liq): ENS 3.4, CVX 1.13, CRWVB 48.39, RKLBB 54.7, KSTRB 20.08.
+### CRYPTO MEME (2026-12-02) - sealed 2026-12-03T00:27:30Z, cutoff 2026-12-03T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-02-G2_RET30-MEME` (PASS), bound to ledger record `353c534636aa`; set `07f13c51d415`.
+Signal close 0.000605 (reference 0.00029); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.000618 at 2026-12-03T00:27:35Z.
+Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
+Twins (band+liq+mom+dd): SOLV 0.003965, BTTC 3e-07, F 0.002149, BANANAS31 0.004776, ANIME 0.002252.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -558,8 +558,28 @@ Twins (band+liq): ENS 3.4, CVX 1.13, CRWVB 48.39, RKLBB 54.7, KSTRB 20.08.
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
 | RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
 | DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.615 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.231 | NEXT1 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.607 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.214 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### CRYPTO MARSCOIN (2026-12-02) - sealed 2026-12-03T00:27:30Z, cutoff 2026-12-03T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-02-G2_RET30-MARSCOIN` (PASS), bound to ledger record `07aab26629c2`; set `67e1d9048139`.
+Signal close 0.0469 (reference 0.0341); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.0488 at 2026-12-03T00:27:35Z.
+Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
+Twins (band+liq+mom): DODO 0.03877, NIGHT 0.04764, U 0.9999, XPL 0.04548, JST 0.15625.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.185 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.607 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.214 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
