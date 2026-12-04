@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-03T10:34:34Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-04T00:48:43Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 54 (FIRE 22, ABSTAIN 32) over 20 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 35, SEALED 54, SKIP_NOT_OPERATING 13, SKIP_LATE 2, SKIP_NO_TICKER 9, SKIP_REPEAT_90D 6; coverage gaps 1.
+Sets 56 (FIRE 22, ABSTAIN 34) over 21 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 35, SEALED 56, SKIP_NOT_OPERATING 13, SKIP_LATE 2, SKIP_NO_TICKER 9, SKIP_REPEAT_90D 6; coverage gaps 1.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -106,20 +106,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4_SHARP UMAC (Unusual Machines, Inc.) - filed 2026-12-01, sealed 2026-12-02T10:34:13Z, cutoff 2026-12-02T14:15:00Z
-Set `CAT-FORM4_SHARP-0001683168-26-009210`, scan `SCAN-US-2026-12-01-G2_RET30`; signal close 10.98 on 2026-12-01; entry: the entry session's opening print (2026-12-02). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001683168-26-009210` by Evans Allan Thomas (Chief Executive Officer); purchases USD 991,590; top executive yes; holding up +60.4%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 3; routine owners 0 of 1; parent CAT-FORM4-0001683168-26-009210.
-Twins (band+liq+mom+dd): QMCO 13.79, AESI 5.77, DNA 7.66, XE 9.41, ETOR 19.37, QUBT 5.33, NVCR 10.975, OMDA 12.3, HMY 13.85, AADX 8.83, BETA 18.6, GPRE 11.08, SSL 11.9, ACCV 11.88, IE 6.19, NRIX 14.85, UEC 6.39, ALHC 6.155, CSIQ 5.3, OMER 14.7.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
-
-### DILUTION_8K SLE - event `0001437749-26-038615`, accepted 2026-12-02T08:00:17-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
-Set `CAT-DILUTION_8K-0001437749-26-038615`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 4.38 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +2.82%.
-Twins (band+liq+mom+dd): LUNG 2.68, LZM 3.65, BCYC 3.4, TLYS 4.14, OM 3.84.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
 ### DILUTION_8K NTRP - event `0001493152-26-054912`, accepted 2026-12-02T08:00:23-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
 Set `CAT-DILUTION_8K-0001493152-26-054912`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 1.095 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
 Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
@@ -210,4 +196,18 @@ Form 4 `0002066643-26-000004` by Sweeney Patrick Francis (director); purchases U
 Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0002066643-26-000004.
 Twins (band+liq+mom+dd): PAYS 12.06, GENI 5.71, VIR 10.19, LEGN 18.82, CC 11.79, AUPH 15.04, PD 14.95, PWP 12.13, CPRI 17.8, DNOW 14.03, BRSL 8.46, SHLS 7.635, UPWK 8.11, ASAN 9.05, AMPX 7.5, FRSH 12.66, GO 10.93, BV 9.4, NWBI 14.17, VOD 14.09.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
+
+### SEC13D CCG (Cheche Group Inc.) - accepted 2026-12-03T09:15:01-05:00, sealed 2026-12-04T00:48:40Z, cutoff 2026-12-04T14:15:00Z
+Set `CAT-SEC13D-0001493152-26-055182`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 14.5 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
+Filing `0001493152-26-055182` by Xing Qiang; Item 4 intent words: none.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move -0.68%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): GRNQ 9.85, ONMD 5.73, MTC 5.595, VHI 15.47, RACD 10.6.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D GRDX (GridAI Power Corp.) - accepted 2026-12-03T09:53:54-05:00, sealed 2026-12-04T00:48:40Z, cutoff 2026-12-04T14:15:00Z
+Set `CAT-SEC13D-0001104659-26-134151`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 3.53 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
+Filing `0001104659-26-134151` by D'Onofrio Nicholas Robert; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move -3.55%, market value USD 36.2M, dilution filings 2.
+Twins (band+liq+mom+dd): VIVK 1.3, CD 4.5, TAOX 1.99, BRAI 1.39, KLC 1.04.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
