@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-03T10:28:38Z from `paper/speculations.jsonl`: 607 sets sealed, 1061 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-04T00:27:23Z from `paper/speculations.jsonl`: 609 sets sealed, 1061 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 49; NEXT1: 390.
 | UP10_1 | 390 | 0.233 | 0.063 | 0.233 | 0.1870 | 0.2500 | 0.1885 |
 | BEATS_TWINS_1 | 380 | 0.445 | 0.499 | 0.500 | 0.2500 | 0.2500 | 0.2490 |
 
-## CRYPTO: 32 sets over 22 signal sessions (2026-10-27 .. 2026-12-02, 0.86 sets per scan)
+## CRYPTO: 34 sets over 23 signal sessions (2026-10-27 .. 2026-12-03, 0.89 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -66,7 +66,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.188 (register per-session sd) | 792 | 127 | 32 | 41 |
+| 0.188 (register per-session sd) | 792 | 127 | 32 | 40 |
 
 PATH20 windows resolved: 13; NEXT1: 28.
 
@@ -544,11 +544,11 @@ Twins (band+liq+mom+dd): IIF 24.01, MGRT 151, BME 47.38, ASIC 26.65, NRP 119.3.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO MEME (2026-12-02) - sealed 2026-12-03T00:27:30Z, cutoff 2026-12-03T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-02-G2_RET30-MEME` (PASS), bound to ledger record `353c534636aa`; set `07f13c51d415`.
-Signal close 0.000605 (reference 0.00029); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.000618 at 2026-12-03T00:27:35Z.
+### CRYPTO STRK (2026-12-03) - sealed 2026-12-04T00:27:10Z, cutoff 2026-12-04T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-03-G2_RET30-STRK` (PASS), bound to ledger record `c22435af66dd`; set `2ee6f0c325cb`.
+Signal close 0.03416 (reference 0.02491); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.03463 at 2026-12-04T00:27:17Z.
 Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq+mom+dd): SOLV 0.003965, BTTC 3e-07, F 0.002149, BANANAS31 0.004776, ANIME 0.002252.
+Twins (band+liq+mom): 币安人生 0.4366, JST 0.15171, TRX 0.283, INIT 0.11651, SENT 0.02504.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -564,11 +564,11 @@ Twins (band+liq+mom+dd): SOLV 0.003965, BTTC 3e-07, F 0.002149, BANANAS31 0.0047
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO MARSCOIN (2026-12-02) - sealed 2026-12-03T00:27:30Z, cutoff 2026-12-03T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-02-G2_RET30-MARSCOIN` (PASS), bound to ledger record `07aab26629c2`; set `67e1d9048139`.
-Signal close 0.0469 (reference 0.0341); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.0488 at 2026-12-03T00:27:35Z.
+### CRYPTO SNXXB (2026-12-03) - sealed 2026-12-04T00:27:10Z, cutoff 2026-12-04T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-03-G2_RET30-SNXXB` (PASS), bound to ledger record `713bab606767`; set `1345a6a19d96`.
+Signal close 2.92 (reference 2.0); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 2.87 at 2026-12-04T00:27:15Z.
 Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq+mom): DODO 0.03877, NIGHT 0.04764, U 0.9999, XPL 0.04548, JST 0.15625.
+Twins (band+liq+mom): CAKE 1.453, RENDER 1.238, SOL 68.76, LINK 8.598, SOXLB 47.59.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
