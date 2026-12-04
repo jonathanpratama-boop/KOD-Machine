@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-04T23:02:33Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-04T23:03:06Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -24,7 +24,7 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 96 over 21 signal sessions; events seen: SEALED 96, SKIP_REPEAT_90D 80, SKIP_NO_TICKER 110, SKIP_NOT_IN_UNIVERSE 57, SKIP_NOT_OPERATING 1; coverage gaps 1.
+Sets 100 over 22 signal sessions; events seen: SEALED 100, SKIP_REPEAT_90D 86, SKIP_NO_TICKER 120, SKIP_NOT_IN_UNIVERSE 65, SKIP_NOT_OPERATING 1; coverage gaps 1.
 - MEAN (signed edge over the twins) +10.08% over 6 pairs: **accumulating (no look reached)**
 - WIN_RATE 4 of 6 (66.7%): **accumulating (no look reached)**
 
@@ -106,34 +106,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4 ADEA (Adeia Inc.) - filed 2026-12-03, sealed 2026-12-04T10:33:35Z, cutoff 2026-12-04T14:15:00Z
-Set `CAT-FORM4-0001193125-26-486933`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 15.99 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
-Form 4 `0001193125-26-486933` (2 filing(s)) by MOLONEY DANIEL M (director), VIJ SANDEEP (director).
-Coverage **FIRE**; purchases USD 260,971, owners 2, top executive no, lag 1 days.
-Twins (band+liq+mom+dd): MFA 6.12, MBLY 5.04, NNE 9.96, STNE 7.34, CRGY 10.82.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 KRT (Karat Packaging Inc.) - filed 2026-12-03, sealed 2026-12-04T10:33:35Z, cutoff 2026-12-04T14:15:00Z
-Set `CAT-FORM4-0001213900-26-126457`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 35.07 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
-Form 4 `0001213900-26-126457` (1 filing(s)) by Yu Alan (Chief Executive Officer).
-Coverage **FIRE**; purchases USD 1,136,975, owners 1, top executive yes, lag 0 days.
-Twins (band+liq+mom+dd): LQDT 33.36, VLGEA 33.31, CENT 34.93, KRUS 25.09, WRLD 123.76.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 FBDT (First Breach, Inc.) - filed 2026-12-03, sealed 2026-12-04T10:33:35Z, cutoff 2026-12-04T14:15:00Z
-Set `CAT-FORM4-0001213900-26-126592`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 0.83 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
-Form 4 `0001213900-26-126592` (1 filing(s)) by BASOLIS ELBERT G JR (director).
-Coverage **FIRE**; purchases USD 2,000,000, owners 1, top executive no, lag 3 days.
-Twins (band+liq+mom+dd): VTGN 0.1782, TMDE 0.4605, TC 0.7987, YTRA 0.7729, WIMI 0.492.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### FORM4 JBS (JBS N.V.) - filed 2026-12-03, sealed 2026-12-04T10:33:35Z, cutoff 2026-12-04T14:15:00Z
-Set `CAT-FORM4-0001213900-26-126612`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 12.64 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
-Form 4 `0001213900-26-126612` (2 filing(s)) by Batista Joesley Mendonca (director), Batista Wesley Mendonca (director).
-Coverage **FIRE**; purchases USD 9,492,210, owners 2, top executive no, lag 2 days.
-Twins (band+liq+mom+dd): BEKE 18.46, ERIC 10.43, CAG 14.79, LFST 13.78, VLY 13.31.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
 ### FORM4 JMSB (John Marshall Bancorp, Inc.) - filed 2026-12-03, sealed 2026-12-04T10:33:35Z, cutoff 2026-12-04T14:15:00Z
 Set `CAT-FORM4-0001318894-26-000007`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 22.06 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20.
 Form 4 `0001318894-26-000007` (1 filing(s)) by Kinney Jonathan Craig (director).
@@ -210,4 +182,32 @@ Form 4 `0001746822-26-000007` by Luderer Albert (Interim Chief Executive); purch
 Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 1; parent CAT-FORM4-0001746822-26-000007.
 Twins (band+liq+mom+dd): TLYS 2.91, AUNA 3.89, SDOT 3, EXOD 3.66, DDL 1.63, KGEI 4.46, TLSI 2.49, SEV 1.55, DGNX 1.08, EVEX 1.43, WFF 1.05, GSIT 3.18, HSDT 1.58, SRTS 2.21, TRUG 1.73, PEW 1.36, AIXI 2.14, IMDX 2.09, ELDN 1.97, TSQ 1.32.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; MECH_SECOND_BUY_20 p=0.50.
+
+### DILUTION_8K IDCC - event `0001405495-26-000082`, accepted 2026-12-04T08:02:25-05:00, sealed 2026-12-04T23:03:00Z, cutoff 2026-12-07T14:15:00Z
+Set `CAT-DILUTION_8K-0001405495-26-000082`, scan `SCAN-US-2026-12-04-G2_RET30`; signal close 267.86 on 2026-12-04; entry: the entry session's opening print (2026-12-07). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +2.55%.
+Twins (band+liq+mom+dd): TRMK 42.38, RYAAY 55.76, WOR 58.74, CDP 31.33, IMO 122.7.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K XYZ - event `0001193125-26-488344`, accepted 2026-12-04T16:05:31-05:00, sealed 2026-12-04T23:03:00Z, cutoff 2026-12-07T14:15:00Z
+Set `CAT-DILUTION_8K-0001193125-26-488344`, scan `SCAN-US-2026-12-04-G2_RET30`; signal close 76.94 on 2026-12-04; entry: the entry session's opening print (2026-12-07). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): ISRG 421.63, LULU 102.56, CNC 65.27, DXCM 72.52, EWBC 119.06.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K VMAR - event `0001104659-26-134808`, accepted 2026-12-04T16:15:22-05:00, sealed 2026-12-04T23:03:00Z, cutoff 2026-12-07T14:15:00Z
+Set `CAT-DILUTION_8K-0001104659-26-134808`, scan `SCAN-US-2026-12-04-G2_RET30`; signal close 4.09 on 2026-12-04; entry: the entry session's opening print (2026-12-07). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): MOLN 2.7, HOUR 1.26, LSF 2.04, MINE 2.02, XAIR 1.39.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### DILUTION_8K IGC - event `0001185185-26-005796`, accepted 2026-12-04T17:03:47-05:00, sealed 2026-12-04T23:03:00Z, cutoff 2026-12-07T14:15:00Z
+Set `CAT-DILUTION_8K-0001185185-26-005796`, scan `SCAN-US-2026-12-04-G2_RET30`; signal close 0.2151 on 2026-12-04; entry: the entry session's opening print (2026-12-07). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): MITQ 0.496, RDGT 0.92, DOGZ 0.6707, IBG 0.9199, VNTG 0.5479.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
