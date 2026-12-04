@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-04T00:48:43Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-04T00:49:01Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 52 over 19 signal sessions; events seen: SEALED 52; coverage gaps 0.
+Sets 54 over 20 signal sessions; events seen: SEALED 54; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 1 distinct entry week(s).
 - MEAN (signed edge over the twins) +22.47% over 1 pairs: **accumulating (no look reached)**
 - WIN_RATE 1 of 1 (100.0%): **accumulating (no look reached)**
-- Classes: ABSTAIN 27, FIRE 25
+- Classes: ABSTAIN 28, FIRE 26
 - Descriptive H20_ABSTAIN: -9.29% over 2 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -105,20 +105,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 526 tags: 131 true, 1 unknown.
 
 ## Latest sets
-
-### DILUTION_8K NTRP - event `0001493152-26-054912`, accepted 2026-12-02T08:00:23-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-054912`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 1.095 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +27.33%.
-Twins (band+liq+mom+dd): HUDI 4.095, GNPX 2.2, CREX 2.05, HTCR 1.26, AQMS 1.33.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### DILUTION_8K ACHR - event `0001104659-26-133615`, accepted 2026-12-02T08:07:47-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
-Set `CAT-DILUTION_8K-0001104659-26-133615`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 3.51 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): PLUG 1.215, NIO 2.52, BTDR 4.1, SMR 3.84.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
 
 ### DILUTION_8K ZETA - event `0001193125-26-485185`, accepted 2026-12-02T16:05:14-05:00, sealed 2026-12-02T23:06:34Z, cutoff 2026-12-03T14:15:00Z
 Set `CAT-DILUTION_8K-0001193125-26-485185`, scan `SCAN-US-2026-12-02-G2_RET30`; signal close 37.05 on 2026-12-02; entry: the entry session's opening print (2026-12-03). Windows: H20: entry +1, hold 20.
@@ -210,4 +196,18 @@ Filing `0001104659-26-134151` by D'Onofrio Nicholas Robert; Item 4 intent words:
 Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move -3.55%, market value USD 36.2M, dilution filings 2.
 Twins (band+liq+mom+dd): VIVK 1.3, CD 4.5, TAOX 1.99, BRAI 1.39, KLC 1.04.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D_V2 CCG (Cheche Group Inc.) - accepted 2026-12-03T09:15:01-05:00, sealed 2026-12-04T00:48:58Z, cutoff 2026-12-04T14:15:00Z
+Set `CAT-SEC13D_V2-0001493152-26-055182`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 14.5 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001493152-26-055182` by Xing Qiang; cover page max 12.7% of class; strong intent: none; Item 5(c): 1 price(s).
+Coverage **FIRE**; market value USD 61.7M from COVER_PAGE; parent CAT-SEC13D-0001493152-26-055182.
+Twins (band+liq+mom+dd): GRNQ 9.85, ONMD 5.73, MTC 5.595, VHI 15.47, RACD 10.6, MXC 9.1071, ELLO 19.2, PHOE 19.5, CUVL 5.02, AERT 6.4, DGZ 5.73, BHM 7.6, MFI 7.7, JG 6.58, UG 7.82.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 GRDX (GridAI Power Corp.) - accepted 2026-12-03T09:53:54-05:00, sealed 2026-12-04T00:48:58Z, cutoff 2026-12-04T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-134151`, scan `SCAN-US-2026-12-03-G2_RET30`; signal close 3.53 on 2026-12-03; entry: the entry session's opening print (2026-12-04). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-134151` by D'Onofrio Nicholas Robert; cover page max 7.79% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 36.2M from XBRL; parent CAT-SEC13D-0001104659-26-134151.
+Twins (band+liq+mom+dd): VIVK 1.3, CD 4.5, TAOX 1.99, BRAI 1.39, KLC 1.04, CNXU 1.66, AIXI 2.14, DKI 1.1, REA 4.49, DDL 1.63, SCYX 2.64, HYPD 2.12, BBOT 1.66, KGEI 4.46, ELVA 4.16, CLRO 3.88, LSAK 3.09, NNDM 1.18, UP 1.26, NTCL 1.9.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
