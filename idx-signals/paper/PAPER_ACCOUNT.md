@@ -4,13 +4,13 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-04T00:48:30.377093Z; latest US scan session: 2026-12-03.
-- Latest compatible LEARNER v2.4 forecast: 2026-12-04T00:43:40Z (signal session 2026-12-03).
+- Assessed 2026-12-04T23:02:17.248524Z; latest US scan session: 2026-12-04.
+- Latest compatible LEARNER v2.4 forecast: 2026-12-04T22:57:28Z (signal session 2026-12-04).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-As of the latest record (2026-12-04T00:47:43Z). Paper only: no orders, no money. Protocol: `research/PAPER_ACCOUNT_v1/protocol.json`.
+As of the latest record (2026-12-04T23:01:42Z). Paper only: no orders, no money. Protocol: `research/PAPER_ACCOUNT_v1/protocol.json`.
 
 ## The three plain answers
 
@@ -22,17 +22,17 @@ As of the latest record (2026-12-04T00:47:43Z). Paper only: no orders, no money.
 
 | Arm | Cash | Reserved | Available | Open value | Equity | Realized | Unrealized | Pending | Filled | Rejected | Cancelled | Declined | Closed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| BASE | $10,099.86 | $2,717.97 | $7,381.89 | $0.00 | $10,099.86 | $99.86 | $0.00 | 3 | 2 | 17 | 0 | 369 | 2 |
-| FIXED5 | $8,946.80 | $1,720.24 | $7,226.56 | $855.96 | $9,802.76 | -$285.86 | $88.16 | 2 | 11 | 0 | 0 | 378 | 10 |
+| BASE | $10,099.86 | $2,614.88 | $7,484.98 | $0.00 | $10,099.86 | $99.86 | $0.00 | 3 | 2 | 18 | 0 | 378 | 2 |
+| FIXED5 | $8,946.80 | $1,720.24 | $7,226.56 | $864.76 | $9,811.56 | -$285.86 | $96.96 | 2 | 11 | 0 | 0 | 388 | 10 |
 
 ## Open positions and valuation
 
-- FIXED5 SLGL: $855.96, valued at the close of 2026-12-03 (+11.60% since entry)
+- FIXED5 SLGL: $864.76, valued at the close of 2026-12-04 (+12.75% since entry)
 
 ## Drawdown (from recorded nightly marks only)
 
-- BASE: -0.32% across 24 mark(s), trough at the close of 2026-11-12
-- FIXED5: -2.90% across 24 mark(s), trough at the close of 2026-11-27
+- BASE: -0.32% across 25 mark(s), trough at the close of 2026-11-12
+- FIXED5: -2.90% across 25 mark(s), trough at the close of 2026-11-27
 
 ## Every decision
 
@@ -411,7 +411,7 @@ As of the latest record (2026-12-04T00:47:43Z). Paper only: no orders, no money.
 | 2026-12-02 | ZNB | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.35 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-02 | EZGO | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.35 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-02 | RETO | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.35 + 50.24 would exceed 1.5% of equity 10099.86 | - | - | - |
-| 2026-12-03 | NTSK | BASE | KOD | order 29 @ <= 33.16, reserved $962.12 | pending: next open (before 2026-12-04T14:30:00Z) | - | - |
+| 2026-12-03 | NTSK | BASE | KOD | order 29 @ <= 33.16, reserved $962.12 | REJECTED_STOP_TOO_WIDE: open 36.205 is above the permitted entry 33.16: the stop at 31.51 would be 12.97% away, more than 5% | - | - |
 | 2026-12-03 | ARQQ | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 49.60 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-03 | MVST | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-03 | LINK | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 50.40 would exceed 1.5% of equity 10099.86 | - | - | - |
@@ -429,6 +429,16 @@ As of the latest record (2026-12-04T00:47:43Z). Paper only: no orders, no money.
 | 2026-12-03 | GOVX | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 50.44 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-03 | SGLY | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-12-03 | SMX | BASE | KOD | declined: LIMIT_PLANNED_RISK: 149.79 + 50.41 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | DPU | BASE | KOD | order 838 @ <= 1.02, reserved $859.03 | pending: next open (before 2026-12-07T14:30:00Z) | - | - |
+| 2026-12-04 | EVRL | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.45 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | VAI | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | SPWR | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.45 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | GSIW | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 15.59 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | UZX | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | EHGO | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.44 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | ELPW | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.43 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | FGL | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.47 would exceed 1.5% of equity 10099.86 | - | - | - |
+| 2026-12-04 | FDVS | BASE | KOD | declined: LIMIT_PLANNED_RISK: 151.42 + 50.48 would exceed 1.5% of equity 10099.86 | - | - | - |
 | 2026-10-30 | FMC | FIXED5 | KOD | order 138 @ <= 6.8, reserved $939.81 | filled 138 @ 6.11 on 2026-11-02, stop 5.81 | STOP 2026-11-06 @ 5.81 | -$43.89 |
 | 2026-10-30 | ASUR | FIXED5 | KOD | order 92 @ <= 10.34, reserved $952.71 | filled 92 @ 9.98 on 2026-11-02, stop 9.49 | STOP 2026-11-02 @ 9.49 | -$47.79 |
 | 2026-11-05 | APP | FIXED5 | KOD | order 2 @ <= 391.7, reserved $783.79 | filled 2 @ 356 on 2026-11-06, stop 338.2 | TIME_EXIT_AT_CLOSE 2026-11-13 @ 409.1 | $105.51 |
@@ -820,3 +830,13 @@ As of the latest record (2026-12-04T00:47:43Z). Paper only: no orders, no money.
 | 2026-12-03 | GOVX | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 226.71 + 48.97 would exceed 1.5% of equity 9802.76 | - | - | - |
 | 2026-12-03 | SGLY | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 226.71 + 48.87 would exceed 1.5% of equity 9802.76 | - | - | - |
 | 2026-12-03 | SMX | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 226.71 + 48.85 would exceed 1.5% of equity 9802.76 | - | - | - |
+| 2026-12-04 | DPU | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.99 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | EVRL | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 49.05 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | VAI | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.96 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | SPWR | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.89 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | GSIW | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 25.14 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | UZX | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.96 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | EHGO | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 49.03 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | ELPW | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 49.04 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | FGL | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.95 would exceed 1.5% of equity 9811.56 | - | - | - |
+| 2026-12-04 | FDVS | FIXED5 | KOD | declined: LIMIT_PLANNED_RISK: 235.51 + 48.98 would exceed 1.5% of equity 9811.56 | - | - | - |
