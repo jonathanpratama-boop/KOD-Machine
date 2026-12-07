@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-06T00:28:01Z from `paper/speculations.jsonl`: 649 sets sealed, 1197 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-07T00:26:41Z from `paper/speculations.jsonl`: 650 sets sealed, 1197 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 69; NEXT1: 434.
 | UP10_1 | 434 | 0.221 | 0.061 | 0.233 | 0.1798 | 0.2500 | 0.1810 |
 | BEATS_TWINS_1 | 424 | 0.436 | 0.499 | 0.500 | 0.2500 | 0.2500 | 0.2479 |
 
-## CRYPTO: 38 sets over 24 signal sessions (2026-10-27 .. 2026-12-05, 0.95 sets per scan)
+## CRYPTO: 39 sets over 25 signal sessions (2026-10-27 .. 2026-12-06, 0.95 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -364,71 +364,11 @@ Twins (band+liq+mom+dd): BTLN 3.37, HCAI 3.01, PPCB 1.8209, DWSN 1.76, AEI 3.199
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO CKB (2026-12-05) - sealed 2026-12-06T00:27:30Z, cutoff 2026-12-06T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-05-G2_RET30-CKB` (PASS), bound to ledger record `b7eecc810dc2`; set `d433feb6ca14`.
-Signal close 0.001803 (reference 0.000941); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.001698 at 2026-12-06T00:27:33Z.
-Tag: 4 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq): HEMI 0.00222, FOGO 0.0011, GUN 0.001053, SAHARA 0.00337, TUT 0.00899.
-
-| Statement | Prior | Resolves with |
-|---|---:|---|
-| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.185 | BASE5 |
-| FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
-| GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
-| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.625 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.188 | NEXT1 |
-| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
-
-Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
-
-### CRYPTO STRK (2026-12-05) - sealed 2026-12-06T00:27:30Z, cutoff 2026-12-06T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-05-G2_RET30-STRK` (PASS), bound to ledger record `e6d5cdac0bb2`; set `44af09b6b627`.
-Signal close 0.06362 (reference 0.03216); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.06219 at 2026-12-06T00:27:42Z.
-Tag: 4 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq+mom): MARSCOIN 0.0299, SENT 0.01978, TRX 0.2551, 币安人生 0.4716, ZAMA 0.04526.
-
-| Statement | Prior | Resolves with |
-|---|---:|---|
-| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.185 | BASE5 |
-| FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
-| GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
-| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.625 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.188 | NEXT1 |
-| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
-
-Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
-
-### CRYPTO ACT (2026-12-05) - sealed 2026-12-06T00:27:30Z, cutoff 2026-12-06T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-05-G2_RET30-ACT` (PASS), bound to ledger record `fa752584b932`; set `b8c0b0cab6e2`.
-Signal close 0.00951 (reference 0.00711); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.00944 at 2026-12-06T00:27:31Z.
-Tag: 4 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq): BROCCOLI714 0.0098, HOME 0.0032, GPS 0.0066, HOT 0.000268, XVG 0.00136.
-
-| Statement | Prior | Resolves with |
-|---|---:|---|
-| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.185 | BASE5 |
-| FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
-| GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
-| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.500 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.500 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.625 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.188 | NEXT1 |
-| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
-
-Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
-
-### CRYPTO ZK (2026-12-05) - sealed 2026-12-06T00:27:30Z, cutoff 2026-12-06T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-05-G2_RET30-ZK` (PASS), bound to ledger record `94808ed695a6`; set `1ca3d3a8287b`.
-Signal close 0.0063 (reference 0.00482); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.00639 at 2026-12-06T00:27:46Z.
-Tag: 4 flags today vs trailing median 1.0 -> hot_day = True.
-Twins (band+liq+mom): NEIRO 3.732e-05, BOME 0.0003888, RARE 0.00905, VET 0.003818, RESOLV 0.00956.
+### CRYPTO 1000CHEEMS (2026-12-06) - sealed 2026-12-07T00:26:36Z, cutoff 2026-12-07T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-06-G2_RET30-1000CHEEMS` (PASS), bound to ledger record `7640e20834f2`; set `2de35aead45c`.
+Signal close 0.00035 (reference 0.000264); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.000342 at 2026-12-07T00:26:37Z.
+Tag: 1 flags today vs trailing median 1.0 -> hot_day = False.
+Twins (band+liq): BICO 0.00773, REZ 0.002279, ROSE 0.00347, ROBO 0.00218, PIXEL 0.00242.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
