@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-04T23:00:23Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-07T22:59:20Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 458 live forecasts, 73 calls, 29 wrong of 66 (43.9%); p that the true rate exceeds 50%: 0.866.
+- **Evidence so far:** 477 live forecasts, 78 calls, 29 wrong of 68 (42.6%); p that the true rate exceeds 50%: 0.909.
 
 ## The bar
 
@@ -18,20 +18,39 @@ Generated 2026-12-04T23:00:23Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | VAI | 0.394 | 0.546 | - | 0.220 | pending |
-| 2026-12-04 | UZX | 0.418 | 0.546 | - | 0.344 | pending |
-| 2026-12-04 | SPWR | 0.507 | 0.546 | - | 0.297 | pending |
+| 2026-12-07 | ZYN | 0.356 | 0.546 | - | 0.206 | pending |
+| 2026-12-07 | XTND | 0.345 | 0.546 | - | 0.233 | pending |
+| 2026-12-07 | WFF | 0.582 | 0.546 | **DUMP** | 0.619 | pending |
+| 2026-12-07 | UZX | 0.443 | 0.546 | - | 0.333 | pending |
+| 2026-12-07 | TWG | 0.569 | 0.546 | **DUMP** | 0.590 | pending |
+| 2026-12-07 | REED | 0.389 | 0.546 | - | 0.229 | pending |
+| 2026-12-07 | POAS | 0.482 | 0.546 | - | 0.376 | pending |
+| 2026-12-07 | OPNW | 0.672 | 0.546 | **DUMP** | 0.651 | pending |
+| 2026-12-07 | MWG | 0.435 | 0.546 | - | 0.228 | pending |
+| 2026-12-07 | MOD | 0.215 | 0.546 | - | 0.122 | pending |
+| 2026-12-07 | KXIN | 0.357 | 0.546 | - | 0.175 | pending |
+| 2026-12-07 | JLHL | 0.579 | 0.546 | **DUMP** | 0.370 | pending |
+| 2026-12-07 | IZM | 0.356 | 0.546 | - | 0.231 | pending |
+| 2026-12-07 | ICCM | 0.408 | 0.546 | - | 0.274 | pending |
+| 2026-12-07 | FVN | 0.414 | 0.546 | - | 0.216 | pending |
+| 2026-12-07 | ELRY | 0.373 | 0.546 | - | 0.176 | pending |
+| 2026-12-07 | CHGA | 0.557 | 0.546 | **DUMP** | 0.464 | pending |
+| 2026-12-07 | BDMD | 0.470 | 0.546 | - | 0.487 | pending |
+| 2026-12-07 | AGXI | 0.465 | 0.546 | - | 0.250 | pending |
+| 2026-12-04 | VAI | 0.394 | 0.546 | - | 0.220 | did not dump |
+| 2026-12-04 | UZX | 0.418 | 0.546 | - | 0.344 | did not dump |
+| 2026-12-04 | SPWR | 0.507 | 0.546 | - | 0.297 | did not dump |
 | 2026-12-04 | POLA | 0.475 | 0.546 | - | 0.463 | pending |
-| 2026-12-04 | NCI | 0.502 | 0.546 | - | 0.523 | pending |
-| 2026-12-04 | JAGX | 0.451 | 0.546 | - | 0.500 | pending |
-| 2026-12-04 | GSIW | 0.646 | 0.546 | **DUMP** | 0.336 | pending |
-| 2026-12-04 | GOVX | 0.641 | 0.546 | **DUMP** | 0.466 | pending |
-| 2026-12-04 | FGL | 0.438 | 0.546 | - | 0.428 | pending |
-| 2026-12-04 | FDVS | 0.505 | 0.546 | - | 0.432 | pending |
-| 2026-12-04 | EVRL | 0.414 | 0.546 | - | 0.214 | pending |
-| 2026-12-04 | ELPW | 0.471 | 0.546 | - | 0.421 | pending |
-| 2026-12-04 | EHGO | 0.485 | 0.546 | - | 0.417 | pending |
-| 2026-12-04 | DPU | 0.329 | 0.546 | - | 0.183 | pending |
+| 2026-12-04 | NCI | 0.502 | 0.546 | - | 0.523 | did not dump |
+| 2026-12-04 | JAGX | 0.451 | 0.546 | - | 0.500 | dumped |
+| 2026-12-04 | GSIW | 0.646 | 0.546 | **DUMP** | 0.336 | dumped |
+| 2026-12-04 | GOVX | 0.641 | 0.546 | **DUMP** | 0.466 | dumped |
+| 2026-12-04 | FGL | 0.438 | 0.546 | - | 0.428 | dumped |
+| 2026-12-04 | FDVS | 0.505 | 0.546 | - | 0.432 | did not dump |
+| 2026-12-04 | EVRL | 0.414 | 0.546 | - | 0.214 | dumped |
+| 2026-12-04 | ELPW | 0.471 | 0.546 | - | 0.421 | dumped |
+| 2026-12-04 | EHGO | 0.485 | 0.546 | - | 0.417 | dumped |
+| 2026-12-04 | DPU | 0.329 | 0.546 | - | 0.183 | dumped |
 | 2026-12-03 | WQEY | 0.419 | 0.546 | - | 0.235 | did not dump |
 | 2026-12-03 | SMX | 0.524 | 0.546 | - | 0.440 | dumped |
 | 2026-12-03 | SLGB | 0.377 | 0.546 | - | 0.257 | dumped |
