@@ -1,0 +1,14 @@
+{
+  "calls_IDX_20261208.jsonl": {
+    "sha256": "3e6b9c2d51033bf76b38673526ea6293f1d7a092e4ef1a4cb4a7f1d4b1c0c6f8",
+    "tokens": [
+      {
+        "authority": "sectigo",
+        "time": "2026-12-08 12:43:15+00:00"
+      }
+    ],
+    "errors": [
+      "freetsa: Error during serial number generation."
+    ]
+  }
+}
