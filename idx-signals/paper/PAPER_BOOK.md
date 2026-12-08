@@ -4,27 +4,27 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-08T22:59:44.386499Z; latest US scan session: 2026-12-08.
+- Assessed 2026-12-08T23:00:29.749372Z; latest US scan session: 2026-12-08.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-08T22:55:42Z (signal session 2026-12-08).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-12-08T22:59:44Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-12-08T23:00:29Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
 - **What does it do?** For every US stock that just closed +30%, KOD says DONT_BUY when its dump-tomorrow probability is 0.46 or more, otherwise BUY_OK. The KOD book buys every BUY_OK at the next open and sells five sessions later; $1,000 a position, real costs.
-- **Evidence so far?** 482 spikes planned, 280 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
+- **Evidence so far?** 482 spikes planned, 310 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
 - **What counts as success?** Two separate questions, each at the planned look: DONT_BUY works if the skipped spikes do worse than the bought ones (95% bound below zero); the KOD book makes money if its average trade is above zero (95% bound above zero).
 
 ## The books
 
 | Book | What it holds | Positions | Open | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|---:|
-| KOD | every BUY_OK | 430 | 141 | 252 | 86 | $-2,746 | -1.09% |
-| ALL | every spike | 482 | 164 | 280 | 94 | $-8,079 | -2.89% |
-| AVOIDED | every DONT_BUY (kept out) | 52 | 23 | 28 | 8 | $-5,333 | -19.05% |
+| KOD | every BUY_OK | 430 | 113 | 278 | 93 | $-5,856 | -2.11% |
+| ALL | every spike | 482 | 132 | 310 | 101 | $-12,560 | -4.05% |
+| AVOIDED | every DONT_BUY (kept out) | 52 | 19 | 32 | 8 | $-6,704 | -20.95% |
 | OWNER | spikes you confirmed BUY | 0 | 0 | 0 | 0 | $+0 | - |
 
 ## Every spike
@@ -163,38 +163,38 @@ Generated 2026-12-08T22:59:44Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-01 | AIOS | 0.21 | BUY_OK | - | OPEN | - |
 | 2026-12-01 | ADGM | 0.31 | BUY_OK | - | OPEN | - |
 | 2026-12-01 | ABTC | 0.16 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | XELB | 0.20 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | WKHS | 0.16 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | WHLR | 0.53 | DONT_BUY | - | OPEN | - |
-| 2026-11-30 | TOPS | 0.27 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | TLSA | 0.15 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | SMMT | 0.14 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | SLGL | 0.37 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | RETO | 0.45 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | QUCY | 0.25 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | PWCM | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | NIVF | 0.76 | DONT_BUY | - | OPEN | - |
-| 2026-11-30 | NIPG | 0.26 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | MNDR | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | MCRP | 0.17 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | LICN | 0.59 | DONT_BUY | - | OPEN | - |
-| 2026-11-30 | KPRX | 0.20 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | HCAI | 0.53 | DONT_BUY | - | OPEN | - |
-| 2026-11-30 | EPSM | 0.17 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | DTCX | 0.17 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | DOGZ | 0.19 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | DDC | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | DAVA | 0.15 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | CNTY | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | CIRC | 0.27 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | CIGL | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | CBIO | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | CABO | 0.25 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | BTQ | 0.16 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | BGL | 0.26 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | APUS | 0.27 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | AIRS | 0.15 | BUY_OK | - | OPEN | - |
-| 2026-11-30 | AEI | 0.23 | BUY_OK | - | OPEN | - |
+| 2026-11-30 | XELB | 0.20 | BUY_OK | - | TRADED | -16.84% |
+| 2026-11-30 | WKHS | 0.16 | BUY_OK | - | TRADED | -12.42% |
+| 2026-11-30 | WHLR | 0.53 | DONT_BUY | - | TRADED | -54.10% |
+| 2026-11-30 | TOPS | 0.27 | BUY_OK | - | TRADED | -17.93% |
+| 2026-11-30 | TLSA | 0.15 | BUY_OK | - | TRADED | -16.38% |
+| 2026-11-30 | SMMT | 0.14 | BUY_OK | - | TRADED | +27.51% |
+| 2026-11-30 | SLGL | 0.37 | BUY_OK | - | TRADED | +8.59% |
+| 2026-11-30 | RETO | 0.45 | BUY_OK | - | TRADED | -98.54% |
+| 2026-11-30 | QUCY | 0.25 | BUY_OK | - | TRADED | -6.39% |
+| 2026-11-30 | PWCM | 0.22 | BUY_OK | - | TRADED | -18.21% |
+| 2026-11-30 | NIVF | 0.76 | DONT_BUY | - | TRADED | -69.91% |
+| 2026-11-30 | NIPG | 0.26 | BUY_OK | - | TRADED | -18.05% |
+| 2026-11-30 | MNDR | 0.23 | BUY_OK | - | TRADED | -34.14% |
+| 2026-11-30 | MCRP | 0.17 | BUY_OK | - | TRADED | -14.47% |
+| 2026-11-30 | LICN | 0.59 | DONT_BUY | - | TRADED | -6.03% |
+| 2026-11-30 | KPRX | 0.20 | BUY_OK | - | TRADED | -14.08% |
+| 2026-11-30 | HCAI | 0.53 | DONT_BUY | - | TRADED | -7.09% |
+| 2026-11-30 | EPSM | 0.17 | BUY_OK | - | TRADED | -20.67% |
+| 2026-11-30 | DTCX | 0.17 | BUY_OK | - | TRADED | -8.63% |
+| 2026-11-30 | DOGZ | 0.19 | BUY_OK | - | TRADED | +31.94% |
+| 2026-11-30 | DDC | 0.21 | BUY_OK | - | TRADED | +3.95% |
+| 2026-11-30 | DAVA | 0.15 | BUY_OK | - | TRADED | -23.23% |
+| 2026-11-30 | CNTY | 0.22 | BUY_OK | - | TRADED | -4.44% |
+| 2026-11-30 | CIRC | 0.27 | BUY_OK | - | TRADED | -0.87% |
+| 2026-11-30 | CIGL | 0.22 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-11-30 | CBIO | 0.18 | BUY_OK | - | TRADED | +7.25% |
+| 2026-11-30 | CABO | 0.25 | BUY_OK | - | TRADED | -41.28% |
+| 2026-11-30 | BTQ | 0.16 | BUY_OK | - | TRADED | +20.62% |
+| 2026-11-30 | BGL | 0.26 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-11-30 | APUS | 0.27 | BUY_OK | - | TRADED | -22.04% |
+| 2026-11-30 | AIRS | 0.15 | BUY_OK | - | TRADED | +1.35% |
+| 2026-11-30 | AEI | 0.23 | BUY_OK | - | TRADED | -23.58% |
 | 2026-11-27 | YAAS | 0.47 | DONT_BUY | - | TRADED | +21.44% |
 | 2026-11-27 | XCUR | 0.25 | BUY_OK | - | TRADED | -21.98% |
 | 2026-11-27 | WXM | 0.26 | BUY_OK | - | TRADED | -42.66% |
@@ -576,15 +576,15 @@ The same books three ways. As frozen counts every planned spike. Known at the ti
 
 | Book | View | Positions | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|
-| KOD | As frozen | 430 | 252 | 86 | $-2,746 | -1.09% |
-| KOD | Known at the time | 422 | 244 | 83 | $-851 | -0.35% |
-| KOD | Corrected | 403 | 226 | 74 | $-2,883 | -1.28% |
-| ALL | As frozen | 482 | 280 | 94 | $-8,079 | -2.89% |
-| ALL | Known at the time | 474 | 272 | 91 | $-6,184 | -2.27% |
-| ALL | Corrected | 444 | 246 | 79 | $-7,841 | -3.19% |
-| AVOIDED | As frozen | 52 | 28 | 8 | $-5,333 | -19.05% |
-| AVOIDED | Known at the time | 52 | 28 | 8 | $-5,333 | -19.05% |
-| AVOIDED | Corrected | 41 | 20 | 5 | $-4,959 | -24.79% |
+| KOD | As frozen | 430 | 278 | 93 | $-5,856 | -2.11% |
+| KOD | Known at the time | 422 | 270 | 90 | $-3,961 | -1.47% |
+| KOD | Corrected | 403 | 252 | 81 | $-5,993 | -2.38% |
+| ALL | As frozen | 482 | 310 | 101 | $-12,560 | -4.05% |
+| ALL | Known at the time | 474 | 302 | 98 | $-10,665 | -3.53% |
+| ALL | Corrected | 444 | 274 | 86 | $-11,082 | -4.04% |
+| AVOIDED | As frozen | 52 | 32 | 8 | $-6,704 | -20.95% |
+| AVOIDED | Known at the time | 52 | 32 | 8 | $-6,704 | -20.95% |
+| AVOIDED | Corrected | 41 | 22 | 5 | $-5,090 | -23.14% |
 | OWNER | As frozen | 0 | 0 | 0 | $+0 | - |
 | OWNER | Known at the time | 0 | 0 | 0 | $+0 | - |
 | OWNER | Corrected | 0 | 0 | 0 | $+0 | - |
