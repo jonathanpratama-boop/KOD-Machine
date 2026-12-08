@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-07T22:59:20Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-08T22:58:34Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 477 live forecasts, 78 calls, 29 wrong of 68 (42.6%); p that the true rate exceeds 50%: 0.909.
+- **Evidence so far:** 492 live forecasts, 79 calls, 32 wrong of 73 (43.8%); p that the true rate exceeds 50%: 0.879.
 
 ## The bar
 
@@ -18,25 +18,40 @@ Generated 2026-12-07T22:59:20Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | SPWR | 0.502 | 0.547 | - | 0.317 | pending |
+| 2026-12-08 | RPGL | 0.416 | 0.547 | - | 0.404 | pending |
+| 2026-12-08 | RAYA | 0.418 | 0.547 | - | 0.329 | pending |
+| 2026-12-08 | MYSE | 0.435 | 0.547 | - | 0.349 | pending |
+| 2026-12-08 | MYND | 0.406 | 0.547 | - | 0.274 | pending |
+| 2026-12-08 | LANV | 0.411 | 0.547 | - | 0.218 | pending |
+| 2026-12-08 | JZ | 0.539 | 0.547 | - | 0.383 | pending |
+| 2026-12-08 | IMCC | 0.446 | 0.547 | - | 0.448 | pending |
+| 2026-12-08 | FAMI | 0.690 | 0.547 | **DUMP** | 0.448 | pending |
+| 2026-12-08 | ENLV | 0.345 | 0.547 | - | 0.293 | pending |
+| 2026-12-08 | CRE | 0.320 | 0.547 | - | 0.220 | pending |
+| 2026-12-08 | CIGL | 0.441 | 0.547 | - | 0.343 | pending |
+| 2026-12-08 | AUID | 0.497 | 0.547 | - | 0.325 | pending |
+| 2026-12-08 | ALPS | 0.493 | 0.547 | - | 0.413 | pending |
+| 2026-12-08 | AIAI | 0.446 | 0.547 | - | 0.447 | pending |
 | 2026-12-07 | ZYN | 0.356 | 0.546 | - | 0.206 | pending |
-| 2026-12-07 | XTND | 0.345 | 0.546 | - | 0.233 | pending |
-| 2026-12-07 | WFF | 0.582 | 0.546 | **DUMP** | 0.619 | pending |
-| 2026-12-07 | UZX | 0.443 | 0.546 | - | 0.333 | pending |
-| 2026-12-07 | TWG | 0.569 | 0.546 | **DUMP** | 0.590 | pending |
-| 2026-12-07 | REED | 0.389 | 0.546 | - | 0.229 | pending |
-| 2026-12-07 | POAS | 0.482 | 0.546 | - | 0.376 | pending |
-| 2026-12-07 | OPNW | 0.672 | 0.546 | **DUMP** | 0.651 | pending |
-| 2026-12-07 | MWG | 0.435 | 0.546 | - | 0.228 | pending |
-| 2026-12-07 | MOD | 0.215 | 0.546 | - | 0.122 | pending |
-| 2026-12-07 | KXIN | 0.357 | 0.546 | - | 0.175 | pending |
-| 2026-12-07 | JLHL | 0.579 | 0.546 | **DUMP** | 0.370 | pending |
-| 2026-12-07 | IZM | 0.356 | 0.546 | - | 0.231 | pending |
-| 2026-12-07 | ICCM | 0.408 | 0.546 | - | 0.274 | pending |
-| 2026-12-07 | FVN | 0.414 | 0.546 | - | 0.216 | pending |
-| 2026-12-07 | ELRY | 0.373 | 0.546 | - | 0.176 | pending |
-| 2026-12-07 | CHGA | 0.557 | 0.546 | **DUMP** | 0.464 | pending |
+| 2026-12-07 | XTND | 0.345 | 0.546 | - | 0.233 | did not dump |
+| 2026-12-07 | WFF | 0.582 | 0.546 | **DUMP** | 0.619 | dumped |
+| 2026-12-07 | UZX | 0.443 | 0.546 | - | 0.333 | did not dump |
+| 2026-12-07 | TWG | 0.569 | 0.546 | **DUMP** | 0.590 | did not dump |
+| 2026-12-07 | REED | 0.389 | 0.546 | - | 0.229 | did not dump |
+| 2026-12-07 | POAS | 0.482 | 0.546 | - | 0.376 | did not dump |
+| 2026-12-07 | OPNW | 0.672 | 0.546 | **DUMP** | 0.651 | dumped |
+| 2026-12-07 | MWG | 0.435 | 0.546 | - | 0.228 | did not dump |
+| 2026-12-07 | MOD | 0.215 | 0.546 | - | 0.122 | did not dump |
+| 2026-12-07 | KXIN | 0.357 | 0.546 | - | 0.175 | dumped |
+| 2026-12-07 | JLHL | 0.579 | 0.546 | **DUMP** | 0.370 | did not dump |
+| 2026-12-07 | IZM | 0.356 | 0.546 | - | 0.231 | did not dump |
+| 2026-12-07 | ICCM | 0.408 | 0.546 | - | 0.274 | did not dump |
+| 2026-12-07 | FVN | 0.414 | 0.546 | - | 0.216 | dumped |
+| 2026-12-07 | ELRY | 0.373 | 0.546 | - | 0.176 | dumped |
+| 2026-12-07 | CHGA | 0.557 | 0.546 | **DUMP** | 0.464 | did not dump |
 | 2026-12-07 | BDMD | 0.470 | 0.546 | - | 0.487 | pending |
-| 2026-12-07 | AGXI | 0.465 | 0.546 | - | 0.250 | pending |
+| 2026-12-07 | AGXI | 0.465 | 0.546 | - | 0.250 | dumped |
 | 2026-12-04 | VAI | 0.394 | 0.546 | - | 0.220 | did not dump |
 | 2026-12-04 | UZX | 0.418 | 0.546 | - | 0.344 | did not dump |
 | 2026-12-04 | SPWR | 0.507 | 0.546 | - | 0.297 | did not dump |
