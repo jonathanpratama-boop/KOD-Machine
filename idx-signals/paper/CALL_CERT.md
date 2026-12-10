@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-09T22:59:19Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-10T23:02:43Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 509 live forecasts, 82 calls, 32 wrong of 73 (43.8%); p that the true rate exceeds 50%: 0.879.
+- **Evidence so far:** 528 live forecasts, 85 calls, 32 wrong of 76 (42.1%); p that the true rate exceeds 50%: 0.932.
 
 ## The bar
 
@@ -18,23 +18,42 @@ Generated 2026-12-09T22:59:19Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | XHG | 0.727 | 0.549 | **DUMP** | 0.458 | pending |
-| 2026-12-09 | TRLN | 0.216 | 0.549 | - | 0.201 | pending |
-| 2026-12-09 | TOPP | 0.418 | 0.549 | - | 0.315 | pending |
-| 2026-12-09 | TGE | 0.586 | 0.549 | **DUMP** | 0.412 | pending |
-| 2026-12-09 | TANH | 0.321 | 0.549 | - | 0.223 | pending |
-| 2026-12-09 | RENX | 0.355 | 0.549 | - | 0.281 | pending |
-| 2026-12-09 | PRZO | 0.512 | 0.549 | - | 0.323 | pending |
-| 2026-12-09 | NUS | 0.212 | 0.549 | - | 0.148 | pending |
-| 2026-12-09 | MOBX | 0.416 | 0.549 | - | 0.421 | pending |
-| 2026-12-09 | MBX | 0.242 | 0.549 | - | 0.177 | pending |
+| 2026-12-10 | YXT | 0.474 | 0.548 | - | 0.447 | pending |
+| 2026-12-10 | YSXT | 0.728 | 0.548 | **DUMP** | 0.402 | pending |
+| 2026-12-10 | YDKG | 0.350 | 0.548 | - | 0.180 | pending |
+| 2026-12-10 | VNDA | 0.310 | 0.548 | - | 0.176 | pending |
+| 2026-12-10 | TOPP | 0.535 | 0.548 | - | 0.386 | pending |
+| 2026-12-10 | SPWR | 0.480 | 0.548 | - | 0.323 | pending |
+| 2026-12-10 | PDC | 0.493 | 0.548 | - | 0.436 | pending |
+| 2026-12-10 | OLOX | 0.464 | 0.548 | - | 0.434 | pending |
+| 2026-12-10 | NXL | 0.436 | 0.548 | - | 0.508 | pending |
+| 2026-12-10 | NCT | 0.567 | 0.548 | **DUMP** | 0.498 | pending |
+| 2026-12-10 | LICN | 0.543 | 0.548 | - | 0.610 | pending |
+| 2026-12-10 | JZ | 0.536 | 0.548 | - | 0.382 | pending |
+| 2026-12-10 | JUNS | 0.511 | 0.548 | - | 0.470 | pending |
+| 2026-12-10 | HDRN | 0.435 | 0.548 | - | 0.466 | pending |
+| 2026-12-10 | CNEY | 0.813 | 0.548 | **DUMP** | 0.592 | pending |
+| 2026-12-10 | AXG | 0.486 | 0.548 | - | 0.535 | pending |
+| 2026-12-10 | AURE | 0.437 | 0.548 | - | 0.262 | pending |
+| 2026-12-10 | APUS | 0.430 | 0.548 | - | 0.364 | pending |
+| 2026-12-10 | AIOK | 0.464 | 0.548 | - | 0.360 | pending |
+| 2026-12-09 | XHG | 0.727 | 0.549 | **DUMP** | 0.458 | dumped |
+| 2026-12-09 | TRLN | 0.216 | 0.549 | - | 0.201 | dumped |
+| 2026-12-09 | TOPP | 0.418 | 0.549 | - | 0.315 | did not dump |
+| 2026-12-09 | TGE | 0.586 | 0.549 | **DUMP** | 0.412 | dumped |
+| 2026-12-09 | TANH | 0.321 | 0.549 | - | 0.223 | did not dump |
+| 2026-12-09 | RENX | 0.355 | 0.549 | - | 0.281 | did not dump |
+| 2026-12-09 | PRZO | 0.512 | 0.549 | - | 0.323 | dumped |
+| 2026-12-09 | NUS | 0.212 | 0.549 | - | 0.148 | did not dump |
+| 2026-12-09 | MOBX | 0.416 | 0.549 | - | 0.421 | did not dump |
+| 2026-12-09 | MBX | 0.242 | 0.549 | - | 0.177 | did not dump |
 | 2026-12-09 | FFAI | 0.473 | 0.549 | - | 0.472 | pending |
-| 2026-12-09 | FAMI | 0.553 | 0.549 | **DUMP** | 0.322 | pending |
-| 2026-12-09 | ESLA | 0.248 | 0.549 | - | 0.231 | pending |
-| 2026-12-09 | DTSS | 0.473 | 0.549 | - | 0.237 | pending |
-| 2026-12-09 | BNKK | 0.350 | 0.549 | - | 0.291 | pending |
-| 2026-12-09 | BNAI | 0.263 | 0.549 | - | 0.176 | pending |
-| 2026-12-09 | AVAV | 0.175 | 0.549 | - | 0.131 | pending |
+| 2026-12-09 | FAMI | 0.553 | 0.549 | **DUMP** | 0.322 | dumped |
+| 2026-12-09 | ESLA | 0.248 | 0.549 | - | 0.231 | did not dump |
+| 2026-12-09 | DTSS | 0.473 | 0.549 | - | 0.237 | did not dump |
+| 2026-12-09 | BNKK | 0.350 | 0.549 | - | 0.291 | did not dump |
+| 2026-12-09 | BNAI | 0.263 | 0.549 | - | 0.176 | did not dump |
+| 2026-12-09 | AVAV | 0.175 | 0.549 | - | 0.131 | did not dump |
 | 2026-12-08 | SPWR | 0.502 | 0.547 | - | 0.317 | did not dump |
 | 2026-12-08 | RPGL | 0.416 | 0.547 | - | 0.404 | did not dump |
 | 2026-12-08 | RAYA | 0.418 | 0.547 | - | 0.329 | did not dump |
