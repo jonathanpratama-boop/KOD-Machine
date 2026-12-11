@@ -1,0 +1,14 @@
+{
+  "calls_US_20261211.jsonl": {
+    "sha256": "f14e36fdb9582cf5558210b4c0c6c9526a8c2eadadbe35186081ce4b7bd70d4e",
+    "tokens": [
+      {
+        "authority": "sectigo",
+        "time": "2026-12-11 23:25:14+00:00"
+      }
+    ],
+    "errors": [
+      "freetsa: HTTP Error 500: Internal Server Error"
+    ]
+  }
+}
