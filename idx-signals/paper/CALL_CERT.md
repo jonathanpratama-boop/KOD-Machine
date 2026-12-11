@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-10T23:02:43Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-11T23:02:50Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 528 live forecasts, 85 calls, 32 wrong of 76 (42.1%); p that the true rate exceeds 50%: 0.932.
+- **Evidence so far:** 547 live forecasts, 86 calls, 34 wrong of 79 (43.0%); p that the true rate exceeds 50%: 0.912.
 
 ## The bar
 
@@ -18,25 +18,44 @@ Generated 2026-12-10T23:02:43Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | YXT | 0.474 | 0.548 | - | 0.447 | pending |
-| 2026-12-10 | YSXT | 0.728 | 0.548 | **DUMP** | 0.402 | pending |
-| 2026-12-10 | YDKG | 0.350 | 0.548 | - | 0.180 | pending |
-| 2026-12-10 | VNDA | 0.310 | 0.548 | - | 0.176 | pending |
-| 2026-12-10 | TOPP | 0.535 | 0.548 | - | 0.386 | pending |
-| 2026-12-10 | SPWR | 0.480 | 0.548 | - | 0.323 | pending |
-| 2026-12-10 | PDC | 0.493 | 0.548 | - | 0.436 | pending |
+| 2026-12-11 | ZSQR | 0.301 | 0.549 | - | 0.241 | pending |
+| 2026-12-11 | XTLB | 0.412 | 0.549 | - | 0.314 | pending |
+| 2026-12-11 | VEEA | 0.384 | 0.549 | - | 0.272 | pending |
+| 2026-12-11 | TANH | 0.273 | 0.549 | - | 0.191 | pending |
+| 2026-12-11 | SFIX | 0.333 | 0.549 | - | 0.195 | pending |
+| 2026-12-11 | RMSG | 0.469 | 0.549 | - | 0.300 | pending |
+| 2026-12-11 | PSIG | 0.425 | 0.549 | - | 0.232 | pending |
+| 2026-12-11 | PMEC | 0.395 | 0.549 | - | 0.183 | pending |
+| 2026-12-11 | PASW | 0.381 | 0.549 | - | 0.387 | pending |
+| 2026-12-11 | LZMH | 0.364 | 0.549 | - | 0.246 | pending |
+| 2026-12-11 | HPAI | 0.653 | 0.549 | **DUMP** | 0.497 | pending |
+| 2026-12-11 | GVH | 0.454 | 0.549 | - | 0.301 | pending |
+| 2026-12-11 | GNLN | 0.440 | 0.549 | - | 0.439 | pending |
+| 2026-12-11 | FISN | 0.320 | 0.549 | - | 0.289 | pending |
+| 2026-12-11 | ELPW | 0.429 | 0.549 | - | 0.399 | pending |
+| 2026-12-11 | CABO | 0.401 | 0.549 | - | 0.438 | pending |
+| 2026-12-11 | BLIV | 0.349 | 0.549 | - | 0.199 | pending |
+| 2026-12-11 | AUC | 0.285 | 0.549 | - | 0.153 | pending |
+| 2026-12-11 | AIIO | 0.293 | 0.549 | - | 0.299 | pending |
+| 2026-12-10 | YXT | 0.474 | 0.548 | - | 0.447 | dumped |
+| 2026-12-10 | YSXT | 0.728 | 0.548 | **DUMP** | 0.402 | dumped |
+| 2026-12-10 | YDKG | 0.350 | 0.548 | - | 0.180 | did not dump |
+| 2026-12-10 | VNDA | 0.310 | 0.548 | - | 0.176 | did not dump |
+| 2026-12-10 | TOPP | 0.535 | 0.548 | - | 0.386 | dumped |
+| 2026-12-10 | SPWR | 0.480 | 0.548 | - | 0.323 | dumped |
+| 2026-12-10 | PDC | 0.493 | 0.548 | - | 0.436 | dumped |
 | 2026-12-10 | OLOX | 0.464 | 0.548 | - | 0.434 | pending |
-| 2026-12-10 | NXL | 0.436 | 0.548 | - | 0.508 | pending |
-| 2026-12-10 | NCT | 0.567 | 0.548 | **DUMP** | 0.498 | pending |
-| 2026-12-10 | LICN | 0.543 | 0.548 | - | 0.610 | pending |
-| 2026-12-10 | JZ | 0.536 | 0.548 | - | 0.382 | pending |
-| 2026-12-10 | JUNS | 0.511 | 0.548 | - | 0.470 | pending |
-| 2026-12-10 | HDRN | 0.435 | 0.548 | - | 0.466 | pending |
-| 2026-12-10 | CNEY | 0.813 | 0.548 | **DUMP** | 0.592 | pending |
-| 2026-12-10 | AXG | 0.486 | 0.548 | - | 0.535 | pending |
-| 2026-12-10 | AURE | 0.437 | 0.548 | - | 0.262 | pending |
-| 2026-12-10 | APUS | 0.430 | 0.548 | - | 0.364 | pending |
-| 2026-12-10 | AIOK | 0.464 | 0.548 | - | 0.360 | pending |
+| 2026-12-10 | NXL | 0.436 | 0.548 | - | 0.508 | did not dump |
+| 2026-12-10 | NCT | 0.567 | 0.548 | **DUMP** | 0.498 | did not dump |
+| 2026-12-10 | LICN | 0.543 | 0.548 | - | 0.610 | dumped |
+| 2026-12-10 | JZ | 0.536 | 0.548 | - | 0.382 | dumped |
+| 2026-12-10 | JUNS | 0.511 | 0.548 | - | 0.470 | dumped |
+| 2026-12-10 | HDRN | 0.435 | 0.548 | - | 0.466 | dumped |
+| 2026-12-10 | CNEY | 0.813 | 0.548 | **DUMP** | 0.592 | did not dump |
+| 2026-12-10 | AXG | 0.486 | 0.548 | - | 0.535 | did not dump |
+| 2026-12-10 | AURE | 0.437 | 0.548 | - | 0.262 | did not dump |
+| 2026-12-10 | APUS | 0.430 | 0.548 | - | 0.364 | dumped |
+| 2026-12-10 | AIOK | 0.464 | 0.548 | - | 0.360 | did not dump |
 | 2026-12-09 | XHG | 0.727 | 0.549 | **DUMP** | 0.458 | dumped |
 | 2026-12-09 | TRLN | 0.216 | 0.549 | - | 0.201 | dumped |
 | 2026-12-09 | TOPP | 0.418 | 0.549 | - | 0.315 | did not dump |
