@@ -1,0 +1,14 @@
+{
+  "calls_IDX_20261211.jsonl": {
+    "sha256": "cc7fd5be2506c9afde2d674fbd1660e718439ab5e1199458a2be19a5188d9912",
+    "tokens": [
+      {
+        "authority": "sectigo",
+        "time": "2026-12-11 12:42:35+00:00"
+      }
+    ],
+    "errors": [
+      "freetsa: HTTP Error 500: Internal Server Error"
+    ]
+  }
+}
