@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-11T23:02:50Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-18T23:11:49Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 547 live forecasts, 86 calls, 34 wrong of 79 (43.0%); p that the true rate exceeds 50%: 0.912.
+- **Evidence so far:** 573 live forecasts, 87 calls, 35 wrong of 80 (43.8%); p that the true rate exceeds 50%: 0.891.
 
 ## The bar
 
@@ -18,25 +18,51 @@ Generated 2026-12-11T23:02:50Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | ZSQR | 0.301 | 0.549 | - | 0.241 | pending |
-| 2026-12-11 | XTLB | 0.412 | 0.549 | - | 0.314 | pending |
-| 2026-12-11 | VEEA | 0.384 | 0.549 | - | 0.272 | pending |
-| 2026-12-11 | TANH | 0.273 | 0.549 | - | 0.191 | pending |
-| 2026-12-11 | SFIX | 0.333 | 0.549 | - | 0.195 | pending |
-| 2026-12-11 | RMSG | 0.469 | 0.549 | - | 0.300 | pending |
-| 2026-12-11 | PSIG | 0.425 | 0.549 | - | 0.232 | pending |
-| 2026-12-11 | PMEC | 0.395 | 0.549 | - | 0.183 | pending |
-| 2026-12-11 | PASW | 0.381 | 0.549 | - | 0.387 | pending |
-| 2026-12-11 | LZMH | 0.364 | 0.549 | - | 0.246 | pending |
-| 2026-12-11 | HPAI | 0.653 | 0.549 | **DUMP** | 0.497 | pending |
-| 2026-12-11 | GVH | 0.454 | 0.549 | - | 0.301 | pending |
-| 2026-12-11 | GNLN | 0.440 | 0.549 | - | 0.439 | pending |
-| 2026-12-11 | FISN | 0.320 | 0.549 | - | 0.289 | pending |
-| 2026-12-11 | ELPW | 0.429 | 0.549 | - | 0.399 | pending |
-| 2026-12-11 | CABO | 0.401 | 0.549 | - | 0.438 | pending |
-| 2026-12-11 | BLIV | 0.349 | 0.549 | - | 0.199 | pending |
-| 2026-12-11 | AUC | 0.285 | 0.549 | - | 0.153 | pending |
-| 2026-12-11 | AIIO | 0.293 | 0.549 | - | 0.299 | pending |
+| 2026-12-18 | ZJYL | 0.289 | 0.550 | - | 0.160 | pending |
+| 2026-12-18 | ZDGE | 0.334 | 0.550 | - | 0.193 | pending |
+| 2026-12-18 | YSS | 0.272 | 0.550 | - | 0.248 | pending |
+| 2026-12-18 | TVGN | 0.289 | 0.550 | - | 0.231 | pending |
+| 2026-12-18 | TRVG | 0.269 | 0.550 | - | 0.127 | pending |
+| 2026-12-18 | TKLF | 0.358 | 0.550 | - | 0.193 | pending |
+| 2026-12-18 | PODC | 0.283 | 0.550 | - | 0.227 | pending |
+| 2026-12-18 | PASW | 0.381 | 0.550 | - | 0.456 | pending |
+| 2026-12-18 | PARA | 0.531 | 0.550 | - | 0.572 | pending |
+| 2026-12-18 | NWCL | 0.297 | 0.550 | - | 0.296 | pending |
+| 2026-12-18 | MOBX | 0.351 | 0.550 | - | 0.405 | pending |
+| 2026-12-18 | JUNS | 0.604 | 0.550 | **DUMP** | 0.602 | pending |
+| 2026-12-18 | JLHL | 0.395 | 0.550 | - | 0.205 | pending |
+| 2026-12-18 | HIT | 0.340 | 0.550 | - | 0.255 | pending |
+| 2026-12-18 | FXHO | 0.308 | 0.550 | - | 0.296 | pending |
+| 2026-12-18 | EUDA | 0.341 | 0.550 | - | 0.281 | pending |
+| 2026-12-18 | CVRX | 0.301 | 0.550 | - | 0.268 | pending |
+| 2026-12-18 | CITR | 0.242 | 0.550 | - | 0.291 | pending |
+| 2026-12-18 | CGTL | 0.514 | 0.550 | - | 0.490 | pending |
+| 2026-12-18 | CABO | 0.354 | 0.550 | - | 0.426 | pending |
+| 2026-12-18 | BGLC | 0.508 | 0.550 | - | 0.330 | pending |
+| 2026-12-18 | BGDE | 0.344 | 0.550 | - | 0.291 | pending |
+| 2026-12-18 | BESS | 0.351 | 0.550 | - | 0.281 | pending |
+| 2026-12-18 | BDRX | 0.303 | 0.550 | - | 0.325 | pending |
+| 2026-12-18 | ARAI | 0.378 | 0.550 | - | 0.388 | pending |
+| 2026-12-18 | AIFC | 0.439 | 0.550 | - | 0.362 | pending |
+| 2026-12-11 | ZSQR | 0.301 | 0.549 | - | 0.241 | did not dump |
+| 2026-12-11 | XTLB | 0.412 | 0.549 | - | 0.314 | did not dump |
+| 2026-12-11 | VEEA | 0.384 | 0.549 | - | 0.272 | did not dump |
+| 2026-12-11 | TANH | 0.273 | 0.549 | - | 0.191 | dumped |
+| 2026-12-11 | SFIX | 0.333 | 0.549 | - | 0.195 | did not dump |
+| 2026-12-11 | RMSG | 0.469 | 0.549 | - | 0.300 | dumped |
+| 2026-12-11 | PSIG | 0.425 | 0.549 | - | 0.232 | did not dump |
+| 2026-12-11 | PMEC | 0.395 | 0.549 | - | 0.183 | dumped |
+| 2026-12-11 | PASW | 0.381 | 0.549 | - | 0.387 | dumped |
+| 2026-12-11 | LZMH | 0.364 | 0.549 | - | 0.246 | did not dump |
+| 2026-12-11 | HPAI | 0.653 | 0.549 | **DUMP** | 0.497 | did not dump |
+| 2026-12-11 | GVH | 0.454 | 0.549 | - | 0.301 | dumped |
+| 2026-12-11 | GNLN | 0.440 | 0.549 | - | 0.439 | did not dump |
+| 2026-12-11 | FISN | 0.320 | 0.549 | - | 0.289 | dumped |
+| 2026-12-11 | ELPW | 0.429 | 0.549 | - | 0.399 | dumped |
+| 2026-12-11 | CABO | 0.401 | 0.549 | - | 0.438 | did not dump |
+| 2026-12-11 | BLIV | 0.349 | 0.549 | - | 0.199 | did not dump |
+| 2026-12-11 | AUC | 0.285 | 0.549 | - | 0.153 | dumped |
+| 2026-12-11 | AIIO | 0.293 | 0.549 | - | 0.299 | dumped |
 | 2026-12-10 | YXT | 0.474 | 0.548 | - | 0.447 | dumped |
 | 2026-12-10 | YSXT | 0.728 | 0.548 | **DUMP** | 0.402 | dumped |
 | 2026-12-10 | YDKG | 0.350 | 0.548 | - | 0.180 | did not dump |
