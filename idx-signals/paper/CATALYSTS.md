@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-18T23:16:17Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-18T23:17:01Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 72 over 26 signal sessions; events seen: SEALED 72; coverage gaps 0.
+Sets 78 over 27 signal sessions; events seen: SEALED 78; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 3 distinct entry week(s).
 - MEAN (signed edge over the twins) -40.11% over 9 pairs: **accumulating (no look reached)**
 - WIN_RATE 4 of 9 (44.4%): **accumulating (no look reached)**
-- Classes: ABSTAIN 39, FIRE 33
+- Classes: ABSTAIN 42, FIRE 36
 - Descriptive H20_ABSTAIN: -11.32% over 8 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,48 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 657 tags: 169 true, 2 unknown.
 
 ## Latest sets
-
-### DILUTION_8K RNAQ - event `0001104659-26-136116`, accepted 2026-12-10T08:53:57-05:00, sealed 2026-12-10T23:06:12Z, cutoff 2026-12-11T14:15:00Z
-Set `CAT-DILUTION_8K-0001104659-26-136116`, scan `SCAN-US-2026-12-10-G2_RET30`; signal close 10.05 on 2026-12-10; entry: the entry session's opening print (2026-12-11). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.50%.
-Twins (band+liq+mom+dd): ARCI 10.1, DMII 10.3, BNED 15.6, YB 12.11, BOC 13.36.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.35; FADE10_20 p=0.30; RUN30_20 p=0.04.
-
-### DILUTION_8K CRL - event `0000950103-26-019111`, accepted 2026-12-10T16:35:03-05:00, sealed 2026-12-10T23:06:12Z, cutoff 2026-12-11T14:15:00Z
-Set `CAT-DILUTION_8K-0000950103-26-019111`, scan `SCAN-US-2026-12-10-G2_RET30`; signal close 327.65 on 2026-12-10; entry: the entry session's opening print (2026-12-11). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): ORKA 94.72, KMX 50.04, LECO 252.22, IRM 102.16, NTAP 172.75.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.35; FADE10_20 p=0.30; RUN30_20 p=0.04.
-
-### SEC13D GLNG (GOLAR LNG LTD) - accepted 2026-12-11T12:20:08-05:00, sealed 2026-12-11T23:06:24Z, cutoff 2026-12-14T14:15:00Z
-Set `CAT-SEC13D-0001104659-26-136489`, scan `SCAN-US-2026-12-11-G2_RET30`; signal close 42.9 on 2026-12-11; entry: the entry session's opening print (2026-12-14). Windows: H20: entry +1, hold 20.
-Filing `0001104659-26-136489` by Rubric Capital Management LP; Item 4 intent words: board, merger, acquisition, director.
-Coverage **FIRE**; pre-entry move -1.29%, market value USD 4,346.6M, dilution filings 0.
-Twins (band+liq+mom+dd): COHR 255.83, FR 53.91, ZS 257.98, AGI 28.28, SCHW 90.36.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
-
-### SEC13D_V2 GLNG (GOLAR LNG LTD) - accepted 2026-12-11T12:20:08-05:00, sealed 2026-12-11T23:06:33Z, cutoff 2026-12-14T14:15:00Z
-Set `CAT-SEC13D_V2-0001104659-26-136489`, scan `SCAN-US-2026-12-11-G2_RET30`; signal close 42.9 on 2026-12-11; entry: the entry session's opening print (2026-12-14). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001104659-26-136489` by Rubric Capital Management LP; cover page max 9.0% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 4,346.6M from XBRL; parent CAT-SEC13D-0001104659-26-136489.
-Twins (band+liq+mom+dd): COHR 255.83, FR 53.91, ZS 257.98, AGI 28.28, SCHW 90.36, RVMD 178.87, FCFS 180.63, MELI 1456.27, AVAV 135.82, BROS 33.83, CW 480.83, CRS 312.26, CRWD 231.4, LQDA 60.98, VXX 22.31, NEU 693.14, Z 29.47, PWR 596.07, SMMT 23.96, XYL 96.09.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### DILUTION_8K GDDY - event `0001609711-26-000141`, accepted 2026-12-10T17:47:24-05:00, sealed 2026-12-11T23:06:51Z, cutoff 2026-12-14T14:15:00Z
-Set `CAT-DILUTION_8K-0001609711-26-000141`, scan `SCAN-US-2026-12-11-G2_RET30`; signal close 102.85 on 2026-12-11; entry: the entry session's opening print (2026-12-14). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +3.37%.
-Twins (band+liq+mom+dd): ISRG 402.67, UNM 71.64, AIT 288.35, CGNX 46.76, SU 64.17.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.38; FADE10_20 p=0.34; RUN30_20 p=0.10.
-
-### DILUTION_8K FLUX - event `0001493152-26-056271`, accepted 2026-12-10T21:52:44-05:00, sealed 2026-12-11T23:06:51Z, cutoff 2026-12-14T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-056271`, scan `SCAN-US-2026-12-11-G2_RET30`; signal close 0.2394 on 2026-12-11; entry: the entry session's opening print (2026-12-14). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +12.92%.
-Twins (band+liq+mom+dd): SMJF 0.743, KAPA 0.321, INAB 0.7076, OXBR 0.606, UPLD 0.9.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.38; FADE10_20 p=0.34; RUN30_20 p=0.10.
 
 ### DILUTION_8K ARTV - event `0001193125-26-493831`, accepted 2026-12-11T06:47:25-05:00, sealed 2026-12-11T23:06:51Z, cutoff 2026-12-14T14:15:00Z
 Set `CAT-DILUTION_8K-0001193125-26-493831`, scan `SCAN-US-2026-12-11-G2_RET30`; signal close 4.62 on 2026-12-11; entry: the entry session's opening print (2026-12-14). Windows: H20: entry +1, hold 20.
@@ -213,4 +171,46 @@ Filing `0001193125-26-503277` by Fairmount Funds Management LLC; Item 4 intent w
 Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 128.2M, dilution filings 2.
 Twins (band+liq+mom+dd): RGCO 23.1, CCEC 20.5, RPGL 40.74, TAYD 58.95, MAAS 20.23.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50.
+
+### SEC13D_V2 NEWP (NEW PACIFIC METALS CORP) - accepted 2026-12-17T16:31:24-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-138490`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.12 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-138490` by Feng Rui; cover page max 8.9% of class; strong intent: none; Item 5(c): no transactions.
+Coverage **FIRE**; market value USD 708.2M from XBRL; parent CAT-SEC13D-0001104659-26-138490.
+Twins (band+liq+mom+dd): UROY 2.29, EPRX 2.74, EGY 4.51, OEC 2.4, SERV 2.16, AKAN 1.235, ALMS 3.9, MDXG 2.92, DDD 1.32, ALVO 3.04, SGML 3.77, LZ 4.12, CDZI 2.95, GDRX 2.03, EH 2.6, FWDI 2.65, TARA 2.16, AIV 1.22, CSHR 3.3, STTK 4.25.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 SVM (SILVERCORP METALS INC) - accepted 2026-12-17T16:32:18-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-138496`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 6.94 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-138496` by Feng Rui; cover page max 7.6% of class; strong intent: none; Item 5(c): no transactions.
+Coverage **FIRE**; market value USD 1,511.1M from XBRL; parent CAT-SEC13D-0001104659-26-138496.
+Twins (band+liq+mom+dd): RCUS 16.05, PPTA 16.05, UEC 5.7, PUMP 6.76, OCUL 5.96, VET 10.01, GNL 6.09, SHLS 6.94, XE 9.51, SRPT 13.795, PAGS 7.34, HOS 5.52, BTU 15.83, STNE 7.21.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 WATR (Air Water Ventures Ltd) - accepted 2026-12-17T18:42:23-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0000929638-26-004744`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.9231 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000929638-26-004744` by Tau Capital Holding Ltd; cover page max 35.7% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (MICROCAP); market value USD 30.6M from COVER_PAGE; parent CAT-SEC13D-0000929638-26-004744.
+Twins (band+liq+mom+dd): DYAI 0.2649, CTW 0.8951, YJ 0.98, MNDR 0.7803, XTNT 0.193, VHUB 0.17, SEGG 0.5529, DOMH 0.8206, RFL 0.5301, HUHU 0.1468, LITS 0.7771, REBN 0.71, SVRE 0.8599, BRAG 0.4215, OWLS 0.5385, ALZN 0.8762, NYXH 0.7603, SAEN 0.3807, CDLX 0.9208, DAIC 0.3927.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 FUSE (Fusemachines Inc.) - accepted 2026-12-18T14:40:38-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001213900-26-130845`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.1474 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001213900-26-130845` by Consilium Investment Management, LLC; cover page max 36.48% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 4.8M from XBRL; parent CAT-SEC13D-0001213900-26-130845.
+Twins (band+liq+mom+dd): PRPL 0.7709, LITS 0.7771, FMST 0.29, KTTA 0.37, MBIO 0.2354, LOBO 0.9998, LGCL 0.92, SPRU 0.91, BHST 0.91, XTNT 0.193, AXG 0.563, GROV 0.4386, BLNE 0.238, EVGN 0.2757, OGEN 0.82, DYAI 0.2649, VTGN 0.1521, ICU 0.5821, GVH 0.7366, PAVM 1.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 FBYD (Falcon's Beyond Global, Inc.) - accepted 2026-12-18T16:05:03-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-503215`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 7.53 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-503215` by Infinite Acquisitions Partners LLC; cover page max 42.88% of class; strong intent: none; Item 5(c): 1 price(s).
+Coverage **FIRE**; market value USD 51.9M from COVER_PAGE; parent CAT-SEC13D-0001193125-26-503215.
+Twins (band+liq+mom+dd): REFI 8.77, AP 7.03, VMET 7.57, NCT 8.05, AUDC 9.8, FORR 9.62, OPRX 8.33, PPHC 10.89, AMWL 12.36, MAKO 7.51, ANTX 5.62, SKIN 14, RAIL 5.41, BWAY 10.71, TIL 5.78, CODA 8.76, HQI 17.08, SBC 6.46, INGN 6.11, EDN 15.36.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 AVRX (Avere Therapeutics, Inc.) - accepted 2026-12-18T16:15:03-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-503277`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 28 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-503277` by Fairmount Funds Management LLC; cover page max 19.99% of class; strong intent: proxy, change of control; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 128.2M from XBRL; parent CAT-SEC13D-0001193125-26-503277.
+Twins (band+liq+mom+dd): RGCO 23.1, CCEC 20.5, RPGL 40.74, TAYD 58.95, MAAS 20.23, PDEX 73.16, TISI 27.58, SMID 29.685, MGRT 159.89, KEN 66.1, PRPO 24.01, FRD 40.72, EML 34.45, SIF 21.67.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
