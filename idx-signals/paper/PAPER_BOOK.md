@@ -4,27 +4,27 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-18T23:12:23.215948Z; latest US scan session: 2026-12-18.
+- Assessed 2026-12-18T23:14:20.128197Z; latest US scan session: 2026-12-18.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-18T23:05:45Z (signal session 2026-12-18).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-12-18T23:12:23Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-12-18T23:14:20Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
 - **What does it do?** For every US stock that just closed +30%, KOD says DONT_BUY when its dump-tomorrow probability is 0.46 or more, otherwise BUY_OK. The KOD book buys every BUY_OK at the next open and sells five sessions later; $1,000 a position, real costs.
-- **Evidence so far?** 563 spikes planned, 390 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
+- **Evidence so far?** 563 spikes planned, 465 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
 - **What counts as success?** Two separate questions, each at the planned look: DONT_BUY works if the skipped spikes do worse than the bought ones (95% bound below zero); the KOD book makes money if its average trade is above zero (95% bound above zero).
 
 ## The books
 
 | Book | What it holds | Positions | Open | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|---:|
-| KOD | every BUY_OK | 499 | 109 | 349 | 101 | $-22,992 | -6.59% |
-| ALL | every spike | 563 | 130 | 390 | 111 | $-31,747 | -8.14% |
-| AVOIDED | every DONT_BUY (kept out) | 64 | 21 | 41 | 10 | $-8,755 | -21.35% |
+| KOD | every BUY_OK | 499 | 42 | 412 | 125 | $-26,723 | -6.49% |
+| ALL | every spike | 563 | 47 | 465 | 138 | $-35,881 | -7.72% |
+| AVOIDED | every DONT_BUY (kept out) | 64 | 5 | 53 | 13 | $-9,158 | -17.28% |
 | OWNER | spikes you confirmed BUY | 0 | 0 | 0 | 0 | $+0 | - |
 
 ## Every spike
@@ -77,89 +77,89 @@ Generated 2026-12-18T23:12:23Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-11 | AUC | 0.15 | BUY_OK | - | OPEN | - |
 | 2026-12-11 | AIIO | 0.30 | BUY_OK | - | OPEN | - |
 | 2026-12-10 | YXT | 0.45 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | YSXT | 0.40 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | YDKG | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | VNDA | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | TOPP | 0.39 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | SPWR | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | PDC | 0.44 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | OLOX | 0.43 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | NXL | 0.51 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | NCT | 0.50 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | LICN | 0.61 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | JZ | 0.38 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | JUNS | 0.47 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | HDRN | 0.47 | DONT_BUY | - | OPEN | - |
+| 2026-12-10 | YSXT | 0.40 | BUY_OK | - | TRADED | -80.85% |
+| 2026-12-10 | YDKG | 0.18 | BUY_OK | - | TRADED | -5.09% |
+| 2026-12-10 | VNDA | 0.18 | BUY_OK | - | TRADED | -9.87% |
+| 2026-12-10 | TOPP | 0.39 | BUY_OK | - | TRADED | -43.32% |
+| 2026-12-10 | SPWR | 0.32 | BUY_OK | - | TRADED | -6.28% |
+| 2026-12-10 | PDC | 0.44 | BUY_OK | - | TRADED | -29.38% |
+| 2026-12-10 | OLOX | 0.43 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-10 | NXL | 0.51 | DONT_BUY | - | TRADED | -50.00% |
+| 2026-12-10 | NCT | 0.50 | DONT_BUY | - | TRADED | +30.08% |
+| 2026-12-10 | LICN | 0.61 | DONT_BUY | - | TRADED | -30.27% |
+| 2026-12-10 | JZ | 0.38 | BUY_OK | - | TRADED | -41.22% |
+| 2026-12-10 | JUNS | 0.47 | DONT_BUY | - | TRADED | +234.42% |
+| 2026-12-10 | HDRN | 0.47 | DONT_BUY | - | TRADED | -33.24% |
 | 2026-12-10 | CNEY | 0.59 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | AXG | 0.54 | DONT_BUY | - | OPEN | - |
-| 2026-12-10 | AURE | 0.26 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | APUS | 0.36 | BUY_OK | - | OPEN | - |
-| 2026-12-10 | AIOK | 0.36 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | XHG | 0.46 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | TRLN | 0.20 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | TOPP | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | TGE | 0.41 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | TANH | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | RENX | 0.28 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | PRZO | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | NUS | 0.15 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | MOBX | 0.42 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | MBX | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | FFAI | 0.47 | DONT_BUY | - | OPEN | - |
-| 2026-12-09 | FAMI | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | ESLA | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | DTSS | 0.24 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | BNKK | 0.29 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | BNAI | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-12-09 | AVAV | 0.13 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | SPWR | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | RPGL | 0.40 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | RAYA | 0.33 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | MYSE | 0.35 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | MYND | 0.27 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | LANV | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | JZ | 0.38 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | IMCC | 0.45 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | FAMI | 0.45 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | ENLV | 0.29 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | CRE | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | CIGL | 0.34 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | AUID | 0.33 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | ALPS | 0.41 | BUY_OK | - | OPEN | - |
-| 2026-12-08 | AIAI | 0.45 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | ZYN | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | XTND | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | WFF | 0.62 | DONT_BUY | - | OPEN | - |
-| 2026-12-07 | UZX | 0.33 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | TWG | 0.59 | DONT_BUY | - | OPEN | - |
-| 2026-12-07 | REED | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | POAS | 0.38 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | OPNW | 0.65 | DONT_BUY | - | OPEN | - |
-| 2026-12-07 | MWG | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | MOD | 0.12 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | KXIN | 0.17 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | JLHL | 0.37 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | IZM | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | ICCM | 0.27 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | FVN | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | ELRY | 0.18 | BUY_OK | - | OPEN | - |
-| 2026-12-07 | CHGA | 0.46 | DONT_BUY | - | OPEN | - |
-| 2026-12-07 | BDMD | 0.49 | DONT_BUY | - | OPEN | - |
-| 2026-12-07 | AGXI | 0.25 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | VAI | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | UZX | 0.34 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | SPWR | 0.30 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | POLA | 0.46 | DONT_BUY | - | OPEN | - |
-| 2026-12-04 | NCI | 0.52 | DONT_BUY | - | OPEN | - |
-| 2026-12-04 | JAGX | 0.50 | DONT_BUY | - | OPEN | - |
-| 2026-12-04 | GSIW | 0.34 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | GOVX | 0.47 | DONT_BUY | - | OPEN | - |
-| 2026-12-04 | FGL | 0.43 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | FDVS | 0.43 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | EVRL | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | ELPW | 0.42 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | EHGO | 0.42 | BUY_OK | - | OPEN | - |
-| 2026-12-04 | DPU | 0.18 | BUY_OK | - | OPEN | - |
+| 2026-12-10 | AXG | 0.54 | DONT_BUY | - | TRADED | -38.75% |
+| 2026-12-10 | AURE | 0.26 | BUY_OK | - | TRADED | +23.60% |
+| 2026-12-10 | APUS | 0.36 | BUY_OK | - | TRADED | -35.01% |
+| 2026-12-10 | AIOK | 0.36 | BUY_OK | - | TRADED | +11.89% |
+| 2026-12-09 | XHG | 0.46 | BUY_OK | - | TRADED | -96.14% |
+| 2026-12-09 | TRLN | 0.20 | BUY_OK | - | TRADED | +0.76% |
+| 2026-12-09 | TOPP | 0.32 | BUY_OK | - | TRADED | -12.22% |
+| 2026-12-09 | TGE | 0.41 | BUY_OK | - | TRADED | -1.69% |
+| 2026-12-09 | TANH | 0.22 | BUY_OK | - | TRADED | +49.72% |
+| 2026-12-09 | RENX | 0.28 | BUY_OK | - | TRADED | -23.55% |
+| 2026-12-09 | PRZO | 0.32 | BUY_OK | - | TRADED | -49.09% |
+| 2026-12-09 | NUS | 0.15 | BUY_OK | - | TRADED | +0.87% |
+| 2026-12-09 | MOBX | 0.42 | BUY_OK | - | TRADED | -48.10% |
+| 2026-12-09 | MBX | 0.18 | BUY_OK | - | TRADED | +1.55% |
+| 2026-12-09 | FFAI | 0.47 | DONT_BUY | - | UNRESOLVABLE | - |
+| 2026-12-09 | FAMI | 0.32 | BUY_OK | - | TRADED | +0.39% |
+| 2026-12-09 | ESLA | 0.23 | BUY_OK | - | TRADED | +51.12% |
+| 2026-12-09 | DTSS | 0.24 | BUY_OK | - | TRADED | +14.34% |
+| 2026-12-09 | BNKK | 0.29 | BUY_OK | - | TRADED | +57.69% |
+| 2026-12-09 | BNAI | 0.18 | BUY_OK | - | TRADED | -4.68% |
+| 2026-12-09 | AVAV | 0.13 | BUY_OK | - | TRADED | -4.45% |
+| 2026-12-08 | SPWR | 0.32 | BUY_OK | - | TRADED | -18.11% |
+| 2026-12-08 | RPGL | 0.40 | BUY_OK | - | TRADED | +142.83% |
+| 2026-12-08 | RAYA | 0.33 | BUY_OK | - | TRADED | +8.09% |
+| 2026-12-08 | MYSE | 0.35 | BUY_OK | - | TRADED | -57.91% |
+| 2026-12-08 | MYND | 0.27 | BUY_OK | - | TRADED | -41.32% |
+| 2026-12-08 | LANV | 0.22 | BUY_OK | - | TRADED | +59.31% |
+| 2026-12-08 | JZ | 0.38 | BUY_OK | - | TRADED | +12.20% |
+| 2026-12-08 | IMCC | 0.45 | BUY_OK | - | TRADED | -15.44% |
+| 2026-12-08 | FAMI | 0.45 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-08 | ENLV | 0.29 | BUY_OK | - | TRADED | -60.74% |
+| 2026-12-08 | CRE | 0.22 | BUY_OK | - | TRADED | -13.29% |
+| 2026-12-08 | CIGL | 0.34 | BUY_OK | - | TRADED | -26.68% |
+| 2026-12-08 | AUID | 0.33 | BUY_OK | - | TRADED | -45.73% |
+| 2026-12-08 | ALPS | 0.41 | BUY_OK | - | TRADED | +9.52% |
+| 2026-12-08 | AIAI | 0.45 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-07 | ZYN | 0.21 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-07 | XTND | 0.23 | BUY_OK | - | TRADED | +14.57% |
+| 2026-12-07 | WFF | 0.62 | DONT_BUY | - | UNRESOLVABLE | - |
+| 2026-12-07 | UZX | 0.33 | BUY_OK | - | TRADED | +12.95% |
+| 2026-12-07 | TWG | 0.59 | DONT_BUY | - | TRADED | -48.42% |
+| 2026-12-07 | REED | 0.23 | BUY_OK | - | TRADED | +58.22% |
+| 2026-12-07 | POAS | 0.38 | BUY_OK | - | TRADED | -14.67% |
+| 2026-12-07 | OPNW | 0.65 | DONT_BUY | - | TRADED | -33.36% |
+| 2026-12-07 | MWG | 0.23 | BUY_OK | - | TRADED | -7.65% |
+| 2026-12-07 | MOD | 0.12 | BUY_OK | - | TRADED | +30.77% |
+| 2026-12-07 | KXIN | 0.17 | BUY_OK | - | TRADED | -26.94% |
+| 2026-12-07 | JLHL | 0.37 | BUY_OK | - | TRADED | -3.93% |
+| 2026-12-07 | IZM | 0.23 | BUY_OK | - | TRADED | +148.65% |
+| 2026-12-07 | ICCM | 0.27 | BUY_OK | - | TRADED | -42.50% |
+| 2026-12-07 | FVN | 0.22 | BUY_OK | - | TRADED | -20.95% |
+| 2026-12-07 | ELRY | 0.18 | BUY_OK | - | TRADED | -34.28% |
+| 2026-12-07 | CHGA | 0.46 | DONT_BUY | - | TRADED | -23.84% |
+| 2026-12-07 | BDMD | 0.49 | DONT_BUY | - | UNRESOLVABLE | - |
+| 2026-12-07 | AGXI | 0.25 | BUY_OK | - | TRADED | -91.03% |
+| 2026-12-04 | VAI | 0.22 | BUY_OK | - | TRADED | -7.49% |
+| 2026-12-04 | UZX | 0.34 | BUY_OK | - | TRADED | +45.87% |
+| 2026-12-04 | SPWR | 0.30 | BUY_OK | - | TRADED | +58.29% |
+| 2026-12-04 | POLA | 0.46 | DONT_BUY | - | UNRESOLVABLE | - |
+| 2026-12-04 | NCI | 0.52 | DONT_BUY | - | TRADED | +7.01% |
+| 2026-12-04 | JAGX | 0.50 | DONT_BUY | - | TRADED | -15.84% |
+| 2026-12-04 | GSIW | 0.34 | BUY_OK | - | TRADED | -21.29% |
+| 2026-12-04 | GOVX | 0.47 | DONT_BUY | - | TRADED | -38.12% |
+| 2026-12-04 | FGL | 0.43 | BUY_OK | - | TRADED | -54.76% |
+| 2026-12-04 | FDVS | 0.43 | BUY_OK | - | TRADED | +4.86% |
+| 2026-12-04 | EVRL | 0.21 | BUY_OK | - | TRADED | -66.19% |
+| 2026-12-04 | ELPW | 0.42 | BUY_OK | - | TRADED | -6.19% |
+| 2026-12-04 | EHGO | 0.42 | BUY_OK | - | TRADED | -27.91% |
+| 2026-12-04 | DPU | 0.18 | BUY_OK | - | TRADED | -40.13% |
 | 2026-12-03 | WQEY | 0.23 | BUY_OK | - | TRADED | -12.98% |
 | 2026-12-03 | SMX | 0.44 | BUY_OK | - | TRADED | -31.33% |
 | 2026-12-03 | SLGB | 0.26 | BUY_OK | - | TRADED | -14.65% |
@@ -179,7 +179,7 @@ Generated 2026-12-18T23:12:23Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-03 | FGL | 0.47 | DONT_BUY | - | TRADED | -34.57% |
 | 2026-12-03 | EDBL | 0.32 | BUY_OK | - | TRADED | -49.18% |
 | 2026-12-03 | CYAB | 0.46 | DONT_BUY | - | TRADED | -23.41% |
-| 2026-12-03 | CCTG | 0.37 | BUY_OK | - | OPEN | - |
+| 2026-12-03 | CCTG | 0.37 | BUY_OK | - | TRADED | +44.97% |
 | 2026-12-03 | AUID | 0.38 | BUY_OK | - | TRADED | +0.76% |
 | 2026-12-03 | ARQQ | 0.19 | BUY_OK | - | TRADED | -35.87% |
 | 2026-12-02 | ZNB | 0.38 | BUY_OK | - | UNRESOLVABLE | - |
@@ -665,15 +665,15 @@ The same books three ways. As frozen counts every planned spike. Known at the ti
 
 | Book | View | Positions | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|
-| KOD | As frozen | 499 | 349 | 101 | $-22,992 | -6.59% |
-| KOD | Known at the time | 491 | 341 | 98 | $-21,097 | -6.19% |
-| KOD | Corrected | 469 | 323 | 89 | $-23,129 | -7.16% |
-| ALL | As frozen | 563 | 390 | 111 | $-31,747 | -8.14% |
-| ALL | Known at the time | 555 | 382 | 108 | $-29,852 | -7.81% |
-| ALL | Corrected | 520 | 353 | 95 | $-30,604 | -8.67% |
-| AVOIDED | As frozen | 64 | 41 | 10 | $-8,755 | -21.35% |
-| AVOIDED | Known at the time | 64 | 41 | 10 | $-8,755 | -21.35% |
-| AVOIDED | Corrected | 51 | 30 | 6 | $-7,476 | -24.92% |
+| KOD | As frozen | 499 | 412 | 125 | $-26,723 | -6.49% |
+| KOD | Known at the time | 491 | 404 | 122 | $-24,827 | -6.15% |
+| KOD | Corrected | 469 | 383 | 112 | $-26,400 | -6.89% |
+| ALL | As frozen | 563 | 465 | 138 | $-35,881 | -7.72% |
+| ALL | Known at the time | 555 | 457 | 135 | $-33,985 | -7.44% |
+| ALL | Corrected | 520 | 424 | 121 | $-33,945 | -8.01% |
+| AVOIDED | As frozen | 64 | 53 | 13 | $-9,158 | -17.28% |
+| AVOIDED | Known at the time | 64 | 53 | 13 | $-9,158 | -17.28% |
+| AVOIDED | Corrected | 51 | 41 | 9 | $-7,545 | -18.40% |
 | OWNER | As frozen | 0 | 0 | 0 | $+0 | - |
 | OWNER | Known at the time | 0 | 0 | 0 | $+0 | - |
 | OWNER | Corrected | 0 | 0 | 0 | $+0 | - |
