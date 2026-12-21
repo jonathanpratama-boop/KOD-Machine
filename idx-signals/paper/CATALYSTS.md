@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:30:20Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:58:13Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -30,7 +30,7 @@ Sets 128 over 28 signal sessions; events seen: SEALED 128, SKIP_REPEAT_90D 111, 
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
-Sets 369 over 21 signal sessions; events seen: SEALED 369, SKIP_NOT_IN_UNIVERSE 13, SKIP_NOT_PURCHASE 14364, SKIP_LATE 41, SKIP_NO_TICKER 11, SKIP_NOT_OPERATING 15, SKIP_REPEAT_90D 204; coverage gaps 1.
+Sets 375 over 22 signal sessions; events seen: SEALED 375, SKIP_NOT_IN_UNIVERSE 25, SKIP_NOT_PURCHASE 20963, SKIP_LATE 300, SKIP_NO_TICKER 15, SKIP_NOT_OPERATING 17, SKIP_REPEAT_90D 209; coverage gaps 1.
 - MEAN (signed edge over the twins) +0.39% over 204 pairs: **accumulating (no look reached)**
 - WIN_RATE 105 of 204 (51.5%): **accumulating (no look reached)**
 
@@ -109,48 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### SEC13D_V2 WATR (Air Water Ventures Ltd) - accepted 2026-12-17T18:42:23-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0000929638-26-004744`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.9231 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0000929638-26-004744` by Tau Capital Holding Ltd; cover page max 35.7% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **ABSTAIN** (MICROCAP); market value USD 30.6M from COVER_PAGE; parent CAT-SEC13D-0000929638-26-004744.
-Twins (band+liq+mom+dd): DYAI 0.2649, CTW 0.8951, YJ 0.98, MNDR 0.7803, XTNT 0.193, VHUB 0.17, SEGG 0.5529, DOMH 0.8206, RFL 0.5301, HUHU 0.1468, LITS 0.7771, REBN 0.71, SVRE 0.8599, BRAG 0.4215, OWLS 0.5385, ALZN 0.8762, NYXH 0.7603, SAEN 0.3807, CDLX 0.9208, DAIC 0.3927.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 FUSE (Fusemachines Inc.) - accepted 2026-12-18T14:40:38-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0001213900-26-130845`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.1474 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001213900-26-130845` by Consilium Investment Management, LLC; cover page max 36.48% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 4.8M from XBRL; parent CAT-SEC13D-0001213900-26-130845.
-Twins (band+liq+mom+dd): PRPL 0.7709, LITS 0.7771, FMST 0.29, KTTA 0.37, MBIO 0.2354, LOBO 0.9998, LGCL 0.92, SPRU 0.91, BHST 0.91, XTNT 0.193, AXG 0.563, GROV 0.4386, BLNE 0.238, EVGN 0.2757, OGEN 0.82, DYAI 0.2649, VTGN 0.1521, ICU 0.5821, GVH 0.7366, PAVM 1.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 FBYD (Falcon's Beyond Global, Inc.) - accepted 2026-12-18T16:05:03-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0001193125-26-503215`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 7.53 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001193125-26-503215` by Infinite Acquisitions Partners LLC; cover page max 42.88% of class; strong intent: none; Item 5(c): 1 price(s).
-Coverage **FIRE**; market value USD 51.9M from COVER_PAGE; parent CAT-SEC13D-0001193125-26-503215.
-Twins (band+liq+mom+dd): REFI 8.77, AP 7.03, VMET 7.57, NCT 8.05, AUDC 9.8, FORR 9.62, OPRX 8.33, PPHC 10.89, AMWL 12.36, MAKO 7.51, ANTX 5.62, SKIN 14, RAIL 5.41, BWAY 10.71, TIL 5.78, CODA 8.76, HQI 17.08, SBC 6.46, INGN 6.11, EDN 15.36.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 AVRX (Avere Therapeutics, Inc.) - accepted 2026-12-18T16:15:03-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0001193125-26-503277`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 28 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001193125-26-503277` by Fairmount Funds Management LLC; cover page max 19.99% of class; strong intent: proxy, change of control; Item 5(c): 0 price(s).
-Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 128.2M from XBRL; parent CAT-SEC13D-0001193125-26-503277.
-Twins (band+liq+mom+dd): RGCO 23.1, CCEC 20.5, RPGL 40.74, TAYD 58.95, MAAS 20.23, PDEX 73.16, TISI 27.58, SMID 29.685, MGRT 159.89, KEN 66.1, PRPO 24.01, FRD 40.72, EML 34.45, SIF 21.67.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### DILUTION_8K NHP - event `0001140361-26-048570`, accepted 2026-12-17T16:06:35-05:00, sealed 2026-12-18T23:17:37Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-DILUTION_8K-0001140361-26-048570`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 17.3 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.17%.
-Twins (band+liq+mom+dd): SRAD 13.05, LILAK 10.45, SMPL 12.59, VSTS 16.82, BLMN 10.75.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.40; FADE10_20 p=0.33; RUN30_20 p=0.13.
-
-### DILUTION_8K EXYN - event `0001683168-26-009615`, accepted 2026-12-17T16:15:19-05:00, sealed 2026-12-18T23:17:37Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-DILUTION_8K-0001683168-26-009615`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.7662 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move -7.69%.
-Twins (band+liq+mom+dd): SAEN 0.3807, PAAI 0.3923, YJ 0.98, MODD 0.73, AMBR 0.6476.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.40; FADE10_20 p=0.33; RUN30_20 p=0.13.
-
 ### DILUTION_8K NEXT - event `0001612720-26-000066`, accepted 2026-12-17T16:26:30-05:00, sealed 2026-12-18T23:17:37Z, cutoff 2026-12-21T14:15:00Z
 Set `CAT-DILUTION_8K-0001612720-26-000066`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 6.15 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
 Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
@@ -213,4 +171,46 @@ Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; cover page max 
 Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 5.8M from XBRL; parent CAT-SEC13D-0001104659-26-139284.
 Twins (band+liq+mom+dd): INTJ 2.545, QTI 2.21, DCM 3.95, NEUP 2.91, CNSP 4.48, PN 2.32, CCEL 4.73, BLIV 3.69, KMRK 1.36, ZDAI 1.26, IFBD 1.59, MWC 1.53, LEDS 1.94, AMS 1.13, NICM 4.36, VAI 2.86, GNSS 1.39, SWVL 4.59, SNT 2.07, APYX 2.64.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.14; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### FORM4 EP (EMPIRE PETROLEUM CORP) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001072613-26-000974`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 3.21 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001072613-26-000974` (1 filing(s)) by Mulacek Phil E (director).
+Coverage **FIRE**; purchases USD 73,807, owners 1, top executive no, lag 1 days.
+Twins (band+liq+mom+dd): RDI 1.95, AAME 1.46, PLYX 2.55, SER 1.96, THH 1.72.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
+
+### FORM4 ELUT (ELUTIA INC.) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001104659-26-139192`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 1.03 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001104659-26-139192` (2 filing(s)) by RAKIN KEVIN (director), HighCape Partners GP II, LLC (officer), HighCape Partners GP II, L.P. (officer), HighCape Partners QP II, L.P. (officer), Ferguson Matthew (CHIEF FINANCIAL OFFICER).
+Coverage **FIRE**; purchases USD 392,400, owners 5, top executive yes, lag 1 days.
+Twins (band+liq+mom+dd): MOGU 2.1, SJ 1.08, FOXX 2.41, JF 1.06, LBGJ 2.89.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
+
+### FORM4 SPTX (Seaport Therapeutics, Inc.) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001193125-26-502097`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 20.7 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001193125-26-502097` (3 filing(s)) by Gladstein Lana (General Counsel), PETERSON SANDRA E (director), HOMBACH ROBERT J. (director).
+Coverage **FIRE**; purchases USD 749,970, owners 3, top executive no, lag 228 days.
+Twins (band+liq+mom+dd): TSAT 56.21, ZLAB 25, TRNS 108.21, ATHM 22.64, LLYVA 110.7.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
+
+### FORM4 PFX (PhenixFIN Corp) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001213900-26-131061`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 44.48 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001213900-26-131061` (1 filing(s)) by Lorber David A (CHAIRMAN AND CEO).
+Coverage **FIRE**; purchases USD 196,836, owners 1, top executive yes, lag 0 days.
+Twins (band+liq+mom+dd): MAYS 43.89, AUBN 26.89, FORTY 127.38, PHOE 20.5, DGICB 36.4.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
+
+### FORM4 CLNE (Clean Energy Fuels Corp.) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001411833-26-000016`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 1.24 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001411833-26-000016` (1 filing(s)) by Corbus Barclay (PRESIDENT AND CEO).
+Coverage **FIRE**; purchases USD 56,977, owners 1, top executive yes, lag 0 days.
+Twins (band+liq+mom+dd): WOOF 1.34, CAPR 1.64, CSHR 3.3, DNUT 2.82, DBI 3.56.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
+
+### FORM4 AMS (AMERICAN SHARED HOSPITAL SERVICES) - filed 2026-12-18, sealed 2026-12-21T10:58:00Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-FORM4-0001437749-26-040306`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 1.13 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Form 4 `0001437749-26-040306` (1 filing(s)) by Stachowiak Raymond C (Executive Chairman).
+Coverage **FIRE**; purchases USD 56,293, owners 1, top executive no, lag 1 days.
+Twins (band+liq+mom+dd): INTJ 2.545, CCEL 4.73, SWVL 4.59, DSY 3.03, LEDS 1.94.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03.
 
