@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:29:57Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:30:11Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 78 over 27 signal sessions; events seen: SEALED 78; coverage gaps 0.
+Sets 79 over 27 signal sessions; events seen: SEALED 79; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 4 distinct entry week(s).
 - MEAN (signed edge over the twins) -16.87% over 14 pairs: **accumulating (no look reached)**
 - WIN_RATE 8 of 14 (57.1%): **accumulating (no look reached)**
-- Classes: ABSTAIN 42, FIRE 36
+- Classes: ABSTAIN 43, FIRE 36
 - Descriptive H20_ABSTAIN: -4.50% over 14 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,13 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 684 tags: 178 true, 2 unknown.
 
 ## Latest sets
-
-### SEC13D_V2 SVM (SILVERCORP METALS INC) - accepted 2026-12-17T16:32:18-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0001104659-26-138496`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 6.94 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001104659-26-138496` by Feng Rui; cover page max 7.6% of class; strong intent: none; Item 5(c): no transactions.
-Coverage **FIRE**; market value USD 1,511.1M from XBRL; parent CAT-SEC13D-0001104659-26-138496.
-Twins (band+liq+mom+dd): RCUS 16.05, PPTA 16.05, UEC 5.7, PUMP 6.76, OCUL 5.96, VET 10.01, GNL 6.09, SHLS 6.94, XE 9.51, SRPT 13.795, PAGS 7.34, HOS 5.52, BTU 15.83, STNE 7.21.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
 ### SEC13D_V2 WATR (Air Water Ventures Ltd) - accepted 2026-12-17T18:42:23-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
 Set `CAT-SEC13D_V2-0000929638-26-004744`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 0.9231 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
@@ -213,4 +206,11 @@ Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; Item 4 intent w
 Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 5.8M, dilution filings 1.
 Twins (band+liq+mom+dd): INTJ 2.545, QTI 2.21, DCM 3.95, NEUP 2.91, CNSP 4.48.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13.
+
+### SEC13D_V2 LIMN (Liminatus Pharma, Inc.) - accepted 2026-12-18T21:31:38-05:00, sealed 2026-12-21T10:30:09Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-139284`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.35 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; cover page max 7.7% of class; strong intent: none; Item 5(c): no transactions.
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 5.8M from XBRL; parent CAT-SEC13D-0001104659-26-139284.
+Twins (band+liq+mom+dd): INTJ 2.545, QTI 2.21, DCM 3.95, NEUP 2.91, CNSP 4.48, PN 2.32, CCEL 4.73, BLIV 3.69, KMRK 1.36, ZDAI 1.26, IFBD 1.59, MWC 1.53, LEDS 1.94, AMS 1.13, NICM 4.36, VAI 2.86, GNSS 1.39, SWVL 4.59, SNT 2.07, APYX 2.64.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.14; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
