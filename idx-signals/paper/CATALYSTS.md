@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:29:38Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:29:57Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 80 (FIRE 31, ABSTAIN 49) over 28 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 80, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 14; coverage gaps 2.
+Sets 81 (FIRE 31, ABSTAIN 50) over 28 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 81, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 15; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,13 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### SEC13D_V2 NEWP (NEW PACIFIC METALS CORP) - accepted 2026-12-17T16:31:24-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D_V2-0001104659-26-138490`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.12 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001104659-26-138490` by Feng Rui; cover page max 8.9% of class; strong intent: none; Item 5(c): no transactions.
-Coverage **FIRE**; market value USD 708.2M from XBRL; parent CAT-SEC13D-0001104659-26-138490.
-Twins (band+liq+mom+dd): UROY 2.29, EPRX 2.74, EGY 4.51, OEC 2.4, SERV 2.16, AKAN 1.235, ALMS 3.9, MDXG 2.92, DDD 1.32, ALVO 3.04, SGML 3.77, LZ 4.12, CDZI 2.95, GDRX 2.03, EH 2.6, FWDI 2.65, TARA 2.16, AIV 1.22, CSHR 3.3, STTK 4.25.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.50; RUN30_20 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
 ### SEC13D_V2 SVM (SILVERCORP METALS INC) - accepted 2026-12-17T16:32:18-05:00, sealed 2026-12-18T23:16:53Z, cutoff 2026-12-21T14:15:00Z
 Set `CAT-SEC13D_V2-0001104659-26-138496`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 6.94 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
 Filing `0001104659-26-138496` by Feng Rui; cover page max 7.6% of class; strong intent: none; Item 5(c): no transactions.
@@ -213,4 +206,11 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): SPT 9.27, DNA 7.27, STDN 8.44, KELYA 11.95, LTGO 11.83.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.40; FADE10_20 p=0.33; RUN30_20 p=0.13.
+
+### SEC13D LIMN (Liminatus Pharma, Inc.) - accepted 2026-12-18T21:31:38-05:00, sealed 2026-12-21T10:29:55Z, cutoff 2026-12-21T14:15:00Z
+Set `CAT-SEC13D-0001104659-26-139284`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.35 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
+Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 5.8M, dilution filings 1.
+Twins (band+liq+mom+dd): INTJ 2.545, QTI 2.21, DCM 3.95, NEUP 2.91, CNSP 4.48.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13.
 
