@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T10:59:16Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T23:09:34Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 81 (FIRE 31, ABSTAIN 50) over 28 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 81, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 15; coverage gaps 2.
+Sets 82 (FIRE 31, ABSTAIN 51) over 29 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 82, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,13 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### DILUTION_8K SLTE - event `0001193125-26-503413`, accepted 2026-12-18T17:08:15-05:00, sealed 2026-12-18T23:17:37Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-DILUTION_8K-0001193125-26-503413`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 10.04 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): SPT 9.27, DNA 7.27, STDN 8.44, KELYA 11.95, LTGO 11.83.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.40; FADE10_20 p=0.33; RUN30_20 p=0.13.
-
 ### SEC13D LIMN (Liminatus Pharma, Inc.) - accepted 2026-12-18T21:31:38-05:00, sealed 2026-12-21T10:29:55Z, cutoff 2026-12-21T14:15:00Z
 Set `CAT-SEC13D-0001104659-26-139284`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.35 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
 Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; Item 4 intent words: board, director.
@@ -213,4 +206,11 @@ Form 4 `0001437749-26-040306` by Stachowiak Raymond C (Executive Chairman); purc
 Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001437749-26-040306.
 Twins (band+liq+mom+dd): INTJ 2.545, CCEL 4.73, SWVL 4.59, DSY 3.03, LEDS 1.94, LITB 2.6403, NVX 2.01, FTEK 1.46, APYX 2.64, DCM 3.95, ATTT 3.11, ACCS 3.95, SNT 2.07, MWC 1.53, JFIN 1.29, QH 3.52, SPHL 2.72, BLIV 3.69, NNNN 4.75, XBP 2.8.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.31; FADE10_20 p=0.31; RUN30_20 p=0.03; MECH_SECOND_BUY_20 p=0.50.
+
+### SEC13D SLTE (Fulcrum Slate Medicines, Inc.) - accepted 2026-12-21T16:49:59-05:00, sealed 2026-12-21T23:09:31Z, cutoff 2026-12-22T14:15:00Z
+Set `CAT-SEC13D-0001193125-26-505416`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 8.34 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
+Filing `0001193125-26-505416` by ForGrowth IV PA B.V.; Item 4 intent words: board, merger, acquisition, director.
+Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 637.0M, dilution filings 1.
+Twins (band+liq+mom+dd): FDMT 9.88, NX 15.35, IMMX 6.06, DAKT 14.16, SPT 9.28.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13.
 
