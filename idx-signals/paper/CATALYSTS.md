@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T23:09:34Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-21T23:09:49Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 79 over 27 signal sessions; events seen: SEALED 79; coverage gaps 0.
+Sets 80 over 28 signal sessions; events seen: SEALED 80; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 4 distinct entry week(s).
 - MEAN (signed edge over the twins) -16.87% over 14 pairs: **accumulating (no look reached)**
 - WIN_RATE 8 of 14 (57.1%): **accumulating (no look reached)**
-- Classes: ABSTAIN 43, FIRE 36
+- Classes: ABSTAIN 44, FIRE 36
 - Descriptive H20_ABSTAIN: -4.50% over 14 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,13 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 684 tags: 178 true, 2 unknown.
 
 ## Latest sets
-
-### SEC13D LIMN (Liminatus Pharma, Inc.) - accepted 2026-12-18T21:31:38-05:00, sealed 2026-12-21T10:29:55Z, cutoff 2026-12-21T14:15:00Z
-Set `CAT-SEC13D-0001104659-26-139284`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.35 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20.
-Filing `0001104659-26-139284` by Quantinum Investment Co., Ltd.; Item 4 intent words: board, director.
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 5.8M, dilution filings 1.
-Twins (band+liq+mom+dd): INTJ 2.545, QTI 2.21, DCM 3.95, NEUP 2.91, CNSP 4.48.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13.
 
 ### SEC13D_V2 LIMN (Liminatus Pharma, Inc.) - accepted 2026-12-18T21:31:38-05:00, sealed 2026-12-21T10:30:09Z, cutoff 2026-12-21T14:15:00Z
 Set `CAT-SEC13D_V2-0001104659-26-139284`, scan `SCAN-US-2026-12-18-G2_RET30`; signal close 4.35 on 2026-12-18; entry: the entry session's opening print (2026-12-21). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
@@ -213,4 +206,11 @@ Filing `0001193125-26-505416` by ForGrowth IV PA B.V.; Item 4 intent words: boar
 Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 637.0M, dilution filings 1.
 Twins (band+liq+mom+dd): FDMT 9.88, NX 15.35, IMMX 6.06, DAKT 14.16, SPT 9.28.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13.
+
+### SEC13D_V2 SLTE (Fulcrum Slate Medicines, Inc.) - accepted 2026-12-21T16:49:59-05:00, sealed 2026-12-21T23:09:47Z, cutoff 2026-12-22T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-505416`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 8.34 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-505416` by ForGrowth IV PA B.V.; cover page max 23.1% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 637.0M from XBRL; parent CAT-SEC13D-0001193125-26-505416.
+Twins (band+liq+mom+dd): FDMT 9.88, NX 15.35, IMMX 6.06, DAKT 14.16, SPT 9.28, KELYA 11.76, GOOD 8.7, TOP 11.13, MEI 7.63, BLSM 12.8, QUAD 6.79, FOR 19.08, LOVE 5.76, SECZ 5.54, TTAM 9.83, SAFE 8.73, DBVT 8.5, VTS 12.61, VNCE 6.21, SSL 11.14.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.14; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
