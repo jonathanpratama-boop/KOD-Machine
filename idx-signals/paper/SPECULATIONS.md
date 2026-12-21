@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-21T10:28:37Z from `paper/speculations.jsonl`: 783 sets sealed, 1792 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-21T10:29:26Z from `paper/speculations.jsonl`: 783 sets sealed, 1826 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -8,27 +8,27 @@ Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, 
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 98 | 71 | 71 | 25 | -4.80% | -6.92% | -0.37% | -4.43% | -2.58 | 0.992 | 60 / next 120 | not eligible at the n>=60 look; continues |
+| BASE5 | 105 | 78 | 78 | 28 | -5.87% | -7.56% | -0.81% | -5.06% | -2.70 | 0.994 | 60 / next 120 | not eligible at the n>=60 look; continues |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.129 (register per-session sd) | 373 | 60 | 15 | 15 |
+| 0.131 (register per-session sd) | 387 | 62 | 16 | 13 |
 
-PATH20 windows resolved: 52; NEXT1: 103.
+PATH20 windows resolved: 77; NEXT1: 105.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 98 | 0.163 | 0.014 | 0.183 | 0.1370 | 0.2500 | 0.1512 |
-| FADE10_5 | 71 | 0.408 | 0.069 | 0.359 | 0.2441 | 0.2500 | 0.2460 |
-| GAIN0_5 | 71 | 0.296 | 0.434 | 0.311 | 0.2085 | 0.2500 | 0.2296 |
-| BEATS_TWINS_5 | 71 | 0.352 | 0.490 | 0.500 | 0.2500 | 0.2500 | 0.2500 |
-| RUN30_20 | 52 | 0.173 | 0.065 | 0.500 | 0.2500 | 0.2500 | 0.1602 |
-| DOUBLE_20 | 52 | 0.019 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.1154 |
-| DOWN10_1 | 102 | 0.000 | 0.000 | 0.113 | 0.0564 | 0.2500 | 0.0490 |
-| UP10_1 | 102 | 0.196 | 0.016 | 0.313 | 0.1673 | 0.2500 | 0.1645 |
-| BEATS_TWINS_1 | 102 | 0.392 | 0.482 | 0.500 | 0.2500 | 0.2500 | 0.2427 |
+| RUN30_5 | 105 | 0.152 | 0.013 | 0.183 | 0.1301 | 0.2500 | 0.1428 |
+| FADE10_5 | 78 | 0.436 | 0.083 | 0.359 | 0.2518 | 0.2500 | 0.2502 |
+| GAIN0_5 | 78 | 0.282 | 0.410 | 0.311 | 0.2033 | 0.2500 | 0.2221 |
+| BEATS_TWINS_5 | 78 | 0.346 | 0.492 | 0.500 | 0.2500 | 0.2500 | 0.2465 |
+| RUN30_20 | 77 | 0.195 | 0.060 | 0.500 | 0.2500 | 0.2500 | 0.1694 |
+| DOUBLE_20 | 77 | 0.026 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.0907 |
+| DOWN10_1 | 104 | 0.000 | 0.000 | 0.111 | 0.0553 | 0.2500 | 0.0481 |
+| UP10_1 | 104 | 0.192 | 0.015 | 0.310 | 0.1648 | 0.2500 | 0.1621 |
+| BEATS_TWINS_1 | 104 | 0.385 | 0.481 | 0.500 | 0.2500 | 0.2500 | 0.2410 |
 
 ## US: 625 sets over 34 signal sessions (2026-10-27 .. 2026-12-18, 18.38 sets per scan)
 
@@ -648,44 +648,44 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-11-G2_RET30-GVH | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-PASW | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-PMEC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-11-G2_RET30-RMSG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-ELPW | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-11-G2_RET30-CABO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
-| US-2026-12-11-G2_RET30-AIIO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.40, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-AUC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-LZMH | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=1/0.60 |
-| US-2026-12-11-G2_RET30-SFIX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-VEEA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-11-G2_RET30-FISN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-11-G2_RET30-BLIV | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
-| US-2026-12-11-G2_RET30-ZSQR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.40 |
-| US-2026-12-11-G2_RET30-PSIG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=? |
-| US-2026-12-11-G2_RET30-TANH | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-11-G2_RET30-HPAI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.40, BEATS_TWINS_1=1/0.40 |
-| CRYPTO-2026-11-24-G2_RET30-ATM | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-25-G2_RET30-BIGTIME | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-25-G2_RET30-MANTRA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-25-G2_RET30-SSV | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-25-G2_RET30-MMT | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-26-G2_RET30-INIT | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-27-G2_RET30-PORTAL | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-27-G2_RET30-HAEDAL | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-11-27-G2_RET30-ACE | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-12-08-G2_RET30-EDEN | BASE5 | RESOLVED | TRADED | +81.39% | -8.15% | +89.54% | RUN30_5=1/0.00, FADE10_5=0/0.40, GAIN0_5=1/0.00, BEATS_TWINS_5=1/0.60 |
-| CRYPTO-2026-12-08-G2_RET30-PORTAL | BASE5 | RESOLVED | TRADED | -14.08% | -2.18% | -11.91% | RUN30_5=0/0.00, FADE10_5=1/0.20, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
-| CRYPTO-2026-12-08-G2_RET30-SNXXB | BASE5 | RESOLVED | TRADED | -5.71% | -0.62% | -5.10% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.20 |
-| CRYPTO-2026-12-09-G2_RET30-IOTX | BASE5 | RESOLVED | TRADED | -32.88% | -7.76% | -25.12% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.00, BEATS_TWINS_5=0/0.60 |
-| CRYPTO-2026-12-09-G2_RET30-ALLO | BASE5 | RESOLVED | TRADED | -6.06% | -8.63% | +2.57% | RUN30_5=0/0.00, FADE10_5=0/0.20, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.40 |
-| CRYPTO-2026-12-10-G2_RET30-WOO | BASE5 | RESOLVED | TRADED | -10.35% | +12.27% | -22.62% | RUN30_5=0/0.20, FADE10_5=1/0.00, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
-| CRYPTO-2026-12-10-G2_RET30-SHELL | BASE5 | RESOLVED | TRADED | -20.22% | -8.64% | -11.58% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
-| CRYPTO-2026-12-11-G2_RET30-BARD | BASE5 | RESOLVED | TRADED | +6.41% | +6.61% | -0.20% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.60, BEATS_TWINS_5=1/0.60 |
 | CRYPTO-2026-12-11-G2_RET30-AT | BASE5 | RESOLVED | TRADED | -66.39% | -8.52% | -57.87% | RUN30_5=0/0.20, FADE10_5=1/0.40, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.60 |
 | CRYPTO-2026-12-11-G2_RET30-CYPHB | BASE5 | RESOLVED | TRADED | -0.01% | +4.05% | -4.05% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
 | CRYPTO-2026-12-12-G2_RET30-PORTO | BASE5 | RESOLVED | TRADED | -18.53% | +1.56% | -20.09% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.80, BEATS_TWINS_5=0/0.60 |
 | CRYPTO-2026-12-12-G2_RET30-PORTO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 | CRYPTO-2026-11-29-G2_RET30-GNS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
 | CRYPTO-2026-11-30-G2_RET30-EUL | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-16-F1_ARA-VOKS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=1/0.00 |
+| 2026-11-16-F1_ARA-TRIN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-16-F1_ARA-AREA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-16-F1_ARA-NAYZ | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-MORA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-KOCI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-TRIN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-MGNA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-AREA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-17-F1_ARA-NAYZ | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-18-F1_ARA-NZIA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-18-F1_ARA-SOLA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-18-F1_ARA-ALKA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-19-F1_ARA-HRME | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-19-F1_ARA-TALF | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-19-F1_ARA-IFSH | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-19-F1_ARA-PTSP | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-19-F1_ARA-FUJI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-20-F1_ARA-TGUK | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-20-F1_ARA-YUPI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-20-F1_ARA-MASB | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-23-F1_ARA-VOKS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-23-F1_ARA-TRIN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
+| 2026-11-23-F1_ARA-CDIA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-23-F1_ARA-CUAN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-12-01-F1_ARA-INPS | BASE5 | RESOLVED | TRADED | -43.91% | +6.06% | -49.97% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| 2026-12-02-F1_ARA-FPNI | BASE5 | RESOLVED | TRADED | -22.35% | -10.76% | -11.60% | RUN30_5=0/0.00, FADE10_5=1/0.20, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.40 |
+| 2026-12-08-F1_ARA-DOID | BASE5 | RESOLVED | TRADED | -4.45% | -9.06% | +4.61% | RUN30_5=0/0.00, FADE10_5=0/0.60, GAIN0_5=0/0.00, BEATS_TWINS_5=1/0.60 |
+| 2026-12-09-F1_ARA-PLAN | BASE5 | RESOLVED | TRADED | +14.69% | -9.89% | +24.58% | RUN30_5=0/0.00, FADE10_5=0/0.40, GAIN0_5=1/0.00, BEATS_TWINS_5=1/0.60 |
+| 2026-12-09-F1_ARA-MMIX | BASE5 | RESOLVED | TRADED | -11.92% | -10.03% | -1.90% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.00, BEATS_TWINS_5=0/0.60 |
+| 2026-12-11-F1_ARA-GRIA | BASE5 | RESOLVED | TRADED | -20.88% | -0.25% | -20.64% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
+| 2026-12-11-F1_ARA-GRIA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| 2026-12-11-F1_ARA-ALKA | BASE5 | RESOLVED | TRADED | -28.12% | -3.06% | -25.06% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.40 |
+| 2026-12-11-F1_ARA-ALKA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 
