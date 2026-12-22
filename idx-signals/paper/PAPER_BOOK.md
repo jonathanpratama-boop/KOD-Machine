@@ -4,27 +4,27 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-22T23:06:03.825004Z; latest US scan session: 2026-12-22.
+- Assessed 2026-12-22T23:06:11.960490Z; latest US scan session: 2026-12-22.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-22T23:01:33Z (signal session 2026-12-22).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-12-22T23:06:03Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-12-22T23:06:12Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
 - **What does it do?** For every US stock that just closed +30%, KOD says DONT_BUY when its dump-tomorrow probability is 0.46 or more, otherwise BUY_OK. The KOD book buys every BUY_OK at the next open and sells five sessions later; $1,000 a position, real costs.
-- **Evidence so far?** 614 spikes planned, 484 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
+- **Evidence so far?** 614 spikes planned, 486 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
 - **What counts as success?** Two separate questions, each at the planned look: DONT_BUY works if the skipped spikes do worse than the bought ones (95% bound below zero); the KOD book makes money if its average trade is above zero (95% bound above zero).
 
 ## The books
 
 | Book | What it holds | Positions | Open | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|---:|
-| KOD | every BUY_OK | 536 | 61 | 430 | 128 | $-29,460 | -6.85% |
-| ALL | every spike | 614 | 79 | 484 | 142 | $-38,235 | -7.90% |
-| AVOIDED | every DONT_BUY (kept out) | 78 | 18 | 54 | 14 | $-8,775 | -16.25% |
+| KOD | every BUY_OK | 536 | 60 | 431 | 128 | $-29,770 | -6.91% |
+| ALL | every spike | 614 | 77 | 486 | 143 | $-38,212 | -7.86% |
+| AVOIDED | every DONT_BUY (kept out) | 78 | 17 | 55 | 15 | $-8,442 | -15.35% |
 | OWNER | spikes you confirmed BUY | 0 | 0 | 0 | 0 | $+0 | - |
 
 ## Every spike
@@ -111,14 +111,14 @@ Generated 2026-12-22T23:06:03Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-11 | ZSQR | 0.24 | BUY_OK | - | TRADED | +7.90% |
 | 2026-12-11 | XTLB | 0.31 | BUY_OK | - | TRADED | -25.75% |
 | 2026-12-11 | VEEA | 0.27 | BUY_OK | - | TRADED | -20.33% |
-| 2026-12-11 | TANH | 0.19 | BUY_OK | - | OPEN | - |
+| 2026-12-11 | TANH | 0.19 | BUY_OK | - | TRADED | -31.02% |
 | 2026-12-11 | SFIX | 0.20 | BUY_OK | - | TRADED | +1.56% |
 | 2026-12-11 | RMSG | 0.30 | BUY_OK | - | TRADED | -44.10% |
 | 2026-12-11 | PSIG | 0.23 | BUY_OK | - | TRADED | -9.62% |
 | 2026-12-11 | PMEC | 0.18 | BUY_OK | - | TRADED | -17.23% |
 | 2026-12-11 | PASW | 0.39 | BUY_OK | - | TRADED | -6.12% |
 | 2026-12-11 | LZMH | 0.25 | BUY_OK | - | TRADED | -2.76% |
-| 2026-12-11 | HPAI | 0.50 | DONT_BUY | - | OPEN | - |
+| 2026-12-11 | HPAI | 0.50 | DONT_BUY | - | TRADED | +33.30% |
 | 2026-12-11 | GVH | 0.30 | BUY_OK | - | TRADED | -29.37% |
 | 2026-12-11 | GNLN | 0.44 | BUY_OK | - | TRADED | -30.60% |
 | 2026-12-11 | FISN | 0.29 | BUY_OK | - | TRADED | -15.59% |
@@ -723,14 +723,14 @@ The same books three ways. As frozen counts every planned spike. Known at the ti
 
 | Book | View | Positions | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|
-| KOD | As frozen | 536 | 430 | 128 | $-29,460 | -6.85% |
-| KOD | Known at the time | 528 | 422 | 125 | $-27,564 | -6.53% |
-| KOD | Corrected | 506 | 401 | 115 | $-29,137 | -7.27% |
-| ALL | As frozen | 614 | 484 | 142 | $-38,235 | -7.90% |
-| ALL | Known at the time | 606 | 476 | 139 | $-36,340 | -7.63% |
-| ALL | Corrected | 566 | 443 | 125 | $-36,299 | -8.19% |
-| AVOIDED | As frozen | 78 | 54 | 14 | $-8,775 | -16.25% |
-| AVOIDED | Known at the time | 78 | 54 | 14 | $-8,775 | -16.25% |
+| KOD | As frozen | 536 | 431 | 128 | $-29,770 | -6.91% |
+| KOD | Known at the time | 528 | 423 | 125 | $-27,875 | -6.59% |
+| KOD | Corrected | 506 | 402 | 115 | $-29,447 | -7.33% |
+| ALL | As frozen | 614 | 486 | 143 | $-38,212 | -7.86% |
+| ALL | Known at the time | 606 | 478 | 140 | $-36,317 | -7.60% |
+| ALL | Corrected | 566 | 444 | 125 | $-36,610 | -8.25% |
+| AVOIDED | As frozen | 78 | 55 | 15 | $-8,442 | -15.35% |
+| AVOIDED | Known at the time | 78 | 55 | 15 | $-8,442 | -15.35% |
 | AVOIDED | Corrected | 60 | 42 | 10 | $-7,162 | -17.05% |
 | OWNER | As frozen | 0 | 0 | 0 | $+0 | - |
 | OWNER | Known at the time | 0 | 0 | 0 | $+0 | - |
