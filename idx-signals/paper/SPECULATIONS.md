@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-22T10:28:15Z from `paper/speculations.jsonl`: 819 sets sealed, 1881 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-22T10:28:34Z from `paper/speculations.jsonl`: 819 sets sealed, 1884 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -16,7 +16,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 |---|---:|---:|---:|---:|
 | 0.131 (register per-session sd) | 387 | 62 | 16 | 13 |
 
-PATH20 windows resolved: 77; NEXT1: 105.
+PATH20 windows resolved: 79; NEXT1: 106.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -24,11 +24,11 @@ PATH20 windows resolved: 77; NEXT1: 105.
 | FADE10_5 | 78 | 0.436 | 0.083 | 0.359 | 0.2518 | 0.2500 | 0.2502 |
 | GAIN0_5 | 78 | 0.282 | 0.410 | 0.311 | 0.2033 | 0.2500 | 0.2221 |
 | BEATS_TWINS_5 | 78 | 0.346 | 0.492 | 0.500 | 0.2500 | 0.2500 | 0.2465 |
-| RUN30_20 | 77 | 0.195 | 0.060 | 0.500 | 0.2500 | 0.2500 | 0.1694 |
-| DOUBLE_20 | 77 | 0.026 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.0907 |
-| DOWN10_1 | 104 | 0.000 | 0.000 | 0.111 | 0.0553 | 0.2500 | 0.0481 |
-| UP10_1 | 104 | 0.192 | 0.015 | 0.310 | 0.1648 | 0.2500 | 0.1621 |
-| BEATS_TWINS_1 | 104 | 0.385 | 0.481 | 0.500 | 0.2500 | 0.2500 | 0.2410 |
+| RUN30_20 | 79 | 0.203 | 0.058 | 0.500 | 0.2500 | 0.2500 | 0.1739 |
+| DOUBLE_20 | 79 | 0.025 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.0885 |
+| DOWN10_1 | 105 | 0.000 | 0.000 | 0.110 | 0.0548 | 0.2500 | 0.0476 |
+| UP10_1 | 105 | 0.190 | 0.015 | 0.309 | 0.1636 | 0.2500 | 0.1609 |
+| BEATS_TWINS_1 | 105 | 0.381 | 0.481 | 0.500 | 0.2500 | 0.2500 | 0.2401 |
 
 ## US: 657 sets over 35 signal sessions (2026-10-27 .. 2026-12-21, 18.77 sets per scan)
 
@@ -808,9 +808,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-11-G2_RET30-PASW | BASE5 | RESOLVED | TRADED | -6.12% | -16.84% | +10.72% | RUN30_5=0/0.00, FADE10_5=0/0.50, GAIN0_5=0/0.25, BEATS_TWINS_5=1/0.50 |
-| US-2026-12-11-G2_RET30-PMEC | BASE5 | RESOLVED | TRADED | -17.23% | -14.45% | -2.77% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
-| US-2026-12-11-G2_RET30-RMSG | BASE5 | RESOLVED | TRADED | -44.10% | -8.63% | -35.47% | RUN30_5=0/0.20, FADE10_5=1/0.40, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
 | US-2026-12-11-G2_RET30-ELPW | BASE5 | RESOLVED | TRADED | -14.31% | -13.90% | -0.40% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.60 |
 | US-2026-12-11-G2_RET30-CABO | BASE5 | RESOLVED | TRADED | -16.17% | +28.25% | -44.42% | RUN30_5=0/0.40, FADE10_5=1/0.00, GAIN0_5=0/0.80, BEATS_TWINS_5=0/0.40 |
 | US-2026-12-11-G2_RET30-AIIO | BASE5 | RESOLVED | TRADED | +0.25% | -7.69% | +7.94% | RUN30_5=0/0.00, FADE10_5=0/0.20, GAIN0_5=1/0.00, BEATS_TWINS_5=1/0.40 |
@@ -848,4 +845,7 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 | US-2026-12-18-G2_RET30-CITR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 | US-2026-12-18-G2_RET30-BGDE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.25, BEATS_TWINS_1=0/0.50 |
 | US-2026-12-18-G2_RET30-PASW | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
+| 2026-11-24-F1_ARA-AREA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
+| 2026-11-24-F1_ARA-INPS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
+| 2026-12-21-F1_ARA-BOLT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.50 |
 
