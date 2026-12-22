@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-21T23:06:36Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-22T23:05:38Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 605 live forecasts, 94 calls, 35 wrong of 81 (43.2%); p that the true rate exceeds 50%: 0.909.
+- **Evidence so far:** 624 live forecasts, 99 calls, 38 wrong of 87 (43.7%); p that the true rate exceeds 50%: 0.901.
 
 ## The bar
 
@@ -18,37 +18,56 @@ Generated 2026-12-21T23:06:36Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | XRX | 0.345 | 0.550 | - | 0.315 | pending |
-| 2026-12-21 | WTF | 0.352 | 0.550 | - | 0.306 | pending |
-| 2026-12-21 | VRAX | 0.408 | 0.550 | - | 0.382 | pending |
-| 2026-12-21 | SANA | 0.234 | 0.550 | - | 0.174 | pending |
-| 2026-12-21 | QNME | 0.613 | 0.550 | **DUMP** | 0.484 | pending |
-| 2026-12-21 | PWCM | 0.600 | 0.550 | **DUMP** | 0.555 | pending |
-| 2026-12-21 | POWB | 0.395 | 0.550 | - | 0.365 | pending |
-| 2026-12-21 | OXBR | 0.467 | 0.550 | - | 0.396 | pending |
-| 2026-12-21 | OLB | 0.647 | 0.550 | **DUMP** | 0.562 | pending |
-| 2026-12-21 | MYND | 0.284 | 0.550 | - | 0.259 | pending |
-| 2026-12-21 | MODD | 0.279 | 0.550 | - | 0.221 | pending |
-| 2026-12-21 | MEGL | 0.380 | 0.550 | - | 0.454 | pending |
-| 2026-12-21 | LXEH | 0.476 | 0.550 | - | 0.297 | pending |
-| 2026-12-21 | KITT | 0.489 | 0.550 | - | 0.421 | pending |
-| 2026-12-21 | KAPA | 0.592 | 0.550 | **DUMP** | 0.471 | pending |
-| 2026-12-21 | JOB | 0.317 | 0.550 | - | 0.240 | pending |
-| 2026-12-21 | JAGX | 0.476 | 0.550 | - | 0.587 | pending |
-| 2026-12-21 | INVZ | 0.361 | 0.550 | - | 0.355 | pending |
-| 2026-12-21 | GRSD | 0.297 | 0.550 | - | 0.244 | pending |
-| 2026-12-21 | GOVX | 0.611 | 0.550 | **DUMP** | 0.568 | pending |
-| 2026-12-21 | EUDA | 0.376 | 0.550 | - | 0.314 | pending |
-| 2026-12-21 | DPU | 0.375 | 0.550 | - | 0.338 | pending |
-| 2026-12-21 | DOGZ | 0.507 | 0.550 | - | 0.267 | pending |
-| 2026-12-21 | DGNX | 0.282 | 0.550 | - | 0.242 | pending |
-| 2026-12-21 | CURX | 0.351 | 0.550 | - | 0.342 | pending |
-| 2026-12-21 | CSBR | 0.467 | 0.550 | - | 0.351 | pending |
-| 2026-12-21 | CSAI | 0.514 | 0.550 | - | 0.478 | pending |
-| 2026-12-21 | CDT | 0.696 | 0.550 | **DUMP** | 0.758 | pending |
-| 2026-12-21 | CARS | 0.168 | 0.550 | - | 0.136 | pending |
-| 2026-12-21 | BUUU | 0.307 | 0.550 | - | 0.245 | pending |
-| 2026-12-21 | ATPC | 0.436 | 0.550 | - | 0.331 | pending |
+| 2026-12-22 | ZBAO | 0.612 | 0.549 | **DUMP** | 0.632 | pending |
+| 2026-12-22 | VBIO | 0.350 | 0.549 | - | 0.364 | pending |
+| 2026-12-22 | UAMY | 0.293 | 0.549 | - | 0.215 | pending |
+| 2026-12-22 | SOC | 0.278 | 0.549 | - | 0.310 | pending |
+| 2026-12-22 | SNES | 0.238 | 0.549 | - | 0.213 | pending |
+| 2026-12-22 | SIF | 0.241 | 0.549 | - | 0.218 | pending |
+| 2026-12-22 | NCI | 0.563 | 0.549 | **DUMP** | 0.607 | pending |
+| 2026-12-22 | NAMI | 0.355 | 0.549 | - | 0.255 | pending |
+| 2026-12-22 | KLXE | 0.309 | 0.549 | - | 0.247 | pending |
+| 2026-12-22 | JUNS | 0.700 | 0.549 | **DUMP** | 0.698 | pending |
+| 2026-12-22 | HAIN | 0.276 | 0.549 | - | 0.307 | pending |
+| 2026-12-22 | FRGT | 0.655 | 0.549 | **DUMP** | 0.674 | pending |
+| 2026-12-22 | FLD | 0.446 | 0.549 | - | 0.307 | pending |
+| 2026-12-22 | DFSC | 0.281 | 0.549 | - | 0.243 | pending |
+| 2026-12-22 | DAVA | 0.305 | 0.549 | - | 0.230 | pending |
+| 2026-12-22 | CPHI | 0.486 | 0.549 | - | 0.432 | pending |
+| 2026-12-22 | CELU | 0.376 | 0.549 | - | 0.320 | pending |
+| 2026-12-22 | AIMD | 0.354 | 0.549 | - | 0.306 | pending |
+| 2026-12-22 | AATD | 0.590 | 0.549 | **DUMP** | 0.484 | pending |
+| 2026-12-21 | XRX | 0.345 | 0.550 | - | 0.315 | did not dump |
+| 2026-12-21 | WTF | 0.352 | 0.550 | - | 0.306 | did not dump |
+| 2026-12-21 | VRAX | 0.408 | 0.550 | - | 0.382 | dumped |
+| 2026-12-21 | SANA | 0.234 | 0.550 | - | 0.174 | did not dump |
+| 2026-12-21 | QNME | 0.613 | 0.550 | **DUMP** | 0.484 | did not dump |
+| 2026-12-21 | PWCM | 0.600 | 0.550 | **DUMP** | 0.555 | dumped |
+| 2026-12-21 | POWB | 0.395 | 0.550 | - | 0.365 | dumped |
+| 2026-12-21 | OXBR | 0.467 | 0.550 | - | 0.396 | did not dump |
+| 2026-12-21 | OLB | 0.647 | 0.550 | **DUMP** | 0.562 | did not dump |
+| 2026-12-21 | MYND | 0.284 | 0.550 | - | 0.259 | did not dump |
+| 2026-12-21 | MODD | 0.279 | 0.550 | - | 0.221 | dumped |
+| 2026-12-21 | MEGL | 0.380 | 0.550 | - | 0.454 | did not dump |
+| 2026-12-21 | LXEH | 0.476 | 0.550 | - | 0.297 | did not dump |
+| 2026-12-21 | KITT | 0.489 | 0.550 | - | 0.421 | dumped |
+| 2026-12-21 | KAPA | 0.592 | 0.550 | **DUMP** | 0.471 | did not dump |
+| 2026-12-21 | JOB | 0.317 | 0.550 | - | 0.240 | did not dump |
+| 2026-12-21 | JAGX | 0.476 | 0.550 | - | 0.587 | dumped |
+| 2026-12-21 | INVZ | 0.361 | 0.550 | - | 0.355 | did not dump |
+| 2026-12-21 | GRSD | 0.297 | 0.550 | - | 0.244 | did not dump |
+| 2026-12-21 | GOVX | 0.611 | 0.550 | **DUMP** | 0.568 | dumped |
+| 2026-12-21 | EUDA | 0.376 | 0.550 | - | 0.314 | did not dump |
+| 2026-12-21 | DPU | 0.375 | 0.550 | - | 0.338 | did not dump |
+| 2026-12-21 | DOGZ | 0.507 | 0.550 | - | 0.267 | did not dump |
+| 2026-12-21 | DGNX | 0.282 | 0.550 | - | 0.242 | dumped |
+| 2026-12-21 | CURX | 0.351 | 0.550 | - | 0.342 | dumped |
+| 2026-12-21 | CSBR | 0.467 | 0.550 | - | 0.351 | dumped |
+| 2026-12-21 | CSAI | 0.514 | 0.550 | - | 0.478 | did not dump |
+| 2026-12-21 | CDT | 0.696 | 0.550 | **DUMP** | 0.758 | dumped |
+| 2026-12-21 | CARS | 0.168 | 0.550 | - | 0.136 | did not dump |
+| 2026-12-21 | BUUU | 0.307 | 0.550 | - | 0.245 | did not dump |
+| 2026-12-21 | ATPC | 0.436 | 0.550 | - | 0.331 | did not dump |
 | 2026-12-21 | AMOD | 0.731 | 0.550 | **DUMP** | 0.684 | pending |
 | 2026-12-18 | ZJYL | 0.289 | 0.550 | - | 0.160 | dumped |
 | 2026-12-18 | ZDGE | 0.334 | 0.550 | - | 0.193 | dumped |
