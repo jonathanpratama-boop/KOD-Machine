@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-22T10:33:36Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-22T23:07:24Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 82 (FIRE 31, ABSTAIN 51) over 29 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 82, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 84 (FIRE 32, ABSTAIN 52) over 30 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 84, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,20 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### DILUTION_8K ALNT - event `0001104659-26-139646`, accepted 2026-12-21T16:30:27-05:00, sealed 2026-12-21T23:10:06Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-DILUTION_8K-0001104659-26-139646`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 84.23 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): EDRY 40.18, IMOS 39.05, KRT 35.88, KOP 31.3, PSIX 35.53.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.45; RUN30_20 p=0.20.
-
-### FORM4 NNI (NELNET INC) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4-0001008886-26-000271`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 110.08 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Form 4 `0001008886-26-000271` (2 filing(s)) by DUNLAP MICHAEL S (Executive Chairman of Board).
-Coverage **FIRE**; purchases USD 171,184,264, owners 1, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): BFST 27.65, GSBC 67.76, NTB 50.86, HFWA 23.69, ATLC 73.42.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04.
-
 ### FORM4 MCHP (MICROCHIP TECHNOLOGY INC) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
 Set `CAT-FORM4-0001181928-26-000044`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 64.93 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
 Form 4 `0001181928-26-000044` (1 filing(s)) by Sanghi Steve (President, CEO and Chair of Bd).
@@ -213,4 +199,18 @@ Form 4 `0001812044-26-000007` by Meslow Andrew (director); purchases USD 79,150;
 Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001812044-26-000007.
 Twins (band+liq+mom+dd): OFIX 6.24, DSP 10.35, CGEM 8.86, OBE 8.52, FUBO 5.62, NLOP 6.82, STRO 8.9, CLPT 7.06, MGTX 7.92, NMAX 7.02, SSYS 5.42, IDR 14.37, YARW 13.57, PRAA 11.13, LAND 6.23, NAVI 6.45, DNA 7.63, DSGN 8.83, RNGR 11.18, FTH 7.7.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04; MECH_SECOND_BUY_20 p=0.57.
+
+### SEC13D FLO (FLOWERS FOODS INC) - accepted 2026-12-22T08:20:58-05:00, sealed 2026-12-22T23:07:21Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D-0001193805-26-001666`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 5.33 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Filing `0001193805-26-001666` by Hestia Capital Management, LLC; Item 4 intent words: board, nominate, director, letter.
+Coverage **ABSTAIN** (MOVED_ALREADY); pre-entry move +16.89%, market value USD 1,130.4M, dilution filings 0.
+Twins (band+liq+mom+dd): UPST 18.22, VSTM 8.18, HMY 14.37, TAL 10.12, MITK 17.49.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.12.
+
+### SEC13D CSV (CARRIAGE SERVICES INC) - accepted 2026-12-22T18:05:05-05:00, sealed 2026-12-22T23:07:21Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D-0000921895-26-003369`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 32.62 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Filing `0000921895-26-003369` by ENGINE CAPITAL, L.P.; Item 4 intent words: board, strategic alternatives.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 517.9M, dilution filings 0.
+Twins (band+liq+mom+dd): PXED 20.69, DRD 21.89, CTEV 25.28, PKX 51.35, FTK 23.96.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.12.
 
