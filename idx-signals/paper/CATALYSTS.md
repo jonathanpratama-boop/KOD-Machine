@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-22T23:07:47Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-22T23:08:21Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -24,7 +24,7 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 132 over 29 signal sessions; events seen: SEALED 132, SKIP_REPEAT_90D 116, SKIP_NO_TICKER 157, SKIP_NOT_IN_UNIVERSE 98, SKIP_NOT_OPERATING 1, SKIP_LATE 12; coverage gaps 2.
+Sets 135 over 30 signal sessions; events seen: SEALED 135, SKIP_REPEAT_90D 118, SKIP_NO_TICKER 167, SKIP_NOT_IN_UNIVERSE 104, SKIP_NOT_OPERATING 1, SKIP_LATE 12; coverage gaps 2.
 - MEAN (signed edge over the twins) +3.61% over 62 pairs: **accumulating (no look reached)**
 - WIN_RATE 33 of 62 (53.2%): **accumulating (no look reached)**
 
@@ -109,27 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4 UTI (UNIVERSAL TECHNICAL INSTITUTE INC) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4-0001193125-26-505619`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 26.13 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Form 4 `0001193125-26-505619` (1 filing(s)) by Coliseum Capital Management, LLC (director), Shackelton Christopher S (director), Coliseum Capital, LLC (director), COLISEUM CAPITAL PARTNERS, L.P. (director), Gray Adam (director).
-Coverage **FIRE**; purchases USD 1,692,004, owners 5, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): HRMY 41.21, ORA 91.14, SBLK 28.06, LOAR 80.8, LLYVK 113.52.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04.
-
-### FORM4 UEC (URANIUM ENERGY CORP) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4-0001437749-26-040376`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 5.63 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Form 4 `0001437749-26-040376` (1 filing(s)) by Abraham Spencer (director).
-Coverage **FIRE**; purchases USD 100,122, owners 1, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): STNE 7.41, VET 10.15, BTU 16.36, CAI 17.15, OMDA 11.94.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04.
-
-### FORM4 FBLG (FibroBiologics, Inc.) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4-0001493152-26-057727`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 0.0403 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Form 4 `0001493152-26-057727` (1 filing(s)) by Khoja Hamid (Chief Scientific Officer).
-Coverage **FIRE**; purchases USD 50,570, owners 1, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): SOWG 0.95, GSUN 0.1146, CLRB 0.4742, HYFM 0.2427, TELO 0.22.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04.
-
 ### FORM4 VRA (Vera Bradley, Inc.) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
 Set `CAT-FORM4-0001812044-26-000007`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 5.03 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
 Form 4 `0001812044-26-000007` (1 filing(s)) by Meslow Andrew (director).
@@ -213,4 +192,25 @@ Filing `0000921895-26-003369` by ENGINE CAPITAL, L.P.; cover page max 7.3% of cl
 Coverage **FIRE**; market value USD 517.9M from XBRL; parent CAT-SEC13D-0000921895-26-003369.
 Twins (band+liq+mom+dd): PXED 20.69, DRD 21.89, CTEV 25.28, PKX 51.35, FTK 23.96, AORT 21.49, TEN 47.81, PDS 95.46, IAM 20.35, LQDT 34.68, NSSC 31.63, BGSI 77.18, IMCR 28.9, EFXT 23.05, ZLAB 23.93, GNK 24.79, GHM 79.93, YSWY 22.56, PKE 25.07.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### DILUTION_8K GLSI - event `0001493152-26-057775`, accepted 2026-12-22T07:00:25-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-DILUTION_8K-0001493152-26-057775`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 15.01 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move -7.69%.
+Twins (band+liq+mom+dd): LIME 16.05, KELYA 11.75, DNA 6.71, GOOD 8.75, VTS 12.62.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
+
+### DILUTION_8K CRCL - event `0001876042-26-000331`, accepted 2026-12-22T08:02:34-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-DILUTION_8K-0001876042-26-000331`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 46.59 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.89%.
+Twins (band+liq+mom+dd): COIN 97.08, FIS 24.55, CRDO 93.31, NTNX 50.35, DDS 450.6.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
+
+### DILUTION_8K AIRE - event `0001213900-26-131975`, accepted 2026-12-22T17:00:14-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-DILUTION_8K-0001213900-26-131975`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 0.218 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): SSM 0.5723, FUFU 0.821, BRN 0.6999, OPAD 0.7797, GBR 0.475.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
 
