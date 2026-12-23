@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T23:07:22Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T23:08:04Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 84 over 29 signal sessions; events seen: SEALED 84; coverage gaps 0.
+Sets 88 over 30 signal sessions; events seen: SEALED 88; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 4 distinct entry week(s).
 - MEAN (signed edge over the twins) -16.54% over 18 pairs: **accumulating (no look reached)**
 - WIN_RATE 9 of 18 (50.0%): **accumulating (no look reached)**
-- Classes: ABSTAIN 46, FIRE 38
+- Classes: ABSTAIN 47, FIRE 41
 - Descriptive H20_ABSTAIN: -5.40% over 15 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,34 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 739 tags: 190 true, 3 unknown.
 
 ## Latest sets
-
-### FORM4 BNC (BNB Standard Corp) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001482541-26-000105`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 2.9 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001482541-26-000105` (1 filing(s)) by Scaramucci Anthony (director).
-Coverage **FIRE**; purchases USD 99,974, owners 1, top executive no, lag 0 days.
-Twins (band+liq+mom+dd): OEC 2.41, EPRX 2.55, PONY 2.89, CADL 2.5, AGNT 2.37.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 AOUT (American Outdoor Brands, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001645593-26-000004`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 16.92 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001645593-26-000004` (1 filing(s)) by Gluchowski Gregory J. Jr. (director).
-Coverage **FIRE**; purchases USD 167,400, owners 1, top executive no, lag 1 days.
-Twins (band+liq+mom+dd): OCSL 11.24, CLDT 13.36, GDOT 10.36, FMNB 12.62, FOR 19.49.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 IE (Ivanhoe Electric Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001654954-26-010797`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 5.51 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001654954-26-010797` (1 filing(s)) by Neeser Jordan (Chief Financial Officer).
-Coverage **FIRE**; purchases USD 66,125, owners 1, top executive yes, lag 4 days.
-Twins (band+liq+mom+dd): CUE 5.95, LYTS 13.51, GILT 5.17, OFIX 6.18, IDR 14.65.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4_SHARP DMRA (Damora Therapeutics, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-140122`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 33.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-140122` by Fairmount Funds Management LLC (director), Fairmount Healthcare Fund II L.P. (director), Fairmount Healthcare Co-Invest V L.P. (director), Kiselak Tomas (director), Harwin Peter Evan (director); purchases USD 9,999,990; top executive no; holding up +5.7%.
-Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 5; parent CAT-FORM4-0001104659-26-140122.
-Twins (band+liq+mom+dd): WFRD 83.53, AMRX 22.96, ATEN 45.31, COLL 27.13, TARS 79.28, WAY 27.95, IMVT 34.86, ANRO 33.44, TYRA 25.02, OUT 33.99, MLAB 152.94, VNO 37.28, BJRI 65.55, HAE 133.54, FEIM 99.88, BCO 125.97, LASR 44.1, RPD 20.19, NOVT 138.48, UFPT 325.87.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
 
 ### FORM4_SHARP XZO (Exzeo Group, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
 Set `CAT-FORM4_SHARP-0001193125-26-506871`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 14.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
@@ -213,4 +185,32 @@ Filing `0001104659-26-140686` by Muddy Waters Capital LLC; Item 4 intent words: 
 Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
 Twins (band+liq+mom+dd): OFAL 1.4101, LVO 2.2, AEC 2.09, ARBB 2.8, MYND 1.3.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D_V2 ITOC (iTonic Holdings Ltd) - accepted 2026-12-23T06:06:35-05:00, sealed 2026-12-23T23:08:01Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D_V2-0001213900-26-132089`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 1.45 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001213900-26-132089` by ZJW (BVI) LTD; cover page max 59.4% of class; strong intent: none; Item 5(c): 2 price(s).
+Coverage **ABSTAIN** (MICROCAP); market value USD 24.4M from COVER_PAGE; parent CAT-SEC13D-0001213900-26-132089.
+Twins (band+liq+mom+dd): ATOS 1.56, ADXN 3, CTSO 3.385, RMCO 1.8, HLP 3.18, FXHO 4.52, ELWT 2.91, AIFA 2.75, FEMY 1.165, HSCS 1.3, EXOZ 2.315, EBON 1.02, BGSF 3.23, KLRS 1.03, MTC 2.54, KUST 2.06, IMTE 1.845, POWB 1.36, BDAI 1.42, HAO 1.54.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 RNGR (Ranger Energy Services, Inc.) - accepted 2026-12-23T16:05:04-05:00, sealed 2026-12-23T23:08:01Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D_V2-0001493152-26-058138`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 11.24 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001493152-26-058138` by IES Holdings, Inc.; cover page max 8.9% of class; strong intent: none; Item 5(c): no transactions.
+Coverage **FIRE**; market value USD 267.7M from COVER_PAGE; parent CAT-SEC13D-0001493152-26-058138.
+Twins (band+liq+mom+dd): HELP 7.92, IDR 15.63, ORIC 8.89, CDNL 6.34, APPS 7.99, MNTN 6.03, HY 18.85, AVTX 7.44, FRNM 10.41, ANGI 5.17, TSSI 5.41, AADX 8.65, MUX 10.44, NPCE 9.05, USDE 5.23, MRAM 12.6, ENTA 8.815, REAX 9.295, OSS 6.05, MTA 6.81.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 SCAT (Southern Cross Acquisition II Corp.) - accepted 2026-12-23T16:15:20-05:00, sealed 2026-12-23T23:08:01Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D_V2-0001929980-26-000669`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 10 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001929980-26-000669` by XIAO Yanbing; cover page max 25.53% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 105.8M from XBRL; parent CAT-SEC13D-0001929980-26-000669.
+Twins (band+liq+mom+dd): TVAI 10.59, FMAC 10.22, DNMX 10.21, PNAQ 9.94, TWLV 10.21, KBON 10.25, ARCL 10.08, MTNE 9.98, CXII 10.38, HNNA 9.87, JENA 10.51, MBBC 14.71, CRT 13.72, DBCA 10.14, GJH 9.4, APUR 10.16, TVA 10.73, FDSB 17.48, SOUL 10.62, OCAC 10.07.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 MINE (MAYFAIR GOLD CORP.) - accepted 2026-12-23T17:54:12-05:00, sealed 2026-12-23T23:08:01Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-140686`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 1.88 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-140686` by Muddy Waters Capital LLC; cover page max 18.9% of class; strong intent: strategic alternatives; Item 5(c): no transactions.
+Coverage **FIRE**; market value USD 162.3M from COVER_PAGE; parent CAT-SEC13D-0001104659-26-140686.
+Twins (band+liq+mom+dd): OFAL 1.4101, LVO 2.2, AEC 2.09, ARBB 2.8, MYND 1.3, CANF 1.32, ALP 2.04, FBGL 1.35, HEPS 1.75, DLHC 1.935, KUST 2.06, DFLI 1.36, BMGL 2.82, LSF 1.55, AZI 2.8, ILAG 1.35, YQ 2.24, PWCM 1.9, SGLY 1.87, BODI 1.86.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
