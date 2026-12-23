@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-22T23:04:52Z from `paper/speculations.jsonl`: 838 sets sealed, 1954 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-23T00:25:51Z from `paper/speculations.jsonl`: 839 sets sealed, 1954 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 242; NEXT1: 586.
 | UP10_1 | 586 | 0.198 | 0.061 | 0.229 | 0.1646 | 0.2500 | 0.1653 |
 | BEATS_TWINS_1 | 572 | 0.425 | 0.499 | 0.500 | 0.2500 | 0.2500 | 0.2459 |
 
-## CRYPTO: 51 sets over 31 signal sessions (2026-10-27 .. 2026-12-21, 1.00 sets per scan)
+## CRYPTO: 52 sets over 32 signal sessions (2026-10-27 .. 2026-12-22, 1.00 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -464,11 +464,11 @@ Twins (band+liq+mom+dd): ZVIA 1.02, VRCA 3.3, FRMM 3.07, NVA 2.74, SMX 3.06.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO HOME (2026-12-21) - sealed 2026-12-22T00:25:35Z, cutoff 2026-12-22T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-21-G2_RET30-HOME` (PASS), bound to ledger record `c212e75ac857`; set `070871276348`.
-Signal close 0.00652 (reference 0.00307); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.00634 at 2026-12-22T00:25:37Z.
+### CRYPTO CYPHB (2026-12-22) - sealed 2026-12-23T00:25:45Z, cutoff 2026-12-23T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-22-G2_RET30-CYPHB` (PASS), bound to ledger record `3113a89ae5a2`; set `f3615a933e51`.
+Signal close 12.03 (reference 9.18); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 11.53 at 2026-12-23T00:25:47Z.
 Tag: 1 flags today vs trailing median 1.0 -> hot_day = False.
-Twins (band+liq+mom): IOTX 0.002784, NOT 0.000278, BANANAS31 0.004758, XVG 0.001406, ZIL 0.000849.
+Twins (band+liq): DCR 7.54, AUCTION 2.032, METIS 1.7, ASTSB 30.3, ZHIPUB 61.52.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
