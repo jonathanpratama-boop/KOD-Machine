@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:29:13Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:29:28Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 84 (FIRE 32, ABSTAIN 52) over 30 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 84, SKIP_NOT_OPERATING 17, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 86 (FIRE 32, ABSTAIN 54) over 30 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 86, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,20 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4 VRA (Vera Bradley, Inc.) - filed 2026-12-21, sealed 2026-12-22T10:32:07Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4-0001812044-26-000007`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 5.03 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20.
-Form 4 `0001812044-26-000007` (1 filing(s)) by Meslow Andrew (director).
-Coverage **FIRE**; purchases USD 79,150, owners 1, top executive no, lag 0 days.
-Twins (band+liq+mom+dd): OFIX 6.24, DSP 10.35, CGEM 8.86, OBE 8.52, FUBO 5.62.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04.
-
-### FORM4_SHARP NNI (NELNET INC) - filed 2026-12-21, sealed 2026-12-22T10:33:26Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4_SHARP-0001008886-26-000271`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 110.08 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001008886-26-000271` by DUNLAP MICHAEL S (Executive Chairman of Board); purchases USD 171,184,264; top executive no; holding up +287.8%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001008886-26-000271.
-Twins (band+liq+mom+dd): BFST 27.65, GSBC 67.76, NTB 50.86, HFWA 23.69, ATLC 73.42, CBNK 34.97, DCOM 33.45, MCBS 29.92, AROW 33.45, TR 34.29, PGC 37.33, CCSI 35.92, FBNC 53.47, FIZZ 34.39, SGP 29.63, SYBT 64.41, PLBC 52.64, IBCP 31.59, MBWM 51.55, SMP 39.86.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04; MECH_SECOND_BUY_20 p=0.57.
-
 ### FORM4_SHARP MCHP (MICROCHIP TECHNOLOGY INC) - filed 2026-12-21, sealed 2026-12-22T10:33:26Z, cutoff 2026-12-22T14:15:00Z
 Set `CAT-FORM4_SHARP-0001181928-26-000044`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 64.93 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001181928-26-000044` by Sanghi Steve (President, CEO and Chair of Bd); purchases USD 1,977,600; top executive yes; holding up +0.3%.
@@ -213,4 +199,18 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): SSM 0.5723, FUFU 0.821, BRN 0.6999, OPAD 0.7797, GBR 0.475.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
+
+### SEC13D EVGO (EVgo Inc.) - accepted 2026-12-22T20:33:38-05:00, sealed 2026-12-23T10:29:25Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D-0000902664-26-004953`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 1.24 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Filing `0000902664-26-004953` by SOROS FUND MANAGEMENT LLC; Item 4 intent words: board, director, change of control.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): DC 4.1, DUOT 2.62, MDXG 2.92, GTM 2.32, CAPR 1.36.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D CVI (CVR ENERGY INC) - accepted 2026-12-22T21:52:29-05:00, sealed 2026-12-23T10:29:25Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D-0001193125-26-507184`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 25.53 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
+Filing `0001193125-26-507184` by Trafigura US Holdings, Inc.; Item 4 intent words: board, merger, acquisition, sale of the, director.
+Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 2,566.5M, dilution filings 2.
+Twins (band+liq+mom+dd): CRSP 39.24, BCC 54.71, ANDE 42.57, DJCO 455.41, BLBD 36.89.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
 
