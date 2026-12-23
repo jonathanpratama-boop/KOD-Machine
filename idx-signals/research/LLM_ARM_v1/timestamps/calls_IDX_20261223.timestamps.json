@@ -1,0 +1,16 @@
+{
+  "calls_IDX_20261223.jsonl": {
+    "sha256": "e41374c4c056e7e7c67072a4e192257ede34de61e84f7c8edbdb4fe7c0310ef5",
+    "tokens": [
+      {
+        "authority": "freetsa",
+        "time": "2026-12-23 12:42:56+00:00"
+      },
+      {
+        "authority": "sectigo",
+        "time": "2026-12-23 12:42:57+00:00"
+      }
+    ],
+    "errors": []
+  }
+}
