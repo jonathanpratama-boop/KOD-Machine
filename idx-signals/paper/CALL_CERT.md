@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-22T23:05:38Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-23T23:05:02Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 624 live forecasts, 99 calls, 38 wrong of 87 (43.7%); p that the true rate exceeds 50%: 0.901.
+- **Evidence so far:** 651 live forecasts, 102 calls, 38 wrong of 87 (43.7%); p that the true rate exceeds 50%: 0.901.
 
 ## The bar
 
@@ -18,6 +18,33 @@ Generated 2026-12-22T23:05:38Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | VBIO | 0.369 | 0.552 | - | 0.357 | pending |
+| 2026-12-23 | SOC | 0.251 | 0.552 | - | 0.304 | pending |
+| 2026-12-23 | SIF | 0.196 | 0.552 | - | 0.175 | pending |
+| 2026-12-23 | NCI | 0.545 | 0.552 | - | 0.594 | pending |
+| 2026-12-23 | MDXH | 0.316 | 0.552 | - | 0.322 | pending |
+| 2026-12-23 | LIQT | 0.262 | 0.552 | - | 0.284 | pending |
+| 2026-12-23 | LGO | 0.374 | 0.552 | - | 0.308 | pending |
+| 2026-12-23 | LBGJ | 0.404 | 0.552 | - | 0.395 | pending |
+| 2026-12-23 | JUNS | 0.594 | 0.552 | **DUMP** | 0.614 | pending |
+| 2026-12-23 | JDZG | 0.603 | 0.552 | **DUMP** | 0.631 | pending |
+| 2026-12-23 | HTCR | 0.645 | 0.552 | **DUMP** | 0.542 | pending |
+| 2026-12-23 | HIHO | 0.392 | 0.552 | - | 0.261 | pending |
+| 2026-12-23 | GRSD | 0.442 | 0.552 | - | 0.320 | pending |
+| 2026-12-23 | GPRO | 0.422 | 0.552 | - | 0.370 | pending |
+| 2026-12-23 | EHGO | 0.527 | 0.552 | - | 0.459 | pending |
+| 2026-12-23 | DFSC | 0.340 | 0.552 | - | 0.281 | pending |
+| 2026-12-23 | DAVA | 0.293 | 0.552 | - | 0.213 | pending |
+| 2026-12-23 | CSAI | 0.490 | 0.552 | - | 0.449 | pending |
+| 2026-12-23 | CPHI | 0.321 | 0.552 | - | 0.297 | pending |
+| 2026-12-23 | CLRO | 0.419 | 0.552 | - | 0.370 | pending |
+| 2026-12-23 | CIGL | 0.373 | 0.552 | - | 0.367 | pending |
+| 2026-12-23 | CELU | 0.336 | 0.552 | - | 0.289 | pending |
+| 2026-12-23 | AVXL | 0.321 | 0.552 | - | 0.213 | pending |
+| 2026-12-23 | ATCX | 0.432 | 0.552 | - | 0.342 | pending |
+| 2026-12-23 | ARMP | 0.283 | 0.552 | - | 0.186 | pending |
+| 2026-12-23 | AOMC | 0.405 | 0.552 | - | 0.255 | pending |
+| 2026-12-23 | ALOY | 0.225 | 0.552 | - | 0.208 | pending |
 | 2026-12-22 | ZBAO | 0.612 | 0.549 | **DUMP** | 0.632 | pending |
 | 2026-12-22 | VBIO | 0.350 | 0.549 | - | 0.364 | pending |
 | 2026-12-22 | UAMY | 0.293 | 0.549 | - | 0.215 | pending |
