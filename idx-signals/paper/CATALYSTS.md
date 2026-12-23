@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:32:57Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:34:27Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -36,11 +36,11 @@ Sets 390 over 24 signal sessions; events seen: SEALED 390, SKIP_NOT_IN_UNIVERSE 
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
-Sets 382 over 23 signal sessions; events seen: SEALED 382; coverage gaps 0.
+Sets 390 over 24 signal sessions; events seen: SEALED 390; coverage gaps 0.
 Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 181, FIRE 201
+- Classes: ABSTAIN 185, FIRE 205
 - Descriptive H20_FIRE: +0.70% over 140 pairs
 - Descriptive H20_ABSTAIN: +0.16% over 103 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -109,62 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### DILUTION_8K GLSI - event `0001493152-26-057775`, accepted 2026-12-22T07:00:25-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-057775`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 15.01 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move -7.69%.
-Twins (band+liq+mom+dd): LIME 16.05, KELYA 11.75, DNA 6.71, GOOD 8.75, VTS 12.62.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
-
-### DILUTION_8K CRCL - event `0001876042-26-000331`, accepted 2026-12-22T08:02:34-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-DILUTION_8K-0001876042-26-000331`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 46.59 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.89%.
-Twins (band+liq+mom+dd): COIN 97.08, FIS 24.55, CRDO 93.31, NTNX 50.35, DDS 450.6.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
-
-### DILUTION_8K AIRE - event `0001213900-26-131975`, accepted 2026-12-22T17:00:14-05:00, sealed 2026-12-22T23:08:12Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-DILUTION_8K-0001213900-26-131975`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 0.218 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): SSM 0.5723, FUFU 0.821, BRN 0.6999, OPAD 0.7797, GBR 0.475.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.44; RUN30_20 p=0.19.
-
-### SEC13D EVGO (EVgo Inc.) - accepted 2026-12-22T20:33:38-05:00, sealed 2026-12-23T10:29:25Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-SEC13D-0000902664-26-004953`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 1.24 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Filing `0000902664-26-004953` by SOROS FUND MANAGEMENT LLC; Item 4 intent words: board, director, change of control.
-Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
-Twins (band+liq+mom+dd): DC 4.1, DUOT 2.62, MDXG 2.92, GTM 2.32, CAPR 1.36.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
-
-### SEC13D CVI (CVR ENERGY INC) - accepted 2026-12-22T21:52:29-05:00, sealed 2026-12-23T10:29:25Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-SEC13D-0001193125-26-507184`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 25.53 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Filing `0001193125-26-507184` by Trafigura US Holdings, Inc.; Item 4 intent words: board, merger, acquisition, sale of the, director.
-Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 2,566.5M, dilution filings 2.
-Twins (band+liq+mom+dd): CRSP 39.24, BCC 54.71, ANDE 42.57, DJCO 455.41, BLBD 36.89.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
-
-### SEC13D_V2 EVGO (EVgo Inc.) - accepted 2026-12-22T20:33:38-05:00, sealed 2026-12-23T10:29:48Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-SEC13D_V2-0000902664-26-004953`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 1.24 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0000902664-26-004953` by SOROS FUND MANAGEMENT LLC; cover page max 5.8% of class; strong intent: change of control; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 177.0M from COVER_PAGE; parent CAT-SEC13D-0000902664-26-004953.
-Twins (band+liq+mom+dd): OEC 2.41, GDRX 2.1, TARA 2.06, IMRX 3.05, IAUX 1.02, BTGO 3.57, TLRY 1.74, CYH 1.39, STTK 4.08, DBI 3.78, DFDV 1.96, AIV 1.23, MDXG 2.92, CD 3.02, DDD 1.42, OGG 1.8, PONY 2.89, CSHR 3.14, SERV 2.105, BKKT 2.25.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 CVI (CVR ENERGY INC) - accepted 2026-12-22T21:52:29-05:00, sealed 2026-12-23T10:29:48Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-SEC13D_V2-0001193125-26-507184`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 25.53 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001193125-26-507184` by Trafigura US Holdings, Inc.; cover page max 9.5% of class; strong intent: sale of the; Item 5(c): no transactions.
-Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 2,566.5M from XBRL; parent CAT-SEC13D-0001193125-26-507184.
-Twins (band+liq+mom+dd): CRSP 39.24, BCC 54.71, ANDE 42.57, DJCO 455.41, BLBD 36.89, MNDY 68.17, HTFL 42.98, SHOO 30.29, ROCK 24.74, GEF 59.21, HWC 50.52, NKTR 27.59, GRAL 86.96, WGO 22.06, BFAM 46.88, AAP 35.85, MUR 28.86, AMN 31.98, CCS 43, EZPW 22.41.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### FORM4 DMRA (Damora Therapeutics, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001104659-26-140122`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 33.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001104659-26-140122` (1 filing(s)) by Fairmount Funds Management LLC (director), Fairmount Healthcare Fund II L.P. (director), Fairmount Healthcare Co-Invest V L.P. (director), Kiselak Tomas (director), Harwin Peter Evan (director).
-Coverage **FIRE**; purchases USD 9,999,990, owners 5, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): WFRD 83.53, AMRX 22.96, ATEN 45.31, COLL 27.13, TARS 79.28.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
 ### FORM4 XZO (Exzeo Group, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
 Set `CAT-FORM4-0001193125-26-506871`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 14.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
 Form 4 `0001193125-26-506871` (3 filing(s)) by Mitchell Kevin Andrew (President), Bulku Suela (Chief Financial Officer), Baker Brook Armstrong (General Counsel).
@@ -213,4 +157,60 @@ Form 4 `0001654954-26-010797` (1 filing(s)) by Neeser Jordan (Chief Financial Of
 Coverage **FIRE**; purchases USD 66,125, owners 1, top executive yes, lag 4 days.
 Twins (band+liq+mom+dd): CUE 5.95, LYTS 13.51, GILT 5.17, OFIX 6.18, IDR 14.65.
 Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
+
+### FORM4_SHARP DMRA (Damora Therapeutics, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001104659-26-140122`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 33.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001104659-26-140122` by Fairmount Funds Management LLC (director), Fairmount Healthcare Fund II L.P. (director), Fairmount Healthcare Co-Invest V L.P. (director), Kiselak Tomas (director), Harwin Peter Evan (director); purchases USD 9,999,990; top executive no; holding up +5.7%.
+Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 5; parent CAT-FORM4-0001104659-26-140122.
+Twins (band+liq+mom+dd): WFRD 83.53, AMRX 22.96, ATEN 45.31, COLL 27.13, TARS 79.28, WAY 27.95, IMVT 34.86, ANRO 33.44, TYRA 25.02, OUT 33.99, MLAB 152.94, VNO 37.28, BJRI 65.55, HAE 133.54, FEIM 99.88, BCO 125.97, LASR 44.1, RPD 20.19, NOVT 138.48, UFPT 325.87.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP XZO (Exzeo Group, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001193125-26-506871`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 14.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001193125-26-506871` by Mitchell Kevin Andrew (President), Bulku Suela (Chief Financial Officer), Baker Brook Armstrong (General Counsel); purchases USD 453,747; top executive yes; holding up +4.2%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 3; parent CAT-FORM4-0001193125-26-506871.
+Twins (band+liq+mom+dd): MED 11.03, JRSH 6.21, PHAR 11.1, MFIN 8.7, ACOG 8.345, BSET 17.52, FNRN 14.71, FBLA 15.14, AFRI 10.82, HNVR 18.96, WSBF 16.19, WNEB 11.99, CCU 9.36, BWMX 13.8, BVFL 19.83, PLBL 7.4, RMBI 13.5, OPHC 7.78, FNWB 7.65, ESOA 8.32.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP UBCP (UNITED BANCORP INC /OH/) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001199012-26-000017`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 15.96 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001199012-26-000017` by Glessner Gary W (director); purchases USD 58,307; top executive no; holding up +3.7%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001199012-26-000017.
+Twins (band+liq+mom+dd): ADSE 11.02, JXG 16.35, NXTT 5.8, JOB 7.13, WSBK 14.57, LBTYB 16.795, IOR 18.75, AAPG 15.77, TCBS 18.46, MDRR 10.65, PBHC 17.56, GRNQ 10.05, SKIL 6.36, UG 9.06, NSYS 12.93, LGL 6.86.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP DCM (DeFi Capital Markets, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001214659-26-015707`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 4.26 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001214659-26-015707` by AULT MILTON C III (director); purchases USD 50,454; top executive no; holding up +14.6%.
+Coverage **ABSTAIN** (NOT_SHARP, ROUTINE); dilution filings 0; routine owners 1 of 1; parent CAT-FORM4-0001214659-26-015707.
+Twins (band+liq+mom+dd): ACCS 3.9, UCAR 3.8, ZKIN 1.68, HUIZ 2.33, CITR 2.59, THCH 1.11, QTI 2.04, TOUR 3.9, WIMI 2.12, CVKD 1.83, ABLV 3.01, CRE 2.58, PETZ 1.11, TKLF 1.89, TACT 4.92, BGLC 1.11, PN 2.26, NVX 1.955, SER 1.72, MOGU 1.97.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP GBDC (GOLUB CAPITAL BDC, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001476765-26-000098`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 11.65 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001476765-26-000098` by Rival Anita J. (director); purchases USD 171,000; top executive no; holding up +13.0%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001476765-26-000098.
+Twins (band+liq+mom+dd): RLJ 11.84, CXM 5.92, PZZA 16.6, QURE 19.18, BOBS 18.81, OCFC 15.66, PFS 19.08, NWL 5.16, VIPS 11.78, SFNC 17.745, FG 18.9, WT 17.7, FCF 17.76, TFSL 13.88, NWBI 12.66, ULCC 8.07, TNDM 16.67, TALO 13.75, ALKT 12.07, VYX 8.27.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP BNC (BNB Standard Corp) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001482541-26-000105`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 2.9 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001482541-26-000105` by Scaramucci Anthony (director); purchases USD 99,974; top executive no; holding up n/a.
+Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 1; routine owners 0 of 1; parent CAT-FORM4-0001482541-26-000105.
+Twins (band+liq+mom+dd): OEC 2.41, EPRX 2.55, PONY 2.89, CADL 2.5, AGNT 2.37, STTK 4.08, GTM 2.32, UWMC 1.04, CSHR 3.14, AIV 1.23, CDZI 2.77, BKKT 2.25, VELO 2.62, CAPR 1.36, BTGO 3.57, DFDV 1.96, FWDI 2.66, AIOT 1.58, PACB 1.61, OGG 1.8.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP AOUT (American Outdoor Brands, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001645593-26-000004`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 16.92 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001645593-26-000004` by Gluchowski Gregory J. Jr. (director); purchases USD 167,400; top executive no; holding up +10.7%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001645593-26-000004.
+Twins (band+liq+mom+dd): OCSL 11.24, CLDT 13.36, GDOT 10.36, FMNB 12.62, FOR 19.49, PDLB 19.23, MDWD 12.85, PRTA 7.7, NBBK 19.9, GRFS 6.72, OPFI 5.39, RGNX 6.67, BCAL 19.61, OIS 7.03, AVBC 19.66, KRO 6.69, CASK 15.53, PTLO 5.16, NPB 13.55, AAT 19.38.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### FORM4_SHARP IE (Ivanhoe Electric Inc.) - filed 2026-12-22, sealed 2026-12-23T10:34:17Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-FORM4_SHARP-0001654954-26-010797`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 5.51 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001654954-26-010797` by Neeser Jordan (Chief Financial Officer); purchases USD 66,125; top executive yes; holding up +10.7%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001654954-26-010797.
+Twins (band+liq+mom+dd): CUE 5.95, LYTS 13.51, GILT 5.17, OFIX 6.18, IDR 14.65, LAND 6.18, NLOP 6.86, PICS 5.18, NMAX 6.93, ADIG 9.65, CIM 6.76, QVCG 8.56, SSYS 5.33, ABX 6.49, NAVI 6.27, HIMX 7.76, CTNM 9.47, KE 18.75, YARW 12.72, HNRG 9.69.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
 
