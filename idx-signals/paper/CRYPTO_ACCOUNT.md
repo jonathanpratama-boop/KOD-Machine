@@ -1,6 +1,6 @@
 # KOD crypto spot paper account (CRYPTO_ACCOUNT_v1, rules v1.4)
 
-As of the latest record (2026-12-22T00:25:30Z). Paper only: no orders, no money. Protocol: `research/CRYPTO_ACCOUNT_v1/protocol_v1_4.json` (supersedes v1.3; see CORRECTION_4.md).
+As of the latest record (2026-12-23T00:25:39Z). Paper only: no orders, no money. Protocol: `research/CRYPTO_ACCOUNT_v1/protocol_v1_4.json` (supersedes v1.3; see CORRECTION_4.md).
 
 - **Rules:** 10,000 USDT; 0.5% planned loss per position, 1.5% in total, 3 new orders per UTC day, no leverage; buys only what the frozen crypto policy decides to buy; limit 1% above the policy's quote, valid 1:00:00; fills at a recorded ask, exits at a recorded bid; stop 5% below the fill; time exit after 5 days; fee 0.10% per side.
 
@@ -68,3 +68,4 @@ As of the latest record (2026-12-22T00:25:30Z). Paper only: no orders, no money.
 | 2026-12-12T00:26:20Z | CYPHBUSDT | PASS | declined: POLICY_PASS: detection is validated (E30 precision 18.5% vs 4.0% for matched names), but the executable plan (buy at the next day's open, ho | - | - | - |
 | 2026-12-13T00:26:24Z | PORTOUSDT | PASS | declined: POLICY_PASS: detection is validated (E30 precision 18.5% vs 4.0% for matched names), but the executable plan (buy at the next day's open, ho | - | - | - |
 | 2026-12-22T00:25:30Z | HOMEUSDT | PASS | declined: POLICY_PASS: detection is validated (E30 precision 18.5% vs 4.0% for matched names), but the executable plan (buy at the next day's open, ho | - | - | - |
+| 2026-12-23T00:25:38Z | CYPHBUSDT | PASS | declined: POLICY_PASS: detection is validated (E30 precision 18.5% vs 4.0% for matched names), but the executable plan (buy at the next day's open, ho | - | - | - |
