@@ -1,10 +1,10 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-23T00:26:04Z from `paper/speculations.jsonl`: 839 sets sealed, 1957 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-23T10:28:44Z from `paper/speculations.jsonl`: 840 sets sealed, 1957 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
-## IDX: 111 sets over 32 signal sessions (2026-10-29 .. 2026-12-22, 3.26 sets per scan)
+## IDX: 112 sets over 33 signal sessions (2026-10-29 .. 2026-12-23, 3.20 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -14,7 +14,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.131 (register per-session sd) | 387 | 62 | 16 | 13 |
+| 0.131 (register per-session sd) | 387 | 62 | 16 | 14 |
 
 PATH20 windows resolved: 79; NEXT1: 106.
 
@@ -484,11 +484,11 @@ Twins (band+liq): DCR 7.54, AUCTION 2.032, METIS 1.7, ASTSB 30.3, ZHIPUB 61.52.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### IDX ECII (2026-12-22) - sealed 2026-12-22T10:28:11Z, cutoff 2026-12-23T01:45:00Z
-Decision `SCAN-2026-12-22-F1_ARA-ECII` (PASS), bound to ledger record `cf71d929f089`; set `e96123c84c3e`.
-Signal close 135 (reference 100.0); entry: the next session's closing auction, if traded and not locked at ARA.
-Tag: 3 flags today vs trailing median 3.5 -> hot_day = False.
-Twins (band+liq+mom+dd): HAJJ 105, HYGN 171, WGSH 105, AGRS 53, OLIV 50.
+### IDX FLMC (2026-12-23) - sealed 2026-12-23T10:28:42Z, cutoff 2026-12-24T01:45:00Z
+Decision `SCAN-2026-12-23-F1_ARA-FLMC` (PASS), bound to ledger record `06a7e6b9e4f0`; set `a574bb2d94df`.
+Signal close 96 (reference 88.0); entry: the next session's closing auction, if traded and not locked at ARA.
+Tag: 1 flags today vs trailing median 3.0 -> hot_day = False.
+Twins (band+liq+mom+dd): UDNG 161, CTTH 54, SOFA 148, PPRE 54, BKDP 119.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -496,50 +496,10 @@ Twins (band+liq+mom+dd): HAJJ 105, HYGN 171, WGSH 105, AGRS 53, OLIV 50.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.359 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.311 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.195 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.026 | PATH20 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.203 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.025 | PATH20 |
 | DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.192 | NEXT1 |
-| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
-
-Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
-
-### IDX SHID (2026-12-22) - sealed 2026-12-22T10:28:11Z, cutoff 2026-12-23T01:45:00Z
-Decision `SCAN-2026-12-22-F1_ARA-SHID` (PASS), bound to ledger record `5bf56ed7d621`; set `81f80b2fba32`.
-Signal close 640 (reference 515.0); entry: the next session's closing auction, if traded and not locked at ARA.
-Tag: 3 flags today vs trailing median 3.5 -> hot_day = False.
-Twins (band+liq+mom+dd): YUPI 1110, CITA 2750, EKAD 292, TLDN 505, ELPI 416.
-
-| Statement | Prior | Resolves with |
-|---|---:|---|
-| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.183 | BASE5 |
-| FADE10_5: the BASE5 net return is <= -0.10 | 0.359 | BASE5 |
-| GAIN0_5: the BASE5 net return is > 0 | 0.311 | BASE5 |
-| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.195 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.026 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.192 | NEXT1 |
-| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
-
-Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
-
-### IDX TRUK (2026-12-22) - sealed 2026-12-22T10:28:11Z, cutoff 2026-12-23T01:45:00Z
-Decision `SCAN-2026-12-22-F1_ARA-TRUK` (PASS), bound to ledger record `bd0c13f14ac0`; set `dd2479ebce1b`.
-Signal close 5175 (reference 4140.0); entry: the next session's closing auction, if traded and not locked at ARA.
-Tag: 3 flags today vs trailing median 3.5 -> hot_day = False.
-Twins (band+liq+mom): BYAN 8425, SINI 8575, AADI 9025, INKP 5575, PKPK 6025.
-
-| Statement | Prior | Resolves with |
-|---|---:|---|
-| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.183 | BASE5 |
-| FADE10_5: the BASE5 net return is <= -0.10 | 0.359 | BASE5 |
-| GAIN0_5: the BASE5 net return is > 0 | 0.311 | BASE5 |
-| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.195 | PATH20 |
-| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.026 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.000 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.192 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.190 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
