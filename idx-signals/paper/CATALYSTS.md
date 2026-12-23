@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:34:27Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T23:07:22Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 86 (FIRE 32, ABSTAIN 54) over 30 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 86, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 10, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 90 (FIRE 33, ABSTAIN 57) over 31 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 90, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,34 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4 XZO (Exzeo Group, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001193125-26-506871`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 14.07 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001193125-26-506871` (3 filing(s)) by Mitchell Kevin Andrew (President), Bulku Suela (Chief Financial Officer), Baker Brook Armstrong (General Counsel).
-Coverage **FIRE**; purchases USD 453,747, owners 3, top executive yes, lag 4 days.
-Twins (band+liq+mom+dd): MED 11.03, JRSH 6.21, PHAR 11.1, MFIN 8.7, ACOG 8.345.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 UBCP (UNITED BANCORP INC /OH/) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001199012-26-000017`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 15.96 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001199012-26-000017` (1 filing(s)) by Glessner Gary W (director).
-Coverage **FIRE**; purchases USD 58,307, owners 1, top executive no, lag 1 days.
-Twins (band+liq+mom+dd): ADSE 11.02, JXG 16.35, NXTT 5.8, JOB 7.13, WSBK 14.57.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 DCM (DeFi Capital Markets, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001214659-26-015707`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 4.26 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001214659-26-015707` (1 filing(s)) by AULT MILTON C III (director).
-Coverage **FIRE**; purchases USD 50,454, owners 1, top executive no, lag 1 days.
-Twins (band+liq+mom+dd): ACCS 3.9, UCAR 3.8, ZKIN 1.68, HUIZ 2.33, CITR 2.59.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 GBDC (GOLUB CAPITAL BDC, Inc.) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
-Set `CAT-FORM4-0001476765-26-000098`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 11.65 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
-Form 4 `0001476765-26-000098` (1 filing(s)) by Rival Anita J. (director).
-Coverage **FIRE**; purchases USD 171,000, owners 1, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): RLJ 11.84, CXM 5.92, PZZA 16.6, QURE 19.18, BOBS 18.81.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
 ### FORM4 BNC (BNB Standard Corp) - filed 2026-12-22, sealed 2026-12-23T10:32:44Z, cutoff 2026-12-23T14:15:00Z
 Set `CAT-FORM4-0001482541-26-000105`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 2.9 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20.
 Form 4 `0001482541-26-000105` (1 filing(s)) by Scaramucci Anthony (director).
@@ -213,4 +185,32 @@ Form 4 `0001654954-26-010797` by Neeser Jordan (Chief Financial Officer); purcha
 Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001654954-26-010797.
 Twins (band+liq+mom+dd): CUE 5.95, LYTS 13.51, GILT 5.17, OFIX 6.18, IDR 14.65, LAND 6.18, NLOP 6.86, PICS 5.18, NMAX 6.93, ADIG 9.65, CIM 6.76, QVCG 8.56, SSYS 5.33, ABX 6.49, NAVI 6.27, HIMX 7.76, CTNM 9.47, KE 18.75, YARW 12.72, HNRG 9.69.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### SEC13D ITOC (iTonic Holdings Ltd) - accepted 2026-12-23T06:06:35-05:00, sealed 2026-12-23T23:07:16Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D-0001213900-26-132089`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 1.45 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
+Filing `0001213900-26-132089` by ZJW (BVI) LTD; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +3.57%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): ATOS 1.56, ADXN 3, CTSO 3.385, RMCO 1.8, HLP 3.18.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D RNGR (Ranger Energy Services, Inc.) - accepted 2026-12-23T16:05:04-05:00, sealed 2026-12-23T23:07:16Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D-0001493152-26-058138`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 11.24 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
+Filing `0001493152-26-058138` by IES Holdings, Inc.; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): HELP 7.92, IDR 15.63, ORIC 8.89, CDNL 6.34, APPS 7.99.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D SCAT (Southern Cross Acquisition II Corp.) - accepted 2026-12-23T16:15:20-05:00, sealed 2026-12-23T23:07:16Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D-0001929980-26-000669`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 10 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
+Filing `0001929980-26-000669` by XIAO Yanbing; Item 4 intent words: board, merger, acquisition, director.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 105.8M, dilution filings 0.
+Twins (band+liq+mom+dd): TVAI 10.59, FMAC 10.22, DNMX 10.21, PNAQ 9.94, TWLV 10.21.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D MINE (MAYFAIR GOLD CORP.) - accepted 2026-12-23T17:54:12-05:00, sealed 2026-12-23T23:07:16Z, cutoff 2026-12-24T14:15:00Z
+Set `CAT-SEC13D-0001104659-26-140686`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 1.88 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
+Filing `0001104659-26-140686` by Muddy Waters Capital LLC; Item 4 intent words: board, strategic alternatives, director.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): OFAL 1.4101, LVO 2.2, AEC 2.09, ARBB 2.8, MYND 1.3.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
 
