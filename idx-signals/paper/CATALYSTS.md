@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:29:28Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T10:29:51Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 82 over 29 signal sessions; events seen: SEALED 82; coverage gaps 0.
+Sets 84 over 29 signal sessions; events seen: SEALED 84; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 4 distinct entry week(s).
 - MEAN (signed edge over the twins) -16.54% over 18 pairs: **accumulating (no look reached)**
 - WIN_RATE 9 of 18 (50.0%): **accumulating (no look reached)**
-- Classes: ABSTAIN 45, FIRE 37
+- Classes: ABSTAIN 46, FIRE 38
 - Descriptive H20_ABSTAIN: -5.40% over 15 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,20 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 739 tags: 190 true, 3 unknown.
 
 ## Latest sets
-
-### FORM4_SHARP MCHP (MICROCHIP TECHNOLOGY INC) - filed 2026-12-21, sealed 2026-12-22T10:33:26Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4_SHARP-0001181928-26-000044`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 64.93 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001181928-26-000044` by Sanghi Steve (President, CEO and Chair of Bd); purchases USD 1,977,600; top executive yes; holding up +0.3%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001181928-26-000044.
-Twins (band+liq+mom+dd): KEYS 329.13, P 137.17, NVMI 313.71, B 35.01, ESI 32.77, SANM 183.08, NTAP 198.4, POWL 168.35, AMD 504.94, SYM 34.42, CMI 440.11, PINS 20.46, ASML 1408.56, NTRA 325.06, TKR 108.13, STM 47.11, TEM 71.22, SPCX 151.77, VSAT 64.2, NEM 106.69.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04; MECH_SECOND_BUY_20 p=0.57.
-
-### FORM4_SHARP NOV (NOV Inc.) - filed 2026-12-21, sealed 2026-12-22T10:33:26Z, cutoff 2026-12-22T14:15:00Z
-Set `CAT-FORM4_SHARP-0001193125-26-505192`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 17.64 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001193125-26-505192` by MELCHER PATRICIA B (director); purchases USD 103,860; top executive no; holding up +17.2%.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001193125-26-505192.
-Twins (band+liq+mom+dd): SKYD 8.44, CNH 11.77, INFQ 10.45, RGTI 12.78, PL 14.14, CLF 12.5, EQX 9.39, SNAP 5.81, RIOT 17.55, DKNG 17.41, NU 12.87, LUNR 11.2, NOK 8.37, IAG 17.08.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.34; FADE10_20 p=0.29; RUN30_20 p=0.04; MECH_SECOND_BUY_20 p=0.57.
 
 ### FORM4_SHARP UTI (UNIVERSAL TECHNICAL INSTITUTE INC) - filed 2026-12-21, sealed 2026-12-22T10:33:26Z, cutoff 2026-12-22T14:15:00Z
 Set `CAT-FORM4_SHARP-0001193125-26-505619`, scan `SCAN-US-2026-12-21-G2_RET30`; signal close 26.13 on 2026-12-21; entry: the entry session's opening print (2026-12-22). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
@@ -213,4 +199,18 @@ Filing `0001193125-26-507184` by Trafigura US Holdings, Inc.; Item 4 intent word
 Coverage **ABSTAIN** (DILUTION_RECENT); pre-entry move +0.00%, market value USD 2,566.5M, dilution filings 2.
 Twins (band+liq+mom+dd): CRSP 39.24, BCC 54.71, ANDE 42.57, DJCO 455.41, BLBD 36.89.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.11.
+
+### SEC13D_V2 EVGO (EVgo Inc.) - accepted 2026-12-22T20:33:38-05:00, sealed 2026-12-23T10:29:48Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D_V2-0000902664-26-004953`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 1.24 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000902664-26-004953` by SOROS FUND MANAGEMENT LLC; cover page max 5.8% of class; strong intent: change of control; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 177.0M from COVER_PAGE; parent CAT-SEC13D-0000902664-26-004953.
+Twins (band+liq+mom+dd): OEC 2.41, GDRX 2.1, TARA 2.06, IMRX 3.05, IAUX 1.02, BTGO 3.57, TLRY 1.74, CYH 1.39, STTK 4.08, DBI 3.78, DFDV 1.96, AIV 1.23, MDXG 2.92, CD 3.02, DDD 1.42, OGG 1.8, PONY 2.89, CSHR 3.14, SERV 2.105, BKKT 2.25.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 CVI (CVR ENERGY INC) - accepted 2026-12-22T21:52:29-05:00, sealed 2026-12-23T10:29:48Z, cutoff 2026-12-23T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-507184`, scan `SCAN-US-2026-12-22-G2_RET30`; signal close 25.53 on 2026-12-22; entry: the entry session's opening print (2026-12-23). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-507184` by Trafigura US Holdings, Inc.; cover page max 9.5% of class; strong intent: sale of the; Item 5(c): no transactions.
+Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 2,566.5M from XBRL; parent CAT-SEC13D-0001193125-26-507184.
+Twins (band+liq+mom+dd): CRSP 39.24, BCC 54.71, ANDE 42.57, DJCO 455.41, BLBD 36.89, MNDY 68.17, HTFL 42.98, SHOO 30.29, ROCK 24.74, GEF 59.21, HWC 50.52, NKTR 27.59, GRAL 86.96, WGO 22.06, BFAM 46.88, AAP 35.85, MUR 28.86, AMN 31.98, CCS 43, EZPW 22.41.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.42; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
