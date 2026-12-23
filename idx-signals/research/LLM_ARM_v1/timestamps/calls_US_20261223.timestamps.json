@@ -1,0 +1,16 @@
+{
+  "calls_US_20261223.jsonl": {
+    "sha256": "b2a6b89c048cbfee59c3606c02addcfde7fc81e06d3e99005e9aa19027f5d60b",
+    "tokens": [
+      {
+        "authority": "freetsa",
+        "time": "2026-12-23 23:27:08+00:00"
+      },
+      {
+        "authority": "sectigo",
+        "time": "2026-12-23 23:27:08+00:00"
+      }
+    ],
+    "errors": []
+  }
+}
