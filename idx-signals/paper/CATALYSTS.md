@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-23T23:11:12Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-24T10:27:27Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 90 (FIRE 33, ABSTAIN 57) over 31 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 38, SEALED 90, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 90 (FIRE 33, ABSTAIN 57) over 31 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 39, SEALED 90, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
