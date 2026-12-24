@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-24T00:26:46Z from `paper/speculations.jsonl`: 869 sets sealed, 1964 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-24T00:26:57Z from `paper/speculations.jsonl`: 869 sets sealed, 1967 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -68,7 +68,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 |---|---:|---:|---:|---:|
 | 0.572 (register per-session sd) | 7375 | 1180 | 295 | 10 |
 
-PATH20 windows resolved: 32; NEXT1: 49.
+PATH20 windows resolved: 34; NEXT1: 50.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -76,11 +76,11 @@ PATH20 windows resolved: 32; NEXT1: 49.
 | FADE10_5 | 50 | 0.720 | 0.276 | 0.511 | 0.2453 | 0.2500 | 0.2415 |
 | GAIN0_5 | 50 | 0.180 | 0.304 | 0.314 | 0.1656 | 0.2500 | 0.1995 |
 | BEATS_TWINS_5 | 50 | 0.200 | 0.508 | 0.500 | 0.2500 | 0.2500 | 0.1874 |
-| RUN30_20 | 32 | 0.062 | 0.044 | 0.500 | 0.2500 | 0.2500 | 0.1587 |
-| DOUBLE_20 | 32 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.1562 |
-| DOWN10_1 | 49 | 0.490 | 0.053 | 0.539 | 0.2594 | 0.2500 | 0.2555 |
-| UP10_1 | 49 | 0.204 | 0.033 | 0.347 | 0.1924 | 0.2500 | 0.1906 |
-| BEATS_TWINS_1 | 49 | 0.367 | 0.498 | 0.500 | 0.2500 | 0.2500 | 0.2406 |
+| RUN30_20 | 34 | 0.118 | 0.047 | 0.500 | 0.2500 | 0.2500 | 0.1995 |
+| DOUBLE_20 | 34 | 0.029 | 0.006 | 0.500 | 0.2500 | 0.2500 | 0.1765 |
+| DOWN10_1 | 50 | 0.480 | 0.052 | 0.538 | 0.2592 | 0.2500 | 0.2552 |
+| UP10_1 | 50 | 0.200 | 0.032 | 0.344 | 0.1892 | 0.2500 | 0.1876 |
+| BEATS_TWINS_1 | 50 | 0.360 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2384 |
 
 ## Latest sealed sets (postcards from the future)
 
@@ -688,9 +688,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-21-G2_RET30-DOGZ | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=? |
-| US-2026-12-21-G2_RET30-ATPC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-21-G2_RET30-VRAX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 | US-2026-12-21-G2_RET30-CSAI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.20, BEATS_TWINS_1=1/0.40 |
 | US-2026-12-21-G2_RET30-DGNX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 | US-2026-12-21-G2_RET30-KITT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.33, UP10_1=0/0.00, BEATS_TWINS_1=0 |
@@ -728,4 +725,7 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 | 2026-12-22-F1_ARA-ECII | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
 | 2026-12-22-F1_ARA-SHID | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 | 2026-12-22-F1_ARA-TRUK | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.20, BEATS_TWINS_1=1/0.40 |
+| CRYPTO-2026-12-03-G2_RET30-STRK | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.20 |
+| CRYPTO-2026-12-03-G2_RET30-SNXXB | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=1/0.00 |
+| CRYPTO-2026-12-22-G2_RET30-CYPHB | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 
