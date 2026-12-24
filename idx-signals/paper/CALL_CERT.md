@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-23T23:05:02Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-24T23:09:53Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 651 live forecasts, 102 calls, 38 wrong of 87 (43.7%); p that the true rate exceeds 50%: 0.901.
+- **Evidence so far:** 668 live forecasts, 103 calls, 44 wrong of 95 (46.3%); p that the true rate exceeds 50%: 0.794.
 
 ## The bar
 
@@ -18,52 +18,69 @@ Generated 2026-12-23T23:05:02Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | VBIO | 0.369 | 0.552 | - | 0.357 | pending |
-| 2026-12-23 | SOC | 0.251 | 0.552 | - | 0.304 | pending |
-| 2026-12-23 | SIF | 0.196 | 0.552 | - | 0.175 | pending |
-| 2026-12-23 | NCI | 0.545 | 0.552 | - | 0.594 | pending |
-| 2026-12-23 | MDXH | 0.316 | 0.552 | - | 0.322 | pending |
-| 2026-12-23 | LIQT | 0.262 | 0.552 | - | 0.284 | pending |
+| 2026-12-24 | WNW | 0.451 | 0.552 | - | 0.289 | pending |
+| 2026-12-24 | TEAD | 0.398 | 0.552 | - | 0.404 | pending |
+| 2026-12-24 | TAOP | 0.424 | 0.552 | - | 0.333 | pending |
+| 2026-12-24 | SGLY | 0.471 | 0.552 | - | 0.463 | pending |
+| 2026-12-24 | RGP | 0.220 | 0.552 | - | 0.215 | pending |
+| 2026-12-24 | RFL | 0.317 | 0.552 | - | 0.206 | pending |
+| 2026-12-24 | REBN | 0.312 | 0.552 | - | 0.327 | pending |
+| 2026-12-24 | NUCL | 0.348 | 0.552 | - | 0.316 | pending |
+| 2026-12-24 | MWYN | 0.479 | 0.552 | - | 0.330 | pending |
+| 2026-12-24 | LGVN | 0.322 | 0.552 | - | 0.304 | pending |
+| 2026-12-24 | JUNS | 0.481 | 0.552 | - | 0.513 | pending |
+| 2026-12-24 | JDZG | 0.609 | 0.552 | **DUMP** | 0.637 | pending |
+| 2026-12-24 | FBLG | 0.332 | 0.552 | - | 0.241 | pending |
+| 2026-12-24 | CLRB | 0.450 | 0.552 | - | 0.354 | pending |
+| 2026-12-24 | CBUS | 0.349 | 0.552 | - | 0.233 | pending |
+| 2026-12-24 | BQ | 0.458 | 0.552 | - | 0.306 | pending |
+| 2026-12-24 | AXNX | 0.504 | 0.552 | - | 0.495 | pending |
+| 2026-12-23 | VBIO | 0.369 | 0.552 | - | 0.357 | dumped |
+| 2026-12-23 | SOC | 0.251 | 0.552 | - | 0.304 | dumped |
+| 2026-12-23 | SIF | 0.196 | 0.552 | - | 0.175 | did not dump |
+| 2026-12-23 | NCI | 0.545 | 0.552 | - | 0.594 | dumped |
+| 2026-12-23 | MDXH | 0.316 | 0.552 | - | 0.322 | did not dump |
+| 2026-12-23 | LIQT | 0.262 | 0.552 | - | 0.284 | did not dump |
 | 2026-12-23 | LGO | 0.374 | 0.552 | - | 0.308 | pending |
-| 2026-12-23 | LBGJ | 0.404 | 0.552 | - | 0.395 | pending |
-| 2026-12-23 | JUNS | 0.594 | 0.552 | **DUMP** | 0.614 | pending |
-| 2026-12-23 | JDZG | 0.603 | 0.552 | **DUMP** | 0.631 | pending |
-| 2026-12-23 | HTCR | 0.645 | 0.552 | **DUMP** | 0.542 | pending |
+| 2026-12-23 | LBGJ | 0.404 | 0.552 | - | 0.395 | did not dump |
+| 2026-12-23 | JUNS | 0.594 | 0.552 | **DUMP** | 0.614 | did not dump |
+| 2026-12-23 | JDZG | 0.603 | 0.552 | **DUMP** | 0.631 | did not dump |
+| 2026-12-23 | HTCR | 0.645 | 0.552 | **DUMP** | 0.542 | dumped |
 | 2026-12-23 | HIHO | 0.392 | 0.552 | - | 0.261 | pending |
-| 2026-12-23 | GRSD | 0.442 | 0.552 | - | 0.320 | pending |
-| 2026-12-23 | GPRO | 0.422 | 0.552 | - | 0.370 | pending |
-| 2026-12-23 | EHGO | 0.527 | 0.552 | - | 0.459 | pending |
-| 2026-12-23 | DFSC | 0.340 | 0.552 | - | 0.281 | pending |
-| 2026-12-23 | DAVA | 0.293 | 0.552 | - | 0.213 | pending |
-| 2026-12-23 | CSAI | 0.490 | 0.552 | - | 0.449 | pending |
+| 2026-12-23 | GRSD | 0.442 | 0.552 | - | 0.320 | dumped |
+| 2026-12-23 | GPRO | 0.422 | 0.552 | - | 0.370 | did not dump |
+| 2026-12-23 | EHGO | 0.527 | 0.552 | - | 0.459 | did not dump |
+| 2026-12-23 | DFSC | 0.340 | 0.552 | - | 0.281 | did not dump |
+| 2026-12-23 | DAVA | 0.293 | 0.552 | - | 0.213 | did not dump |
+| 2026-12-23 | CSAI | 0.490 | 0.552 | - | 0.449 | did not dump |
 | 2026-12-23 | CPHI | 0.321 | 0.552 | - | 0.297 | pending |
-| 2026-12-23 | CLRO | 0.419 | 0.552 | - | 0.370 | pending |
-| 2026-12-23 | CIGL | 0.373 | 0.552 | - | 0.367 | pending |
-| 2026-12-23 | CELU | 0.336 | 0.552 | - | 0.289 | pending |
-| 2026-12-23 | AVXL | 0.321 | 0.552 | - | 0.213 | pending |
-| 2026-12-23 | ATCX | 0.432 | 0.552 | - | 0.342 | pending |
-| 2026-12-23 | ARMP | 0.283 | 0.552 | - | 0.186 | pending |
-| 2026-12-23 | AOMC | 0.405 | 0.552 | - | 0.255 | pending |
-| 2026-12-23 | ALOY | 0.225 | 0.552 | - | 0.208 | pending |
-| 2026-12-22 | ZBAO | 0.612 | 0.549 | **DUMP** | 0.632 | pending |
-| 2026-12-22 | VBIO | 0.350 | 0.549 | - | 0.364 | pending |
-| 2026-12-22 | UAMY | 0.293 | 0.549 | - | 0.215 | pending |
-| 2026-12-22 | SOC | 0.278 | 0.549 | - | 0.310 | pending |
-| 2026-12-22 | SNES | 0.238 | 0.549 | - | 0.213 | pending |
-| 2026-12-22 | SIF | 0.241 | 0.549 | - | 0.218 | pending |
-| 2026-12-22 | NCI | 0.563 | 0.549 | **DUMP** | 0.607 | pending |
-| 2026-12-22 | NAMI | 0.355 | 0.549 | - | 0.255 | pending |
-| 2026-12-22 | KLXE | 0.309 | 0.549 | - | 0.247 | pending |
-| 2026-12-22 | JUNS | 0.700 | 0.549 | **DUMP** | 0.698 | pending |
+| 2026-12-23 | CLRO | 0.419 | 0.552 | - | 0.370 | dumped |
+| 2026-12-23 | CIGL | 0.373 | 0.552 | - | 0.367 | did not dump |
+| 2026-12-23 | CELU | 0.336 | 0.552 | - | 0.289 | did not dump |
+| 2026-12-23 | AVXL | 0.321 | 0.552 | - | 0.213 | did not dump |
+| 2026-12-23 | ATCX | 0.432 | 0.552 | - | 0.342 | did not dump |
+| 2026-12-23 | ARMP | 0.283 | 0.552 | - | 0.186 | did not dump |
+| 2026-12-23 | AOMC | 0.405 | 0.552 | - | 0.255 | did not dump |
+| 2026-12-23 | ALOY | 0.225 | 0.552 | - | 0.208 | did not dump |
+| 2026-12-22 | ZBAO | 0.612 | 0.549 | **DUMP** | 0.632 | did not dump |
+| 2026-12-22 | VBIO | 0.350 | 0.549 | - | 0.364 | dumped |
+| 2026-12-22 | UAMY | 0.293 | 0.549 | - | 0.215 | did not dump |
+| 2026-12-22 | SOC | 0.278 | 0.549 | - | 0.310 | did not dump |
+| 2026-12-22 | SNES | 0.238 | 0.549 | - | 0.213 | did not dump |
+| 2026-12-22 | SIF | 0.241 | 0.549 | - | 0.218 | did not dump |
+| 2026-12-22 | NCI | 0.563 | 0.549 | **DUMP** | 0.607 | did not dump |
+| 2026-12-22 | NAMI | 0.355 | 0.549 | - | 0.255 | did not dump |
+| 2026-12-22 | KLXE | 0.309 | 0.549 | - | 0.247 | did not dump |
+| 2026-12-22 | JUNS | 0.700 | 0.549 | **DUMP** | 0.698 | did not dump |
 | 2026-12-22 | HAIN | 0.276 | 0.549 | - | 0.307 | pending |
-| 2026-12-22 | FRGT | 0.655 | 0.549 | **DUMP** | 0.674 | pending |
-| 2026-12-22 | FLD | 0.446 | 0.549 | - | 0.307 | pending |
-| 2026-12-22 | DFSC | 0.281 | 0.549 | - | 0.243 | pending |
-| 2026-12-22 | DAVA | 0.305 | 0.549 | - | 0.230 | pending |
+| 2026-12-22 | FRGT | 0.655 | 0.549 | **DUMP** | 0.674 | dumped |
+| 2026-12-22 | FLD | 0.446 | 0.549 | - | 0.307 | did not dump |
+| 2026-12-22 | DFSC | 0.281 | 0.549 | - | 0.243 | did not dump |
+| 2026-12-22 | DAVA | 0.305 | 0.549 | - | 0.230 | did not dump |
 | 2026-12-22 | CPHI | 0.486 | 0.549 | - | 0.432 | pending |
-| 2026-12-22 | CELU | 0.376 | 0.549 | - | 0.320 | pending |
-| 2026-12-22 | AIMD | 0.354 | 0.549 | - | 0.306 | pending |
-| 2026-12-22 | AATD | 0.590 | 0.549 | **DUMP** | 0.484 | pending |
+| 2026-12-22 | CELU | 0.376 | 0.549 | - | 0.320 | did not dump |
+| 2026-12-22 | AIMD | 0.354 | 0.549 | - | 0.306 | dumped |
+| 2026-12-22 | AATD | 0.590 | 0.549 | **DUMP** | 0.484 | did not dump |
 | 2026-12-21 | XRX | 0.345 | 0.550 | - | 0.315 | did not dump |
 | 2026-12-21 | WTF | 0.352 | 0.550 | - | 0.306 | did not dump |
 | 2026-12-21 | VRAX | 0.408 | 0.550 | - | 0.382 | dumped |
