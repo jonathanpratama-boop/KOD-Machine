@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-23T23:02:04Z from `paper/speculations.jsonl`: 867 sets sealed, 1964 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-24T00:26:57Z from `paper/speculations.jsonl`: 869 sets sealed, 1967 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 242; NEXT1: 586.
 | UP10_1 | 586 | 0.198 | 0.061 | 0.229 | 0.1646 | 0.2500 | 0.1653 |
 | BEATS_TWINS_1 | 572 | 0.425 | 0.499 | 0.500 | 0.2500 | 0.2500 | 0.2459 |
 
-## CRYPTO: 52 sets over 32 signal sessions (2026-10-27 .. 2026-12-22, 1.00 sets per scan)
+## CRYPTO: 54 sets over 33 signal sessions (2026-10-27 .. 2026-12-23, 1.02 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -68,7 +68,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 |---|---:|---:|---:|---:|
 | 0.572 (register per-session sd) | 7375 | 1180 | 295 | 10 |
 
-PATH20 windows resolved: 32; NEXT1: 49.
+PATH20 windows resolved: 34; NEXT1: 50.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -76,11 +76,11 @@ PATH20 windows resolved: 32; NEXT1: 49.
 | FADE10_5 | 50 | 0.720 | 0.276 | 0.511 | 0.2453 | 0.2500 | 0.2415 |
 | GAIN0_5 | 50 | 0.180 | 0.304 | 0.314 | 0.1656 | 0.2500 | 0.1995 |
 | BEATS_TWINS_5 | 50 | 0.200 | 0.508 | 0.500 | 0.2500 | 0.2500 | 0.1874 |
-| RUN30_20 | 32 | 0.062 | 0.044 | 0.500 | 0.2500 | 0.2500 | 0.1587 |
-| DOUBLE_20 | 32 | 0.000 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.1562 |
-| DOWN10_1 | 49 | 0.490 | 0.053 | 0.539 | 0.2594 | 0.2500 | 0.2555 |
-| UP10_1 | 49 | 0.204 | 0.033 | 0.347 | 0.1924 | 0.2500 | 0.1906 |
-| BEATS_TWINS_1 | 49 | 0.367 | 0.498 | 0.500 | 0.2500 | 0.2500 | 0.2406 |
+| RUN30_20 | 34 | 0.118 | 0.047 | 0.500 | 0.2500 | 0.2500 | 0.1995 |
+| DOUBLE_20 | 34 | 0.029 | 0.006 | 0.500 | 0.2500 | 0.2500 | 0.1765 |
+| DOWN10_1 | 50 | 0.480 | 0.052 | 0.538 | 0.2592 | 0.2500 | 0.2552 |
+| UP10_1 | 50 | 0.200 | 0.032 | 0.344 | 0.1892 | 0.2500 | 0.1876 |
+| BEATS_TWINS_1 | 50 | 0.360 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2384 |
 
 ## Latest sealed sets (postcards from the future)
 
@@ -624,11 +624,11 @@ Twins (band+liq+mom+dd): JFIN 1.23, CXAI 1.36, NAII 1.05, BYAH 1.2, XCUR 1.44.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### CRYPTO CYPHB (2026-12-22) - sealed 2026-12-23T00:25:45Z, cutoff 2026-12-23T02:00:00Z
-Decision `SCAN-CRYPTO-2026-12-22-G2_RET30-CYPHB` (PASS), bound to ledger record `3113a89ae5a2`; set `f3615a933e51`.
-Signal close 12.03 (reference 9.18); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 11.53 at 2026-12-23T00:25:47Z.
-Tag: 1 flags today vs trailing median 1.0 -> hot_day = False.
-Twins (band+liq): DCR 7.54, AUCTION 2.032, METIS 1.7, ASTSB 30.3, ZHIPUB 61.52.
+### CRYPTO DIA (2026-12-23) - sealed 2026-12-24T00:26:35Z, cutoff 2026-12-24T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-23-G2_RET30-DIA` (PASS), bound to ledger record `68168dd3bf3f`; set `455af248c75d`.
+Signal close 0.1972 (reference 0.1042); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.1976 at 2026-12-24T00:26:38Z.
+Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
+Twins (band+liq): HOLO 0.0327, AEVO 0.01382, MTL 0.1761, REQ 0.0322, CGPT 0.01036.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -636,10 +636,30 @@ Twins (band+liq): DCR 7.54, AUCTION 2.032, METIS 1.7, ASTSB 30.3, ZHIPUB 61.52.
 | FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
 | GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
 | BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
-| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.067 | PATH20 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.062 | PATH20 |
 | DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.000 | PATH20 |
-| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.500 | NEXT1 |
-| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.188 | NEXT1 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.490 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.204 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### CRYPTO GPROB (2026-12-23) - sealed 2026-12-24T00:26:35Z, cutoff 2026-12-24T02:00:00Z
+Decision `SCAN-CRYPTO-2026-12-23-G2_RET30-GPROB` (PASS), bound to ledger record `e796cc0eab57`; set `29ddfbfce002`.
+Signal close 0.69 (reference 0.48); entry: the Binance spot quote taken at sealing time (the harness used the next day's open); quote 0.7 at 2026-12-24T00:26:39Z.
+Tag: 2 flags today vs trailing median 1.0 -> hot_day = True.
+Twins (band+liq): PUNDIX 0.0653, HOLO 0.0327, ZRX 0.0627, SFP 0.1626, FTT 0.1392.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.185 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.511 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.314 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.062 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.000 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.490 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.204 | NEXT1 |
 | BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
@@ -668,9 +688,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-21-G2_RET30-DOGZ | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=? |
-| US-2026-12-21-G2_RET30-ATPC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-21-G2_RET30-VRAX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 | US-2026-12-21-G2_RET30-CSAI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.20, BEATS_TWINS_1=1/0.40 |
 | US-2026-12-21-G2_RET30-DGNX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 | US-2026-12-21-G2_RET30-KITT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.33, UP10_1=0/0.00, BEATS_TWINS_1=0 |
@@ -708,4 +725,7 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 | 2026-12-22-F1_ARA-ECII | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
 | 2026-12-22-F1_ARA-SHID | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 | 2026-12-22-F1_ARA-TRUK | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.20, BEATS_TWINS_1=1/0.40 |
+| CRYPTO-2026-12-03-G2_RET30-STRK | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.20 |
+| CRYPTO-2026-12-03-G2_RET30-SNXXB | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=1/0.00 |
+| CRYPTO-2026-12-22-G2_RET30-CYPHB | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 
