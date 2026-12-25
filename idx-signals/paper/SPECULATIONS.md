@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-24T23:07:39Z from `paper/speculations.jsonl`: 886 sets sealed, 2064 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-25T00:26:21Z from `paper/speculations.jsonl`: 886 sets sealed, 2066 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,7 +56,7 @@ PATH20 windows resolved: 288; NEXT1: 627.
 | UP10_1 | 627 | 0.199 | 0.061 | 0.227 | 0.1650 | 0.2500 | 0.1657 |
 | BEATS_TWINS_1 | 611 | 0.427 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2462 |
 
-## CRYPTO: 54 sets over 33 signal sessions (2026-10-27 .. 2026-12-23, 1.02 sets per scan)
+## CRYPTO: 54 sets over 33 signal sessions (2026-10-27 .. 2026-12-23, 1.00 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -68,7 +68,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 |---|---:|---:|---:|---:|
 | 0.572 (register per-session sd) | 7375 | 1180 | 295 | 10 |
 
-PATH20 windows resolved: 34; NEXT1: 50.
+PATH20 windows resolved: 34; NEXT1: 52.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -78,9 +78,9 @@ PATH20 windows resolved: 34; NEXT1: 50.
 | BEATS_TWINS_5 | 50 | 0.200 | 0.508 | 0.500 | 0.2500 | 0.2500 | 0.1874 |
 | RUN30_20 | 34 | 0.118 | 0.047 | 0.500 | 0.2500 | 0.2500 | 0.1995 |
 | DOUBLE_20 | 34 | 0.029 | 0.006 | 0.500 | 0.2500 | 0.2500 | 0.1765 |
-| DOWN10_1 | 50 | 0.480 | 0.052 | 0.538 | 0.2592 | 0.2500 | 0.2552 |
-| UP10_1 | 50 | 0.200 | 0.032 | 0.344 | 0.1892 | 0.2500 | 0.1876 |
-| BEATS_TWINS_1 | 50 | 0.360 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2384 |
+| DOWN10_1 | 52 | 0.462 | 0.050 | 0.536 | 0.2584 | 0.2500 | 0.2540 |
+| UP10_1 | 52 | 0.192 | 0.031 | 0.338 | 0.1836 | 0.2500 | 0.1819 |
+| BEATS_TWINS_1 | 52 | 0.346 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2342 |
 
 ## Latest sealed sets (postcards from the future)
 
@@ -488,8 +488,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-22-G2_RET30-HAIN | NEXT1 | UNRESOLVABLE (recorded signal close 0.1143 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
-| US-2026-12-22-G2_RET30-CELU | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/1.00, UP10_1=1/0.00, BEATS_TWINS_1=? |
 | US-2026-12-22-G2_RET30-NCI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=0/0.20, BEATS_TWINS_1=1/0.40 |
 | US-2026-12-22-G2_RET30-FRGT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
 | US-2026-12-22-G2_RET30-DFSC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
@@ -528,4 +526,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 | US-2026-12-23-G2_RET30-LBGJ | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
 | US-2026-12-23-G2_RET30-LIQT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1 |
 | US-2026-12-23-G2_RET30-CIGL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=1/0.60 |
+| CRYPTO-2026-12-23-G2_RET30-DIA | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| CRYPTO-2026-12-23-G2_RET30-GPROB | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 
