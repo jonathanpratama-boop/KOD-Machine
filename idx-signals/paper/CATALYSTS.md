@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-25T23:02:29Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-25T23:02:51Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -42,7 +42,7 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
 - Classes: ABSTAIN 189, FIRE 208
 - Descriptive H20_FIRE: -0.28% over 158 pairs
-- Descriptive H20_ABSTAIN: +0.28% over 124 pairs
+- Descriptive H20_ABSTAIN: +0.06% over 125 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
@@ -90,10 +90,10 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 | FORM4 | RUN30_20 | 283 | 0.06 | 0.50 | 0.10 | 0.250 | 0.250 |
 | FORM4_SHARP | BEATS_TWINS_60 | 0 | | | | | |
 | FORM4_SHARP | GAIN0_60 | 0 | | | | | |
-| FORM4_SHARP | BEATS_TWINS_20 | 282 | 0.51 | 0.50 | n/a | 0.250 | 0.250 |
-| FORM4_SHARP | GAIN0_20 | 282 | 0.36 | 0.50 | 0.37 | 0.250 | 0.250 |
-| FORM4_SHARP | FADE10_20 | 282 | 0.29 | 0.50 | 0.34 | 0.250 | 0.250 |
-| FORM4_SHARP | RUN30_20 | 282 | 0.06 | 0.50 | 0.10 | 0.250 | 0.250 |
+| FORM4_SHARP | BEATS_TWINS_20 | 283 | 0.51 | 0.50 | n/a | 0.250 | 0.250 |
+| FORM4_SHARP | GAIN0_20 | 283 | 0.36 | 0.50 | 0.37 | 0.250 | 0.250 |
+| FORM4_SHARP | FADE10_20 | 283 | 0.29 | 0.50 | 0.34 | 0.250 | 0.250 |
+| FORM4_SHARP | RUN30_20 | 283 | 0.06 | 0.50 | 0.10 | 0.250 | 0.250 |
 | FORM4_SHARP | MECH_SECOND_BUY_20 | 249 | 0.51 | 0.50 | n/a | 0.250 | 0.250 |
 | SEC13D_V2 | GAIN0_20 | 39 | 0.36 | 0.55 | 0.34 | 0.267 | 0.250 |
 | SEC13D_V2 | BEATS_TWINS_20 | 39 | 0.49 | 0.50 | n/a | 0.250 | 0.250 |
