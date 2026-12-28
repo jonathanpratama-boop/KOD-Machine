@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-28T23:05:34Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-28T23:26:26Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 90 (FIRE 33, ABSTAIN 57) over 31 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 39, SEALED 90, SKIP_NOT_OPERATING 18, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 92 (FIRE 34, ABSTAIN 58) over 32 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 92, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,20 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### DILUTION_8K AMPG - event `0001493152-26-058202`, accepted 2026-12-23T17:00:25-05:00, sealed 2026-12-23T23:08:35Z, cutoff 2026-12-24T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-058202`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 1.84 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): USIO 1.91, ZONE 3.43, PEW 1.31, ELVA 3.46, NEWP 4.27.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.33; FADE10_20 p=0.43; RUN30_20 p=0.21.
-
-### FORM4 APEI (AMERICAN PUBLIC EDUCATION INC) - filed 2026-12-23, sealed 2026-12-24T10:30:23Z, cutoff 2026-12-24T14:15:00Z
-Set `CAT-FORM4-0000921895-26-003389`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 46.79 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
-Form 4 `0000921895-26-003389` (1 filing(s)) by 325 CAPITAL LLC (officer), 325 Capital Master Fund LP (officer), 325 Capital GP, LLC (officer), FRIEDBERG DANIEL M. (officer), Shrivastava Anil K (officer), Braner Michael David (director).
-Coverage **FIRE**; purchases USD 6,477,384, owners 6, top executive no, lag 33 days.
-Twins (band+liq+mom+dd): WOR 67.01, GBC 36.98, VTMX 36.23, AAUC 21.43, TCMD 29.44.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
 ### FORM4 PRLD (Prelude Therapeutics Inc) - filed 2026-12-23, sealed 2026-12-24T10:30:23Z, cutoff 2026-12-24T14:15:00Z
 Set `CAT-FORM4-0000947871-26-001130`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 4.28 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
 Form 4 `0000947871-26-001130` (2 filing(s)) by ORBIMED ADVISORS LLC (director), OrbiMed Capital GP VI LLC (director), ORBIMED CAPITAL LLC (director), OrbiMed Genesis GP LLC (director), Bonita David P (director).
@@ -213,4 +199,18 @@ Form 4 `0001709630-26-000007` by Troim Tor Olav (director), Staubo Karl Fredrik 
 Coverage **FIRE**; dilution filings 0; routine owners 0 of 2; parent CAT-FORM4-0001709630-26-000007.
 Twins (band+liq+mom+dd): AUGO 67.03, AMR 152.98, VERA 30.46, SDRL 45.35, HXL 81.71, AMSC 25.64, VOYG 22.93, TRMD 38.01, KBR 35.84, NWS 30.14, BEAM 26.23, INSW 108.83, PAM 72.33, MBX 69.39, KMT 25.35, REPL 23.43, CBIO 21.69, EGO 28.88, BLSH 25.8, HRI 151.47.
 Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
+
+### SEC13D OAKH (Oak Hill Bio Inc.) - accepted 2026-12-28T16:27:13-05:00, sealed 2026-12-28T23:26:23Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-SEC13D-0001346824-26-000320`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 12.49 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
+Filing `0001346824-26-000320` by RA CAPITAL MANAGEMENT, L.P.; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (DILUTION_RECENT, MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 2.
+Twins (band+liq+mom+dd): AMTD 10.87, PCLA 5.655, FTLF 6.28, NRT 6.13, AKTX 6.21.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
+
+### SEC13D KREF (KKR Real Estate Finance Trust Inc.) - accepted 2026-12-28T17:20:12-05:00, sealed 2026-12-28T23:26:23Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-SEC13D-0001104659-26-141043`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.78 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
+Filing `0001104659-26-141043` by Terra Capital Partners, LLC; Item 4 intent words: board, strategic alternatives, director.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 273.9M, dilution filings 0.
+Twins (band+liq+mom+dd): LRMR 2.85, CCCC 3.03, LXEO 3.21, CRON 2.92, CTMX 2.01.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
 
