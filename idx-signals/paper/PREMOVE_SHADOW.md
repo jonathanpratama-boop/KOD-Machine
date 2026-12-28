@@ -1,23 +1,23 @@
 # PREMOVE_SHADOW_v1: prospective shadow trial (paper only)
 
-Generated 2026-12-25T00:27:06Z from `paper/premove_shadow.jsonl`. Protocol `research/PREMOVE_SHADOW_v1/protocol.json`.
+Generated 2026-12-28T00:27:41Z from `paper/premove_shadow.jsonl`. Protocol `research/PREMOVE_SHADOW_v1/protocol.json`.
 
 **What are we predicting?** Each day, which five crypto pairs (not already up 10% today or 20% this week) will close above a volatility-scaled barrier (at least +10%) before closing below the mirror barrier, within 5 days.
 
 **What counts as success?** At the frozen end of the trial, the sequence arm beats the summary arm's early hit rate by at least 1% with a paired 95% interval above zero, and catches more distinct episodes. Order matters only if it also beats the shuffled control.
 
-**What evidence so far?** 50 days sealed, 45 resolved. Status: accumulating. No decision is taken before the end.
+**What evidence so far?** 53 days sealed, 48 resolved. Status: accumulating. No decision is taken before the end.
 
 Trial: decisions 2026-10-30 to 2027-10-29, final outcomes due 2027-11-05.
 
 | Arm (early population) | Alerts | Upside hits | Censored | Hit rate | Distinct episodes |
 |---|---:|---:|---:|---:|---:|
-| summary | 225 | 5 | 0 | 2.22% | 1 |
-| sequence | 225 | 4 | 0 | 1.78% | 1 |
-| shuffled | 225 | 5 | 0 | 2.22% | 1 |
+| summary | 240 | 5 | 0 | 2.08% | 1 |
+| sequence | 240 | 4 | 0 | 1.67% | 1 |
+| shuffled | 240 | 5 | 0 | 2.08% | 1 |
 
-Latest sealed day 2026-12-24 (422 early candidates):
+Latest sealed day 2026-12-27 (415 early candidates):
 
-- summary: KGSTUSDT, BTTCUSDT, JSTUSDT, AAPLBUSDT, KERNELUSDT
-- sequence: KGSTUSDT, BTTCUSDT, KERNELUSDT, AAPLBUSDT, KSTRBUSDT
-- shuffled: KGSTUSDT, BTTCUSDT, RWUSDUSDT, JSTUSDT, KERNELUSDT
+- summary: KGSTUSDT, BTTCUSDT, METABUSDT, AMZNBUSDT, JSTUSDT
+- sequence: KGSTUSDT, BTTCUSDT, IDUSDT, SAHARAUSDT, LAZIOUSDT
+- shuffled: KGSTUSDT, BTTCUSDT, QIUSDT, RLUSDUSDT, JSTUSDT
