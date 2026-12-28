@@ -4,13 +4,13 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-25T23:01:55.622825Z; latest US scan session: 2026-12-24.
+- Assessed 2026-12-28T23:04:26.015840Z; latest US scan session: 2026-12-24.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-24T23:02:01Z (signal session 2026-12-24).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-As of the latest record (2026-12-24T23:10:50Z). Paper only: no orders, no money. Protocol: `research/PAPER_ACCOUNT_v1/protocol.json`.
+As of the latest record (2026-12-28T23:04:24Z). Paper only: no orders, no money. Protocol: `research/PAPER_ACCOUNT_v1/protocol.json`.
 
 ## The three plain answers
 
@@ -22,17 +22,17 @@ As of the latest record (2026-12-24T23:10:50Z). Paper only: no orders, no money.
 
 | Arm | Cash | Reserved | Available | Open value | Equity | Realized | Unrealized | Pending | Filled | Rejected | Cancelled | Declined | Closed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| BASE | $9,108.49 | $1,755.85 | $7,352.64 | $923.65 | $10,032.14 | $33.47 | -$1.82 | 2 | 5 | 24 | 0 | 541 | 4 |
+| BASE | $9,108.49 | $1,755.85 | $7,352.64 | $923.07 | $10,031.56 | $33.47 | -$2.40 | 2 | 5 | 24 | 0 | 541 | 4 |
 | FIXED5 | $9,722.01 | $1,720.24 | $8,001.77 | $0.00 | $9,722.01 | -$277.99 | $0.00 | 2 | 13 | 0 | 0 | 557 | 13 |
 
 ## Open positions and valuation
 
-- BASE SIF: $923.65, valued at the close of 2026-12-24 (-0.09% since entry)
+- BASE SIF: $923.07, valued at the close of 2026-12-28 (-0.16% since entry)
 
 ## Drawdown (from recorded nightly marks only)
 
-- BASE: -0.75% across 35 mark(s), trough at the close of 2026-12-24
-- FIXED5: -2.90% across 35 mark(s), trough at the close of 2026-11-27
+- BASE: -0.75% across 36 mark(s), trough at the close of 2026-12-28
+- FIXED5: -2.90% across 36 mark(s), trough at the close of 2026-11-27
 
 ## Every decision
 
