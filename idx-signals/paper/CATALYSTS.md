@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-28T23:26:26Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-28T23:26:46Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 88 over 30 signal sessions; events seen: SEALED 88; coverage gaps 0.
+Sets 90 over 31 signal sessions; events seen: SEALED 90; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 5 distinct entry week(s).
 - MEAN (signed edge over the twins) -13.98% over 20 pairs: **accumulating (no look reached)**
 - WIN_RATE 10 of 20 (50.0%): **accumulating (no look reached)**
-- Classes: ABSTAIN 47, FIRE 41
+- Classes: ABSTAIN 48, FIRE 42
 - Descriptive H20_ABSTAIN: -3.62% over 20 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,20 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 785 tags: 199 true, 3 unknown.
 
 ## Latest sets
-
-### FORM4 PRLD (Prelude Therapeutics Inc) - filed 2026-12-23, sealed 2026-12-24T10:30:23Z, cutoff 2026-12-24T14:15:00Z
-Set `CAT-FORM4-0000947871-26-001130`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 4.28 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
-Form 4 `0000947871-26-001130` (2 filing(s)) by ORBIMED ADVISORS LLC (director), OrbiMed Capital GP VI LLC (director), ORBIMED CAPITAL LLC (director), OrbiMed Genesis GP LLC (director), Bonita David P (director).
-Coverage **FIRE**; purchases USD 16,000,000, owners 5, top executive no, lag 2 days.
-Twins (band+liq+mom+dd): MIND 3.97, INVE 2.16, CCLD 2.22, HOVR 1.34, NEPH 3.22.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
-
-### FORM4 ESOA (Energy Services of America CORP) - filed 2026-12-23, sealed 2026-12-24T10:30:23Z, cutoff 2026-12-24T14:15:00Z
-Set `CAT-FORM4-0001104659-26-140490`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 9.01 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
-Form 4 `0001104659-26-140490` (2 filing(s)) by REYNOLDS MARSHALL T (director), REYNOLDS DOUGLAS V (President).
-Coverage **FIRE**; purchases USD 966,001, owners 2, top executive yes, lag 2 days.
-Twins (band+liq+mom+dd): SOPH 6.71, VINP 8.86, MRBK 14.7, GWRS 6.51, BOC 13.12.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05.
 
 ### FORM4 RAVE (RAVE RESTAURANT GROUP, INC.) - filed 2026-12-23, sealed 2026-12-24T10:30:23Z, cutoff 2026-12-24T14:15:00Z
 Set `CAT-FORM4-0001140361-26-049487`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 2.27 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20.
@@ -213,4 +199,18 @@ Filing `0001104659-26-141043` by Terra Capital Partners, LLC; Item 4 intent word
 Coverage **FIRE**; pre-entry move +0.00%, market value USD 273.9M, dilution filings 0.
 Twins (band+liq+mom+dd): LRMR 2.85, CCCC 3.03, LXEO 3.21, CRON 2.92, CTMX 2.01.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
+
+### SEC13D_V2 OAKH (Oak Hill Bio Inc.) - accepted 2026-12-28T16:27:13-05:00, sealed 2026-12-28T23:26:41Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-SEC13D_V2-0001346824-26-000320`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 12.49 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001346824-26-000320` by RA CAPITAL MANAGEMENT, L.P.; cover page max 27.0% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 419.1M from COVER_PAGE; parent CAT-SEC13D-0001346824-26-000320.
+Twins (band+liq+mom+dd): AMTD 10.87, PCLA 5.655, FTLF 6.28, NRT 6.13, AKTX 6.21, NINE 5.79, LSTA 13.75, NVNO 5.51, JG 5.82, FEDU 8.601.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 KREF (KKR Real Estate Finance Trust Inc.) - accepted 2026-12-28T17:20:12-05:00, sealed 2026-12-28T23:26:41Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-SEC13D_V2-0001104659-26-141043`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.78 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001104659-26-141043` by Terra Capital Partners, LLC; cover page max 9.6% of class; strong intent: strategic alternatives; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 273.9M from XBRL; parent CAT-SEC13D-0001104659-26-141043.
+Twins (band+liq+mom+dd): LRMR 2.85, CCCC 3.03, LXEO 3.21, CRON 2.92, CTMX 2.01, SVRA 4.19, VGZ 2.2, RZLT 3.57, FIP 3.18, RCKT 2.2, EGHT 1.88, MLCO 3.72, RERE 3.61, ABUS 3.845, OABI 4.68, INO 1.39, JBI 3.63, ACCO 4.84, OPK 1.62, BUR 3.16.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
