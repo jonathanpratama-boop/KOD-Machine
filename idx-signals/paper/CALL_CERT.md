@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-28T23:03:58Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-28T23:24:35Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 668 live forecasts, 103 calls, 44 wrong of 96 (45.8%); p that the true rate exceeds 50%: 0.821.
+- **Evidence so far:** 688 live forecasts, 107 calls, 44 wrong of 96 (45.8%); p that the true rate exceeds 50%: 0.821.
 
 ## The bar
 
@@ -18,6 +18,26 @@ Generated 2026-12-28T23:03:58Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | XRX | 0.381 | 0.554 | - | 0.324 | pending |
+| 2026-12-28 | UCAR | 0.521 | 0.554 | - | 0.419 | pending |
+| 2026-12-28 | TMDE | 0.414 | 0.554 | - | 0.352 | pending |
+| 2026-12-28 | SXTC | 0.705 | 0.554 | **DUMP** | 0.695 | pending |
+| 2026-12-28 | SPPL | 0.287 | 0.554 | - | 0.205 | pending |
+| 2026-12-28 | SNWV | 0.352 | 0.554 | - | 0.351 | pending |
+| 2026-12-28 | SCAG | 0.277 | 0.554 | - | 0.344 | pending |
+| 2026-12-28 | RPGL | 0.276 | 0.554 | - | 0.277 | pending |
+| 2026-12-28 | RFL | 0.345 | 0.554 | - | 0.249 | pending |
+| 2026-12-28 | NIVF | 0.677 | 0.554 | **DUMP** | 0.704 | pending |
+| 2026-12-28 | MWG | 0.411 | 0.554 | - | 0.263 | pending |
+| 2026-12-28 | MRNO | 0.404 | 0.554 | - | 0.328 | pending |
+| 2026-12-28 | GVAI | 0.317 | 0.554 | - | 0.259 | pending |
+| 2026-12-28 | FLX | 0.321 | 0.554 | - | 0.211 | pending |
+| 2026-12-28 | FFR | 0.294 | 0.554 | - | 0.328 | pending |
+| 2026-12-28 | ENRD | 0.586 | 0.554 | **DUMP** | 0.486 | pending |
+| 2026-12-28 | CTW | 0.500 | 0.554 | - | 0.405 | pending |
+| 2026-12-28 | COOT | 0.507 | 0.554 | - | 0.374 | pending |
+| 2026-12-28 | BODI | 0.478 | 0.554 | - | 0.446 | pending |
+| 2026-12-28 | BDAI | 0.571 | 0.554 | **DUMP** | 0.480 | pending |
 | 2026-12-24 | WNW | 0.451 | 0.552 | - | 0.289 | dumped |
 | 2026-12-24 | TEAD | 0.398 | 0.552 | - | 0.404 | did not dump |
 | 2026-12-24 | TAOP | 0.424 | 0.552 | - | 0.333 | pending |
