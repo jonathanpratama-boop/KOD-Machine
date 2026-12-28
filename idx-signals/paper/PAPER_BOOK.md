@@ -4,13 +4,13 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-28T23:25:05.831267Z; latest US scan session: 2026-12-28.
+- Assessed 2026-12-28T23:25:11.224024Z; latest US scan session: 2026-12-28.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-28T23:21:34Z (signal session 2026-12-28).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-12-28T23:25:05Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-12-28T23:25:11Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
