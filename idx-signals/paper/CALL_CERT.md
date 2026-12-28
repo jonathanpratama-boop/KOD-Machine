@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-25T23:01:24Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-28T23:03:58Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 668 live forecasts, 103 calls, 44 wrong of 95 (46.3%); p that the true rate exceeds 50%: 0.794.
+- **Evidence so far:** 668 live forecasts, 103 calls, 44 wrong of 96 (45.8%); p that the true rate exceeds 50%: 0.821.
 
 ## The bar
 
@@ -18,23 +18,23 @@ Generated 2026-12-25T23:01:24Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | WNW | 0.451 | 0.552 | - | 0.289 | pending |
-| 2026-12-24 | TEAD | 0.398 | 0.552 | - | 0.404 | pending |
+| 2026-12-24 | WNW | 0.451 | 0.552 | - | 0.289 | dumped |
+| 2026-12-24 | TEAD | 0.398 | 0.552 | - | 0.404 | did not dump |
 | 2026-12-24 | TAOP | 0.424 | 0.552 | - | 0.333 | pending |
-| 2026-12-24 | SGLY | 0.471 | 0.552 | - | 0.463 | pending |
-| 2026-12-24 | RGP | 0.220 | 0.552 | - | 0.215 | pending |
-| 2026-12-24 | RFL | 0.317 | 0.552 | - | 0.206 | pending |
-| 2026-12-24 | REBN | 0.312 | 0.552 | - | 0.327 | pending |
-| 2026-12-24 | NUCL | 0.348 | 0.552 | - | 0.316 | pending |
-| 2026-12-24 | MWYN | 0.479 | 0.552 | - | 0.330 | pending |
-| 2026-12-24 | LGVN | 0.322 | 0.552 | - | 0.304 | pending |
-| 2026-12-24 | JUNS | 0.481 | 0.552 | - | 0.513 | pending |
-| 2026-12-24 | JDZG | 0.609 | 0.552 | **DUMP** | 0.637 | pending |
+| 2026-12-24 | SGLY | 0.471 | 0.552 | - | 0.463 | did not dump |
+| 2026-12-24 | RGP | 0.220 | 0.552 | - | 0.215 | did not dump |
+| 2026-12-24 | RFL | 0.317 | 0.552 | - | 0.206 | did not dump |
+| 2026-12-24 | REBN | 0.312 | 0.552 | - | 0.327 | dumped |
+| 2026-12-24 | NUCL | 0.348 | 0.552 | - | 0.316 | dumped |
+| 2026-12-24 | MWYN | 0.479 | 0.552 | - | 0.330 | did not dump |
+| 2026-12-24 | LGVN | 0.322 | 0.552 | - | 0.304 | did not dump |
+| 2026-12-24 | JUNS | 0.481 | 0.552 | - | 0.513 | did not dump |
+| 2026-12-24 | JDZG | 0.609 | 0.552 | **DUMP** | 0.637 | dumped |
 | 2026-12-24 | FBLG | 0.332 | 0.552 | - | 0.241 | pending |
-| 2026-12-24 | CLRB | 0.450 | 0.552 | - | 0.354 | pending |
-| 2026-12-24 | CBUS | 0.349 | 0.552 | - | 0.233 | pending |
-| 2026-12-24 | BQ | 0.458 | 0.552 | - | 0.306 | pending |
-| 2026-12-24 | AXNX | 0.504 | 0.552 | - | 0.495 | pending |
+| 2026-12-24 | CLRB | 0.450 | 0.552 | - | 0.354 | dumped |
+| 2026-12-24 | CBUS | 0.349 | 0.552 | - | 0.233 | dumped |
+| 2026-12-24 | BQ | 0.458 | 0.552 | - | 0.306 | dumped |
+| 2026-12-24 | AXNX | 0.504 | 0.552 | - | 0.495 | dumped |
 | 2026-12-23 | VBIO | 0.369 | 0.552 | - | 0.357 | dumped |
 | 2026-12-23 | SOC | 0.251 | 0.552 | - | 0.304 | dumped |
 | 2026-12-23 | SIF | 0.196 | 0.552 | - | 0.175 | did not dump |
