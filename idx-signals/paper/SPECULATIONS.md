@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-27T00:26:23Z from `paper/speculations.jsonl`: 888 sets sealed, 2072 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-28T00:26:56Z from `paper/speculations.jsonl`: 888 sets sealed, 2074 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -56,31 +56,31 @@ PATH20 windows resolved: 288; NEXT1: 627.
 | UP10_1 | 627 | 0.199 | 0.061 | 0.227 | 0.1650 | 0.2500 | 0.1657 |
 | BEATS_TWINS_1 | 611 | 0.427 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2462 |
 
-## CRYPTO: 56 sets over 35 signal sessions (2026-10-27 .. 2026-12-26, 1.00 sets per scan)
+## CRYPTO: 56 sets over 35 signal sessions (2026-10-27 .. 2026-12-26, 0.98 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 50 | 50 | 50 | 30 | -10.18% | -22.44% | -4.73% | -5.45% | -0.69 | 0.753 | - / next 60 | accumulating (no look reached) |
+| BASE5 | 51 | 51 | 51 | 31 | -9.10% | -21.95% | -4.52% | -4.58% | -0.56 | 0.711 | - / next 60 | accumulating (no look reached) |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.572 (register per-session sd) | 7375 | 1180 | 295 | 10 |
+| 0.569 (register per-session sd) | 7282 | 1166 | 292 | 10 |
 
-PATH20 windows resolved: 39; NEXT1: 53.
+PATH20 windows resolved: 39; NEXT1: 54.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 50 | 0.080 | 0.020 | 0.185 | 0.0845 | 0.2500 | 0.1562 |
-| FADE10_5 | 50 | 0.720 | 0.276 | 0.511 | 0.2453 | 0.2500 | 0.2415 |
-| GAIN0_5 | 50 | 0.180 | 0.304 | 0.314 | 0.1656 | 0.2500 | 0.1995 |
-| BEATS_TWINS_5 | 50 | 0.200 | 0.508 | 0.500 | 0.2500 | 0.2500 | 0.1874 |
+| RUN30_5 | 51 | 0.098 | 0.020 | 0.185 | 0.0959 | 0.2500 | 0.1697 |
+| FADE10_5 | 51 | 0.706 | 0.271 | 0.511 | 0.2456 | 0.2500 | 0.2469 |
+| GAIN0_5 | 51 | 0.196 | 0.310 | 0.314 | 0.1715 | 0.2500 | 0.2088 |
+| BEATS_TWINS_5 | 51 | 0.216 | 0.506 | 0.500 | 0.2500 | 0.2500 | 0.1963 |
 | RUN30_20 | 39 | 0.128 | 0.062 | 0.500 | 0.2500 | 0.2500 | 0.1958 |
 | DOUBLE_20 | 39 | 0.026 | 0.010 | 0.500 | 0.2500 | 0.2500 | 0.1539 |
-| DOWN10_1 | 53 | 0.472 | 0.049 | 0.535 | 0.2590 | 0.2500 | 0.2547 |
-| UP10_1 | 53 | 0.189 | 0.030 | 0.336 | 0.1808 | 0.2500 | 0.1792 |
-| BEATS_TWINS_1 | 53 | 0.340 | 0.502 | 0.500 | 0.2500 | 0.2500 | 0.2320 |
+| DOWN10_1 | 54 | 0.481 | 0.048 | 0.533 | 0.2596 | 0.2500 | 0.2552 |
+| UP10_1 | 54 | 0.185 | 0.030 | 0.333 | 0.1781 | 0.2500 | 0.1765 |
+| BEATS_TWINS_1 | 54 | 0.333 | 0.500 | 0.500 | 0.2500 | 0.2500 | 0.2298 |
 
 ## Latest sealed sets (postcards from the future)
 
@@ -468,8 +468,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-12-22-G2_RET30-KLXE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-22-G2_RET30-SNES | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.40, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
 | US-2026-12-22-G2_RET30-UAMY | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 | US-2026-12-22-G2_RET30-AATD | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
 | US-2026-12-22-G2_RET30-ZBAO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
@@ -508,4 +506,6 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 | CRYPTO-2026-12-05-G2_RET30-ZK | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
 | CRYPTO-2026-12-06-G2_RET30-1000CHEEMS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
 | CRYPTO-2026-12-25-G2_RET30-AT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| CRYPTO-2026-12-21-G2_RET30-HOME | BASE5 | RESOLVED | TRADED | +44.53% | +5.78% | +38.75% | RUN30_5=1/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.60, BEATS_TWINS_5=1/0.40 |
+| CRYPTO-2026-12-26-G2_RET30-MOVE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
 
