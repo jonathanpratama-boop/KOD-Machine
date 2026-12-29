@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T10:28:47Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T10:29:13Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 92 (FIRE 34, ABSTAIN 58) over 32 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 92, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 16; coverage gaps 2.
+Sets 93 (FIRE 34, ABSTAIN 59) over 32 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 93, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 17; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,13 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4_SHARP ESOA (Energy Services of America CORP) - filed 2026-12-23, sealed 2026-12-24T10:31:32Z, cutoff 2026-12-24T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-140490`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 9.01 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-140490` by REYNOLDS MARSHALL T (director), REYNOLDS DOUGLAS V (President); purchases USD 966,001; top executive yes; holding up +8.2%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 2; parent CAT-FORM4-0001104659-26-140490.
-Twins (band+liq+mom+dd): SOPH 6.71, VINP 8.86, MRBK 14.7, GWRS 6.51, BOC 13.12, AMRN 10.71, GAIN 13.73, TLX 8.62, ACNT 12.31, JYNT 6.07, XZO 14.13, WAFDP 13.77, LWAY 19.58, HURC 18.62, LIEN 8.48, BBCP 9.43, PROF 6.54, BRT 12.09, MTLS 6.29, NATR 10.26.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.33; FADE10_20 p=0.30; RUN30_20 p=0.05; MECH_SECOND_BUY_20 p=0.54.
-
 ### FORM4_SHARP RAVE (RAVE RESTAURANT GROUP, INC.) - filed 2026-12-23, sealed 2026-12-24T10:31:32Z, cutoff 2026-12-24T14:15:00Z
 Set `CAT-FORM4_SHARP-0001140361-26-049487`, scan `SCAN-US-2026-12-23-G2_RET30`; signal close 2.27 on 2026-12-23; entry: the entry session's opening print (2026-12-24). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001140361-26-049487` by Rooney Jay (Interim President and CFO); purchases USD 112,400; top executive yes; holding up n/a.
@@ -213,4 +206,11 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): REBN 0.9101, CNET 0.6825, VS 0.7234, MREO 0.2791, RMCF 0.695.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
+
+### SEC13D JUNS (JUPITER NEUROSCIENCES, INC.) - accepted 2026-12-28T21:30:03-05:00, sealed 2026-12-29T10:29:10Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-SEC13D-0001193125-26-511070`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 3.75 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
+Filing `0001193125-26-511070` by Ikarian Capital, LLC; Item 4 intent words: board, merger, acquisition, proxy, director, change of control, letter.
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 4.9M, dilution filings 1.
+Twins (band+liq+mom+dd): DAIO 2.91, AAME 1.72, MOGU 2.06, ATTT 3.5, LOAN 3.51.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
 
