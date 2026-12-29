@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T23:10:14Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T23:10:52Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 91 over 31 signal sessions; events seen: SEALED 91; coverage gaps 0.
+Sets 95 over 32 signal sessions; events seen: SEALED 95; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 5 distinct entry week(s).
 - MEAN (signed edge over the twins) -13.98% over 20 pairs: **accumulating (no look reached)**
 - WIN_RATE 10 of 20 (50.0%): **accumulating (no look reached)**
-- Classes: ABSTAIN 49, FIRE 42
+- Classes: ABSTAIN 49, FIRE 46
 - Descriptive H20_ABSTAIN: -3.62% over 20 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,34 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 808 tags: 206 true, 3 unknown.
 
 ## Latest sets
-
-### DILUTION_8K CELU - event `0001493152-26-058506`, accepted 2026-12-28T17:15:15-05:00, sealed 2026-12-28T23:27:15Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-058506`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 0.8801 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): REBN 0.9101, CNET 0.6825, VS 0.7234, MREO 0.2791, RMCF 0.695.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
-
-### SEC13D JUNS (JUPITER NEUROSCIENCES, INC.) - accepted 2026-12-28T21:30:03-05:00, sealed 2026-12-29T10:29:10Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-SEC13D-0001193125-26-511070`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 3.75 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Filing `0001193125-26-511070` by Ikarian Capital, LLC; Item 4 intent words: board, merger, acquisition, proxy, director, change of control, letter.
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 4.9M, dilution filings 1.
-Twins (band+liq+mom+dd): DAIO 2.91, AAME 1.72, MOGU 2.06, ATTT 3.5, LOAN 3.51.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
-
-### SEC13D_V2 JUNS (JUPITER NEUROSCIENCES, INC.) - accepted 2026-12-28T21:30:03-05:00, sealed 2026-12-29T10:29:27Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-SEC13D_V2-0001193125-26-511070`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 3.75 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001193125-26-511070` by Ikarian Capital, LLC; cover page max 12.7% of class; strong intent: proxy, change of control; Item 5(c): 0 price(s).
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 4.9M from XBRL; parent CAT-SEC13D-0001193125-26-511070.
-Twins (band+liq+mom+dd): DAIO 2.91, AAME 1.72, MOGU 2.06, ATTT 3.5, LOAN 3.51, MCHX 1.47, AMBO 2.24, MTEK 2.99, CSAI 2.58, NTIP 1.54, HBNB 4.98, AIRI 3.05, THH 2.23, FEBO 1.45, BGLC 1.29, THCH 1.355, CCEL 4.96, AENT 4.75, ABVC 1.0497, BMHL 4.29.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### FORM4 GEMI (Gemini Space Station, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:31:53Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4-0001104659-26-141053`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.335 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Form 4 `0001104659-26-141053` (1 filing(s)) by Winklevoss Capital Fund, LLC (director), Winklevoss Cameron Howard (director), Winklevoss Tyler Howard (director).
-Coverage **FIRE**; purchases USD 1,479,328, owners 3, top executive no, lag 5 days.
-Twins (band+liq+mom+dd): STIM 1.67, DUOT 2.78, LWLG 2.97, GILT 4.96, KOPN 2.75.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07.
 
 ### FORM4 CLDI (Calidi Biotherapeutics, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:31:53Z, cutoff 2026-12-29T14:15:00Z
 Set `CAT-FORM4-0001493152-26-058526`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.01 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
@@ -213,4 +185,32 @@ Filing `0001012975-26-001233` by Fried Robert N; Item 4 intent words: board, dir
 Coverage **FIRE**; pre-entry move +0.00%, market value USD 145.7M, dilution filings 0.
 Twins (band+liq+mom+dd): TAOX 1.64, INDP 2.99, TII 1.48, TDUP 1.53, TGEN 1.77.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
+
+### SEC13D_V2 MFA (MFA FINANCIAL, INC.) - accepted 2026-12-29T12:49:27-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-SEC13D_V2-0000904853-26-000009`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 6.65 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000904853-26-000009` by Amster Howard; cover page max 6.2% of class; strong intent: none; Item 5(c): 50 price(s).
+Coverage **FIRE**; market value USD 672.0M from XBRL; parent CAT-SEC13D-0000904853-26-000009.
+Twins (band+liq+mom+dd): ORC 5.29, DX 10.08, CALY 17.17, LBTYK 12.03, GTN 8.43, PMT 7.9, DEI 9.9, QFIN 6.63, EQPT 18.205, LBTYA 12.14, NUVB 5.16, VOD 16.11, HTGC 16.13, CHA 13.98, AMPL 19.23, GRND 17.28, NEO 18.38, DOLE 14.24, LILAK 10.42, SGHC 11.72.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 JOUT (JOHNSON OUTDOORS INC) - accepted 2026-12-29T16:08:25-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-SEC13D_V2-0000807249-26-000111`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 26.03 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000807249-26-000111` by GAMCO INVESTORS, INC. ET AL; cover page max 4.5% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 242.8M from COVER_PAGE; parent CAT-SEC13D-0000807249-26-000111.
+Twins (band+liq+mom+dd): IMOS 36.63, FLXS 55.27, KRUS 20.01, LGIH 32.99, FNGD 26.63, SGP 26.26, WRLD 112.62, ROOT 37.38, CMPR 50.4, TBN 21.26, ADV 20.94, BXC 51.04, CTRN 36, RAPP 22.24, HVT 21.81, SPRB 34.77, OPY 79.44, INVX 21.85, HOV 49.86.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 UTI (UNIVERSAL TECHNICAL INSTITUTE INC) - accepted 2026-12-29T16:22:01-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-513488`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 28.79 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-513488` by Coliseum Capital Management, LLC; cover page max 6.42% of class; strong intent: none; Item 5(c): 24 price(s).
+Coverage **FIRE**; market value USD 1,586.3M from XBRL; parent CAT-SEC13D-0001193125-26-513488.
+Twins (band+liq+mom+dd): BEAM 27.03, PRG 46.87, PLUS 107.89, LINC 27.95, BCO 133.67, MYRG 322.74, BATRK 59.68, NHI 64.63, TRMD 40.68, PAGP 26.33, SOBO 37.08, BBNX 25.98, CURB 29.53, TRUP 39.44, COAG 48.7, NP 29.25, TRS 38.31, SGRY 27.69, CARG 32.86, MANE 148.84.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 NAGE (Niagen Bioscience, Inc.) - accepted 2026-12-29T17:00:03-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-SEC13D_V2-0001012975-26-001233`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 1.84 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001012975-26-001233` by Fried Robert N; cover page max 6.1% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 145.7M from XBRL; parent CAT-SEC13D-0001012975-26-001233.
+Twins (band+liq+mom+dd): TAOX 1.64, INDP 2.99, TII 1.48, TDUP 1.53, TGEN 1.77, NKLR 1.93, PSNY 2, IFRX 1.15, NTWK 4.06, CIA 3.03, HRZN 3.19, NTHI 3.12, ALGS 1.85, BWEN 2.2, SLI 1.04, LUCK 3.69, NRXS 4.8, SPAI 2.46, RGC 4.59, JRVR 2.78.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
