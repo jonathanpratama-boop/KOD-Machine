@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T23:10:52Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T23:11:19Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -24,7 +24,7 @@ Sets 14 over 1 sessions.
 
 ## DILUTION_8K (counted at each look; direction -1; `KOD-CATALYST-FAMILY-DILUTION_8K-v1`)
 
-Sets 150 over 32 signal sessions; events seen: SEALED 150, SKIP_REPEAT_90D 127, SKIP_NO_TICKER 194, SKIP_NOT_IN_UNIVERSE 110, SKIP_NOT_OPERATING 1, SKIP_LATE 12; coverage gaps 2.
+Sets 154 over 33 signal sessions; events seen: SEALED 154, SKIP_REPEAT_90D 130, SKIP_NO_TICKER 199, SKIP_NOT_IN_UNIVERSE 113, SKIP_NOT_OPERATING 1, SKIP_LATE 12; coverage gaps 2.
 - MEAN (signed edge over the twins) +2.27% over 73 pairs: **not eligible at the n>=60 look; continues**
 - WIN_RATE 36 of 73 (49.3%): **not eligible at the n>=60 look; continues**
 
@@ -109,34 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4 CLDI (Calidi Biotherapeutics, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:31:53Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4-0001493152-26-058526`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.01 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Form 4 `0001493152-26-058526` (3 filing(s)) by Leftwich Scott (director), Poma Eric E (Chief Executive Officer), Schoeneck James A (director).
-Coverage **FIRE**; purchases USD 950,000, owners 3, top executive yes, lag 5 days.
-Twins (band+liq+mom+dd): CVV 4.56, LXEH 2.52, PLYX 2.59, MTEK 2.99, HBNB 4.98.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07.
-
-### FORM4 FCHL (Fitness Champs Holdings Ltd) - filed 2026-12-28, sealed 2026-12-29T10:31:53Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4-0001493152-26-058540`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 0.6749 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Form 4 `0001493152-26-058540` (1 filing(s)) by Lee Joyce Jue Hui (CEO & Director).
-Coverage **FIRE**; purchases USD 72,800, owners 1, top executive yes, lag 11 days.
-Twins (band+liq+mom+dd): NXAT 0.2504, MRLN 0.5647, VENU 0.952, RANI 0.537, TRUG 0.5025.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07.
-
-### FORM4 MITT (TPG Mortgage Investment Trust, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:31:53Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4-0001628280-26-081305`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.12 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Form 4 `0001628280-26-081305` (1 filing(s)) by Smith Nicholas P (Chief Investment Officer).
-Coverage **FIRE**; purchases USD 792,756, owners 1, top executive no, lag 4 days.
-Twins (band+liq+mom+dd): SIDU 1.02, TBLA 1.98, ASPN 4.48, WRD 3.06, SGML 3.98.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07.
-
-### FORM4_SHARP GEMI (Gemini Space Station, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4_SHARP-0001104659-26-141053`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.335 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001104659-26-141053` by Winklevoss Capital Fund, LLC (director), Winklevoss Cameron Howard (director), Winklevoss Tyler Howard (director); purchases USD 1,479,328; top executive no; holding up +16.6%.
-Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 3; parent CAT-FORM4-0001104659-26-141053.
-Twins (band+liq+mom+dd): STIM 1.67, DUOT 2.78, LWLG 2.97, GILT 4.96, KOPN 2.75, NXH 1.19, SLDP 1.41, USAS 2.15, TWI 4.58, DDD 1.46, WTI 2.74, BNC 2.9, XXI 4.18, SIDU 1.02, BLDP 1.11, SGML 3.98, WRD 3.06, TBLA 1.98, ASPN 4.48, SATL 2.63.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
-
 ### FORM4_SHARP CLDI (Calidi Biotherapeutics, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
 Set `CAT-FORM4_SHARP-0001493152-26-058526`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.01 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001493152-26-058526` by Leftwich Scott (director), Poma Eric E (Chief Executive Officer), Schoeneck James A (director); purchases USD 950,000; top executive yes; holding up +10102.0%.
@@ -213,4 +185,32 @@ Filing `0001012975-26-001233` by Fried Robert N; cover page max 6.1% of class; s
 Coverage **FIRE**; market value USD 145.7M from XBRL; parent CAT-SEC13D-0001012975-26-001233.
 Twins (band+liq+mom+dd): TAOX 1.64, INDP 2.99, TII 1.48, TDUP 1.53, TGEN 1.77, NKLR 1.93, PSNY 2, IFRX 1.15, NTWK 4.06, CIA 3.03, HRZN 3.19, NTHI 3.12, ALGS 1.85, BWEN 2.2, SLI 1.04, LUCK 3.69, NRXS 4.8, SPAI 2.46, RGC 4.59, JRVR 2.78.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### DILUTION_8K AIM - event `0001493152-26-058554`, accepted 2026-12-29T09:28:22-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-DILUTION_8K-0001493152-26-058554`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 0.153 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +2.00%.
+Twins (band+liq+mom+dd): IBG 0.81, GXAI 0.371, LZMH 0.856, CRGO 0.681, RCON 0.9601.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
+
+### DILUTION_8K ONFO - event `0001213900-26-133397`, accepted 2026-12-29T11:00:16-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-DILUTION_8K-0001213900-26-133397`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 0.3632 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move -11.41%.
+Twins (band+liq+mom+dd): CDTG 0.7503, MYSE 0.6104, YJ 1, EPSM 0.6253, MNOV 0.4027.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
+
+### DILUTION_8K AMBX - event `0001193125-26-513492`, accepted 2026-12-29T16:23:53-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-DILUTION_8K-0001193125-26-513492`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 15.5 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): FJDI 10, PBHC 17.855, CLYD 7.59, RACD 11.02, BDCI 10.27.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
+
+### DILUTION_8K GNSS - event `0001193125-26-513650`, accepted 2026-12-29T17:07:58-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
+Set `CAT-DILUTION_8K-0001193125-26-513650`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 1.16 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
+Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
+Coverage **FIRE**; pre-entry move +0.00%.
+Twins (band+liq+mom+dd): VSA 1.36, BJDX 1.41, MDBH 1.07, AEI 1.3117, ALP 1.8.
+Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
 
