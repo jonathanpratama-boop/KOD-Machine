@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T10:32:01Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-29T10:32:39Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -36,11 +36,11 @@ Sets 401 over 26 signal sessions; events seen: SEALED 401, SKIP_NOT_IN_UNIVERSE 
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
-Sets 397 over 25 signal sessions; events seen: SEALED 397; coverage gaps 0.
+Sets 401 over 26 signal sessions; events seen: SEALED 401; coverage gaps 0.
 Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 189, FIRE 208
+- Classes: ABSTAIN 192, FIRE 209
 - Descriptive H20_FIRE: -0.22% over 164 pairs
 - Descriptive H20_ABSTAIN: +0.50% over 133 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,34 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 808 tags: 206 true, 3 unknown.
 
 ## Latest sets
-
-### SEC13D KREF (KKR Real Estate Finance Trust Inc.) - accepted 2026-12-28T17:20:12-05:00, sealed 2026-12-28T23:26:23Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-SEC13D-0001104659-26-141043`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.78 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Filing `0001104659-26-141043` by Terra Capital Partners, LLC; Item 4 intent words: board, strategic alternatives, director.
-Coverage **FIRE**; pre-entry move +0.00%, market value USD 273.9M, dilution filings 0.
-Twins (band+liq+mom+dd): LRMR 2.85, CCCC 3.03, LXEO 3.21, CRON 2.92, CTMX 2.01.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
-
-### SEC13D_V2 OAKH (Oak Hill Bio Inc.) - accepted 2026-12-28T16:27:13-05:00, sealed 2026-12-28T23:26:41Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-SEC13D_V2-0001346824-26-000320`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 12.49 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001346824-26-000320` by RA CAPITAL MANAGEMENT, L.P.; cover page max 27.0% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **ABSTAIN** (DILUTION_RECENT); market value USD 419.1M from COVER_PAGE; parent CAT-SEC13D-0001346824-26-000320.
-Twins (band+liq+mom+dd): AMTD 10.87, PCLA 5.655, FTLF 6.28, NRT 6.13, AKTX 6.21, NINE 5.79, LSTA 13.75, NVNO 5.51, JG 5.82, FEDU 8.601.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 KREF (KKR Real Estate Finance Trust Inc.) - accepted 2026-12-28T17:20:12-05:00, sealed 2026-12-28T23:26:41Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-SEC13D_V2-0001104659-26-141043`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.78 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001104659-26-141043` by Terra Capital Partners, LLC; cover page max 9.6% of class; strong intent: strategic alternatives; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 273.9M from XBRL; parent CAT-SEC13D-0001104659-26-141043.
-Twins (band+liq+mom+dd): LRMR 2.85, CCCC 3.03, LXEO 3.21, CRON 2.92, CTMX 2.01, SVRA 4.19, VGZ 2.2, RZLT 3.57, FIP 3.18, RCKT 2.2, EGHT 1.88, MLCO 3.72, RERE 3.61, ABUS 3.845, OABI 4.68, INO 1.39, JBI 3.63, ACCO 4.84, OPK 1.62, BUR 3.16.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### DILUTION_8K NEXM - event `0001493152-26-058328`, accepted 2026-12-28T08:00:34-05:00, sealed 2026-12-28T23:27:15Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-058328`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 0.8177 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move -1.48%.
-Twins (band+liq+mom+dd): RAYA 1, MREO 0.2791, TC 0.72, DXF 0.2248, UXIN 0.8468.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
 
 ### DILUTION_8K NUCL - event `0001104659-26-140824`, accepted 2026-12-28T09:23:10-05:00, sealed 2026-12-28T23:27:15Z, cutoff 2026-12-29T14:15:00Z
 Set `CAT-DILUTION_8K-0001104659-26-140824`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 2.595 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20.
@@ -213,4 +185,32 @@ Form 4 `0001628280-26-081305` (1 filing(s)) by Smith Nicholas P (Chief Investmen
 Coverage **FIRE**; purchases USD 792,756, owners 1, top executive no, lag 4 days.
 Twins (band+liq+mom+dd): SIDU 1.02, TBLA 1.98, ASPN 4.48, WRD 3.06, SGML 3.98.
 Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07.
+
+### FORM4_SHARP GEMI (Gemini Space Station, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-FORM4_SHARP-0001104659-26-141053`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.335 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001104659-26-141053` by Winklevoss Capital Fund, LLC (director), Winklevoss Cameron Howard (director), Winklevoss Tyler Howard (director); purchases USD 1,479,328; top executive no; holding up +16.6%.
+Coverage **ABSTAIN** (NOT_SHARP, DILUTION_RECENT); dilution filings 2; routine owners 0 of 3; parent CAT-FORM4-0001104659-26-141053.
+Twins (band+liq+mom+dd): STIM 1.67, DUOT 2.78, LWLG 2.97, GILT 4.96, KOPN 2.75, NXH 1.19, SLDP 1.41, USAS 2.15, TWI 4.58, DDD 1.46, WTI 2.74, BNC 2.9, XXI 4.18, SIDU 1.02, BLDP 1.11, SGML 3.98, WRD 3.06, TBLA 1.98, ASPN 4.48, SATL 2.63.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
+
+### FORM4_SHARP CLDI (Calidi Biotherapeutics, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-FORM4_SHARP-0001493152-26-058526`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.01 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001493152-26-058526` by Leftwich Scott (director), Poma Eric E (Chief Executive Officer), Schoeneck James A (director); purchases USD 950,000; top executive yes; holding up +10102.0%.
+Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 3; parent CAT-FORM4-0001493152-26-058526.
+Twins (band+liq+mom+dd): CVV 4.56, LXEH 2.52, PLYX 2.59, MTEK 2.99, HBNB 4.98, ABVC 1.0497, LANV 1.01, NTIP 1.54, AENT 4.75, IMRN 1.266, EHGO 4.23, EDTK 1.04, THCH 1.355, BMHL 4.29, MWC 1.67, QH 3.71, MB 4.92, BGLC 1.29, GURE 3.24, AMBO 2.24.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
+
+### FORM4_SHARP FCHL (Fitness Champs Holdings Ltd) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-FORM4_SHARP-0001493152-26-058540`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 0.6749 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001493152-26-058540` by Lee Joyce Jue Hui (CEO & Director); purchases USD 72,800; top executive yes; holding up n/a.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001493152-26-058540.
+Twins (band+liq+mom+dd): NXAT 0.2504, MRLN 0.5647, VENU 0.952, RANI 0.537, TRUG 0.5025, AIB 0.3641, GANX 0.731, RDZN 0.778, BIRD 0.9381, EMAT 0.6752, CURR 0.67, JELD 0.5491, SID 0.5551, QTEX 0.7447, ELTX 0.8012, AXG 0.1058, GLDG 0.5837, CRBU 0.284, CHGG 0.4722, GMM 0.8517.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
+
+### FORM4_SHARP MITT (TPG Mortgage Investment Trust, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
+Set `CAT-FORM4_SHARP-0001628280-26-081305`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.12 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001628280-26-081305` by Smith Nicholas P (Chief Investment Officer); purchases USD 792,756; top executive no; holding up +109.8%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001628280-26-081305.
+Twins (band+liq+mom+dd): SIDU 1.02, TBLA 1.98, ASPN 4.48, WRD 3.06, SGML 3.98, ASM 3.93, KOPN 2.75, NXH 1.19, GILT 4.96, SATL 2.63, VRRM 1.68, ITRG 1.47, XXI 4.18, TWI 4.58, SLDP 1.41, INDI 1.63, EGY 4.64, DUOT 2.78, VUZI 1.26, USAS 2.15.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
 
