@@ -1,6 +1,6 @@
 # Speculation Register (KOD-SPEC-REGISTER-v1.1, protocol sha256 b0e9b6d9b533)
 
-Generated 2026-12-29T10:28:18Z from `paper/speculations.jsonl`: 916 sets sealed, 2128 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
+Generated 2026-12-29T23:06:26Z from `paper/speculations.jsonl`: 938 sets sealed, 2210 resolutions. Paper only; no orders. The register never changes a decision and runs no variant of a retired entry.
 
 Windows: **BASE5**: the frozen plan: the validated harness plan, prospectively, beside twins; **PATH20**: the 20-session price path of the candidate and its twins; no plan; **NEXT1**: the next session's close of the candidate and its twins; no plan.
 
@@ -16,7 +16,7 @@ Projection (labelled): sessions of resolved sets needed for t >= 3 if the true p
 |---|---:|---:|---:|---:|
 | 0.131 (register per-session sd) | 387 | 62 | 16 | 14 |
 
-PATH20 windows resolved: 86; NEXT1: 110.
+PATH20 windows resolved: 89; NEXT1: 112.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -24,37 +24,37 @@ PATH20 windows resolved: 86; NEXT1: 110.
 | FADE10_5 | 78 | 0.436 | 0.083 | 0.359 | 0.2518 | 0.2500 | 0.2502 |
 | GAIN0_5 | 78 | 0.282 | 0.410 | 0.311 | 0.2033 | 0.2500 | 0.2221 |
 | BEATS_TWINS_5 | 78 | 0.346 | 0.492 | 0.500 | 0.2500 | 0.2500 | 0.2465 |
-| RUN30_20 | 86 | 0.221 | 0.056 | 0.500 | 0.2500 | 0.2500 | 0.1838 |
-| DOUBLE_20 | 86 | 0.023 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.0813 |
-| DOWN10_1 | 109 | 0.000 | 0.000 | 0.106 | 0.0528 | 0.2500 | 0.0459 |
-| UP10_1 | 109 | 0.202 | 0.017 | 0.305 | 0.1702 | 0.2500 | 0.1676 |
-| BEATS_TWINS_1 | 109 | 0.394 | 0.480 | 0.500 | 0.2500 | 0.2500 | 0.2431 |
+| RUN30_20 | 89 | 0.225 | 0.056 | 0.500 | 0.2500 | 0.2500 | 0.1856 |
+| DOUBLE_20 | 89 | 0.022 | 0.000 | 0.500 | 0.2500 | 0.2500 | 0.0786 |
+| DOWN10_1 | 111 | 0.000 | 0.000 | 0.104 | 0.0518 | 0.2500 | 0.0450 |
+| UP10_1 | 111 | 0.216 | 0.016 | 0.303 | 0.1786 | 0.2500 | 0.1760 |
+| BEATS_TWINS_1 | 111 | 0.405 | 0.481 | 0.500 | 0.2500 | 0.2500 | 0.2452 |
 
-## US: 740 sets over 39 signal sessions (2026-10-27 .. 2026-12-28, 18.97 sets per scan)
+## US: 762 sets over 40 signal sessions (2026-10-27 .. 2026-12-29, 19.05 sets per scan)
 
 | Plan | Resolved | Traded | Paired | Sessions | Mean net | Median net | Twins net | Diff | t | p | Look | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| BASE5 | 543 | 543 | 543 | 33 | -8.53% | -13.59% | -3.08% | -5.45% | -1.33 | 0.904 | 240 / next None | FAIL at the final look |
+| BASE5 | 566 | 566 | 566 | 34 | -8.52% | -13.37% | -3.07% | -5.45% | -1.39 | 0.913 | 240 / next None | FAIL at the final look |
 
 Projection (labelled): sessions of resolved sets needed for t >= 3 if the true paired effect were 2, 5 or 10 points per set, and sessions to the next look at the current candidate rate.
 
 | sd per session (source) | 2pt | 5pt | 10pt | to next look |
 |---|---:|---:|---:|---:|
-| 0.165 (register per-session sd) | 613 | 98 | 25 | n/a |
+| 0.162 (register per-session sd) | 595 | 96 | 24 | n/a |
 
-PATH20 windows resolved: 314; NEXT1: 642.
+PATH20 windows resolved: 341; NEXT1: 662.
 
 | Statement | Graded | Realised rate | Twins' rate | Mean prior | Brier (register) | Brier (0.5) | Brier (running) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| RUN30_5 | 543 | 0.179 | 0.058 | 0.154 | 0.1473 | 0.2500 | 0.1520 |
-| FADE10_5 | 543 | 0.547 | 0.311 | 0.403 | 0.2685 | 0.2500 | 0.2501 |
-| GAIN0_5 | 543 | 0.287 | 0.342 | 0.425 | 0.2237 | 0.2500 | 0.2093 |
-| BEATS_TWINS_5 | 543 | 0.365 | 0.496 | 0.500 | 0.2500 | 0.2500 | 0.2364 |
-| RUN30_20 | 314 | 0.283 | 0.178 | 0.500 | 0.2500 | 0.2500 | 0.2125 |
-| DOUBLE_20 | 314 | 0.089 | 0.040 | 0.500 | 0.2500 | 0.2500 | 0.0946 |
-| DOWN10_1 | 642 | 0.326 | 0.072 | 0.313 | 0.2235 | 0.2500 | 0.2214 |
-| UP10_1 | 642 | 0.198 | 0.060 | 0.226 | 0.1640 | 0.2500 | 0.1646 |
-| BEATS_TWINS_1 | 624 | 0.425 | 0.501 | 0.500 | 0.2500 | 0.2500 | 0.2458 |
+| RUN30_5 | 566 | 0.173 | 0.058 | 0.154 | 0.1435 | 0.2500 | 0.1482 |
+| FADE10_5 | 566 | 0.544 | 0.309 | 0.403 | 0.2680 | 0.2500 | 0.2503 |
+| GAIN0_5 | 566 | 0.284 | 0.342 | 0.425 | 0.2233 | 0.2500 | 0.2079 |
+| BEATS_TWINS_5 | 566 | 0.366 | 0.496 | 0.500 | 0.2500 | 0.2500 | 0.2365 |
+| RUN30_20 | 341 | 0.284 | 0.173 | 0.476 | 0.2474 | 0.2500 | 0.2123 |
+| DOUBLE_20 | 341 | 0.082 | 0.039 | 0.464 | 0.2303 | 0.2500 | 0.0877 |
+| DOWN10_1 | 662 | 0.323 | 0.071 | 0.314 | 0.2226 | 0.2500 | 0.2206 |
+| UP10_1 | 662 | 0.201 | 0.060 | 0.225 | 0.1657 | 0.2500 | 0.1663 |
+| BEATS_TWINS_1 | 644 | 0.429 | 0.501 | 0.500 | 0.2500 | 0.2500 | 0.2463 |
 
 ## CRYPTO: 59 sets over 36 signal sessions (2026-10-27 .. 2026-12-28, 1.02 sets per scan)
 
@@ -84,11 +84,11 @@ PATH20 windows resolved: 42; NEXT1: 54.
 
 ## Latest sealed sets (postcards from the future)
 
-### US BDAI (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-BDAI` (PASS), bound to ledger record `14dd3770d3ef`; set `e6aa4c7096e0`.
-Signal close 2.41 (reference 1.32); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): SIEB 1.955, PLUR 1.07, XBIT 2.02, AMS 1.07, AUXX 4.095.
+### US SEED (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-SEED` (PASS), bound to ledger record `d6788ab59575`; set `894bfd68424c`.
+Signal close 1.06 (reference 0.41); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): QH 3.49, AWX 2.82, JUNS 4.11, ASRV 4.8, ATTT 3.41.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -104,11 +104,11 @@ Twins (band+liq+mom+dd): SIEB 1.955, PLUR 1.07, XBIT 2.02, AMS 1.07, AUXX 4.095.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SPPL (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-SPPL` (PASS), bound to ledger record `9165623a858c`; set `863d59b6b91f`.
-Signal close 2.86 (reference 2.13); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): THH 2.23, JUNS 3.75, GRCE 2.17, CVV 4.56, CLDI 1.01.
+### US YDDL (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-YDDL` (PASS), bound to ledger record `363108011e97`; set `7bcae234d9b0`.
+Signal close 1.33 (reference 0.8); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): MOGU 2.07, AIRI 3.1, AMBO 2.2166, SAGT 1.045, LUD 4.16.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -124,11 +124,11 @@ Twins (band+liq+mom+dd): THH 2.23, JUNS 3.75, GRCE 2.17, CVV 4.56, CLDI 1.01.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US MRNO (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-MRNO` (PASS), bound to ledger record `63470b2436b4`; set `8c31d01d75e5`.
-Signal close 0.203 (reference 0.15); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): BEEM 0.5944, CABR 0.569, RNTX 0.5442, ESLA 0.4599, FGL 0.6995.
+### US RMSG (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-RMSG` (PASS), bound to ledger record `0978f4fa39b5`; set `88ca4bf10228`.
+Signal close 0.1762 (reference 0.09); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): BRNX 0.6757, AMST 0.34925, USBC 0.3142, FCHL 0.7001, MYSE 0.6104.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -144,11 +144,11 @@ Twins (band+liq+mom+dd): BEEM 0.5944, CABR 0.569, RNTX 0.5442, ESLA 0.4599, FGL 
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US CTW (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-CTW` (PASS), bound to ledger record `a1cb266bd5e1`; set `e64f31bececd`.
-Signal close 1.69 (reference 1.02); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): SMSI 2.18, NEUP 2.89, TKLF 1.78, WVVI 1.75, TXMD 1.9.
+### US FOFO (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-FOFO` (PASS), bound to ledger record `e766dd63ba94`; set `a5cc52742067`.
+Signal close 0.1386 (reference 0.101); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): OGI 0.5335, CBUS 0.566, HAIN 0.079, CVRX 0.52, ELTX 0.8085.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -164,11 +164,11 @@ Twins (band+liq+mom+dd): SMSI 2.18, NEUP 2.89, TKLF 1.78, WVVI 1.75, TXMD 1.9.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US TMDE (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-TMDE` (PASS), bound to ledger record `969a217db711`; set `f5411212174d`.
-Signal close 0.65 (reference 0.48); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): YTRA 0.99, FBDT 0.9917, CETY 0.94, CLPS 0.95, DXLG 0.4968.
+### US WTF (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-WTF` (PASS), bound to ledger record `f926014ff409`; set `53b2db1daadf`.
+Signal close 1.59 (reference 0.727); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): VIOT 1.04, ZYMX 2.37, CXAI 1.3, GAME 1.5, FIEE 2.2.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -184,11 +184,11 @@ Twins (band+liq+mom+dd): YTRA 0.99, FBDT 0.9917, CETY 0.94, CLPS 0.95, DXLG 0.49
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US COOT (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-COOT` (PASS), bound to ledger record `38b0aea55dc7`; set `082f051e7020`.
-Signal close 1.66 (reference 1.04); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): HBNB 4.98, RAVE 2.3, JF 1.05, QH 3.71, AENT 4.75.
+### US YRD (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-YRD` (PASS), bound to ledger record `7c3845812633`; set `09134246ca0e`.
+Signal close 0.411 (reference 0.301); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): BAOS 0.144, HDRN 0.2141, AACG 0.4972, RMCF 0.6502, GTEC 0.376.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -204,11 +204,11 @@ Twins (band+liq+mom+dd): HBNB 4.98, RAVE 2.3, JF 1.05, QH 3.71, AENT 4.75.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US RFL (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-RFL` (PASS), bound to ledger record `7a218e3f594d`; set `71132f2709d6`.
-Signal close 1.17 (reference 0.883); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): SWAG 1.47, FOXX 2.12, AUXX 4.095, TCRT 2.78, SIEB 1.955.
+### US TAOP (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-TAOP` (PASS), bound to ledger record `8b9f334c09f0`; set `6fb64e681b3c`.
+Signal close 0.2804 (reference 0.2); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): MTNB 0.9064, AGMH 0.5177, RNTX 0.5117, HIT 0.507, GOAI 0.606.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -224,11 +224,11 @@ Twins (band+liq+mom+dd): SWAG 1.47, FOXX 2.12, AUXX 4.095, TCRT 2.78, SIEB 1.955
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SXTC (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-SXTC` (PASS), bound to ledger record `dca1c581d833`; set `5b699f15d717`.
-Signal close 0.788 (reference 0.411); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): BIRD 0.9381, NPWR 0.6619, HUBC 0.101, MNTK 0.6891, PDSB 0.444.
+### US VAI (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-VAI` (PASS), bound to ledger record `ce3ca0bc19c5`; set `d2d33ba6134e`.
+Signal close 3.76 (reference 2.75); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): JF 1.015, IH 1.32, INEO 2.87, LXEH 2.61, THH 2.79.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -244,11 +244,11 @@ Twins (band+liq+mom+dd): BIRD 0.9381, NPWR 0.6619, HUBC 0.101, MNTK 0.6891, PDSB
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US UCAR (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-UCAR` (PASS), bound to ledger record `47ab3362ef73`; set `f0040eed8fb7`.
-Signal close 6.92 (reference 4.05); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): JOB 7.54, HNNA 10.055, AAPG 15.98, BHV 12.925, FDSB 17.75.
+### US CSAI (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-CSAI` (PASS), bound to ledger record `ccbd0d752ee9`; set `a719bac6ec3d`.
+Signal close 4.07 (reference 2.58); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): TUSK 3.3, EVO 1.705, GLBS 3.51, GGT 3.76, FEAM 3.95.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -264,11 +264,11 @@ Twins (band+liq+mom+dd): JOB 7.54, HNNA 10.055, AAPG 15.98, BHV 12.925, FDSB 17.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US BODI (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-BODI` (PASS), bound to ledger record `4719f24aa3e5`; set `92fb9d6107a5`.
-Signal close 2.9 (reference 1.965); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): TORO 3.525, WOK 1.15, ADVB 1.48, GFAI 2.775, ATCX 1.6501.
+### US OWLS (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-OWLS` (PASS), bound to ledger record `627c57cb7c4e`; set `98ef5a694630`.
+Signal close 0.597 (reference 0.4); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): BENF 0.6346, AUST 0.5026, ALZN 0.6226, NXL 0.565, BRNX 0.6757.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -284,11 +284,11 @@ Twins (band+liq+mom+dd): TORO 3.525, WOK 1.15, ADVB 1.48, GFAI 2.775, ATCX 1.650
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US MWG (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-MWG` (PASS), bound to ledger record `f6971ffd1fd8`; set `3728a48b1a1b`.
-Signal close 2.09 (reference 1.465); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): JF 1.05, GRCE 2.17, THH 2.23, CMMB 1.56, CVV 4.56.
+### US AUC (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-AUC` (PASS), bound to ledger record `d727ebddbabe`; set `a4b324b15476`.
+Signal close 2.45 (reference 1.47); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): LND 2.67, FGC 3.75, STAK 1.14, JDZG 1.27, TTGT 1.68.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -304,11 +304,11 @@ Twins (band+liq+mom+dd): JF 1.05, GRCE 2.17, THH 2.23, CMMB 1.56, CVV 4.56.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US GVAI (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-GVAI` (PASS), bound to ledger record `c0b7c910adff`; set `758613a9ecea`.
-Signal close 6.14 (reference 4.46); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): ENTA 8.48, RNAC 5.28, PTHS 6.78, SDHC 7.14, PAMT 8.07.
+### US RFL (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-RFL` (PASS), bound to ledger record `36c0252ed71d`; set `344090e76933`.
+Signal close 1.58 (reference 1.17); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): LXEH 2.61, MOGU 2.07, DAIO 3.08, FLX 2.225, INEO 2.87.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -324,11 +324,11 @@ Twins (band+liq+mom+dd): ENTA 8.48, RNAC 5.28, PTHS 6.78, SDHC 7.14, PAMT 8.07.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US FFR (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-FFR` (PASS), bound to ledger record `c79f985273d0`; set `00990c7977e8`.
-Signal close 1.06 (reference 0.715); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): LNSR 4.42, SKIL 3.94, TAOX 1.72, LTRX 3.86, TII 1.7.
+### US LNKS (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-LNKS` (PASS), bound to ledger record `500e890f2b25`; set `e0c6a6733f20`.
+Signal close 1.02 (reference 0.62); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): CLRB 1.07, TORO 3.615, USIO 1.92, SYPR 1.31, CMCM 1.75.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -344,11 +344,11 @@ Twins (band+liq+mom+dd): LNSR 4.42, SKIL 3.94, TAOX 1.72, LTRX 3.86, TII 1.7.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US XRX (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-XRX` (PASS), bound to ledger record `b3ff2737064d`; set `25d1d685f3c3`.
-Signal close 1.77 (reference 1.31); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): RXT 1.98, MDXG 3.34, LAR 3.67, UROY 2.5, GLAS 1.2.
+### US FLD (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-FLD` (PASS), bound to ledger record `b67db56f5e5e`; set `75288e6c32f4`.
+Signal close 14.95 (reference 11.22); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): BHV 12.6087, FJDI 10, SRL 5.55, LGL 6.9, CVU 5.18.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -364,11 +364,11 @@ Twins (band+liq+mom+dd): RXT 1.98, MDXG 3.34, LAR 3.67, UROY 2.5, GLAS 1.2.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SNWV (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-SNWV` (PASS), bound to ledger record `01b8f0d2282d`; set `334aaa193e7c`.
-Signal close 1.38 (reference 0.97); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): DWSN 1.27, BVC 3.14, POM 1.57, YHC 1.29, LABT 2.751.
+### US ENRD (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-ENRD` (PASS), bound to ledger record `9279ae3f2d2f`; set `f9c23eef9d08`.
+Signal close 0.7999 (reference 0.42); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): MVST 0.2607, HAIN 0.079, SRXH 0.3539, NAK 0.28, NMRA 0.2021.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -384,11 +384,11 @@ Twins (band+liq+mom+dd): DWSN 1.27, BVC 3.14, POM 1.57, YHC 1.29, LABT 2.751.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US ENRD (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-ENRD` (PASS), bound to ledger record `81ef05bbbf9d`; set `e3f9e1a95b17`.
-Signal close 0.42 (reference 0.3); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): CATX 0.7365, CBUS 0.6005, POLA 0.2402, TRX 0.7278, NPWR 0.6619.
+### US AHMA (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-AHMA` (PASS), bound to ledger record `bd0d57251b9f`; set `626e70252e81`.
+Signal close 1 (reference 0.72); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): FLYX 0.98, BRLS 0.9395, RCON 0.9601, CRGO 0.681, LZMH 0.856.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -404,11 +404,11 @@ Twins (band+liq+mom+dd): CATX 0.7365, CBUS 0.6005, POLA 0.2402, TRX 0.7278, NPWR
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US RPGL (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-RPGL` (PASS), bound to ledger record `e3178180965b`; set `671fdfc00f98`.
-Signal close 29.81 (reference 22.71); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom): MAAS 20.33, SIF 31.83, ESP 42.5, CCEC 20.69, VTVT 20.6.
+### US MMA (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-MMA` (PASS), bound to ledger record `fa01a1c30688`; set `531fcc6e73ce`.
+Signal close 0.3056 (reference 0.235); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): CRGO 0.681, MATH 0.9169, FLYX 0.98, GXAI 0.371, MREO 0.3002.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -424,11 +424,11 @@ Twins (band+liq+mom): MAAS 20.33, SIF 31.83, ESP 42.5, CCEC 20.69, VTVT 20.6.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US SCAG (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-SCAG` (PASS), bound to ledger record `837f11dec226`; set `0b3f040f89fa`.
-Signal close 1.65 (reference 1.18); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): RML 3.31, WCT 4.23, DTST 2.32, HTT 1.44, ADVB 1.48.
+### US BXBL (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-BXBL` (PASS), bound to ledger record `0401d9c49c1b`; set `27b4e9eb683f`.
+Signal close 0.7185 (reference 0.49); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): MEDS 0.5, GANX 0.7124, WNW 0.883, HAIN 0.079, SRFM 0.3651.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -444,11 +444,11 @@ Twins (band+liq+mom+dd): RML 3.31, WCT 4.23, DTST 2.32, HTT 1.44, ADVB 1.48.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US FLX (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-FLX` (PASS), bound to ledger record `815c60b06561`; set `4e241ff375ab`.
-Signal close 2.27 (reference 1.64); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): THCH 1.355, ASRV 4.77, BMMX 3.13, BMHL 4.29, EDTK 1.04.
+### US SUNE (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-SUNE` (PASS), bound to ledger record `a3ee617e76cc`; set `350ad177714b`.
+Signal close 0.8876 (reference 0.67); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): MKDW 0.7399, MTVA 0.529, TWAV 0.834, FRGT 0.749, WXM 0.852.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -464,11 +464,51 @@ Twins (band+liq+mom+dd): THCH 1.355, ASRV 4.77, BMMX 3.13, BMHL 4.29, EDTK 1.04.
 
 Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
 
-### US NIVF (2026-12-28) - sealed 2026-12-28T23:20:24Z, cutoff 2026-12-29T13:30:00Z
-Decision `SCAN-US-2026-12-28-G2_RET30-NIVF` (PASS), bound to ledger record `c650651e2f70`; set `5eef3300e37a`.
-Signal close 1.46 (reference 0.007); entry: the next session's opening print.
-Tag: 20 flags today vs trailing median 22.5 -> hot_day = False.
-Twins (band+liq+mom+dd): BBCI 3.64, BESS 2.51, FRMM 3.15, MOVE 3.87, SY 1.98.
+### US NCT (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-NCT` (PASS), bound to ledger record `4d923c83c812`; set `53517ca26279`.
+Signal close 11.41 (reference 8.42); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): GUER 8.95, AUDC 10.68, BOOM 9.3, MYPS 6.445, GF 10.12.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.154 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.283 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.089 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.326 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.198 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### US YAAS (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-YAAS` (PASS), bound to ledger record `ac4630451272`; set `7b20c7f26c80`.
+Signal close 5.37 (reference 4.02); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): INGN 6.23, AP 7.14, AIFU 12.9, NCZ 12.88, MTLS 6.34.
+
+| Statement | Prior | Resolves with |
+|---|---:|---|
+| RUN30_5: a close in s+1..s+5 is >= 1.30 x the signal close | 0.154 | BASE5 |
+| FADE10_5: the BASE5 net return is <= -0.10 | 0.403 | BASE5 |
+| GAIN0_5: the BASE5 net return is > 0 | 0.425 | BASE5 |
+| BEATS_TWINS_5: the BASE5 net return exceeds the median BASE5 net return of the twins that traded | 0.500 | BASE5 |
+| RUN30_20: a close in s+1..s+20 is >= 1.30 x the signal close | 0.283 | PATH20 |
+| DOUBLE_20: a close in s+1..s+20 is >= 2.00 x the signal close | 0.089 | PATH20 |
+| DOWN10_1: the close of s+1 is <= 0.90 x the signal close | 0.326 | NEXT1 |
+| UP10_1: the close of s+1 is >= 1.10 x the signal close | 0.198 | NEXT1 |
+| BEATS_TWINS_1: the s+1 close over the signal close exceeds the median of the twins' (at least 3 twins with a bar at s+1) | 0.500 | NEXT1 |
+
+Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside twins); windows BASE5, PATH20, NEXT1.
+
+### US AMBX (2026-12-29) - sealed 2026-12-29T23:00:09Z, cutoff 2026-12-30T13:30:00Z
+Decision `SCAN-US-2026-12-29-G2_RET30-AMBX` (PASS), bound to ledger record `7176a7230322`; set `a8c86fd94ee4`.
+Signal close 15.5 (reference 0.987); entry: the next session's opening print.
+Tag: 22 flags today vs trailing median 22.5 -> hot_day = False.
+Twins (band+liq+mom+dd): THW 13.19, TZOO 6.95, BARK 9.36, ELC 18.23, RSVR 11.66.
 
 | Statement | Prior | Resolves with |
 |---|---:|---|
@@ -608,44 +648,44 @@ Plan: BASE5 (the frozen plan: the validated harness plan, prospectively, beside 
 
 | Set | Window | Status | Candidate | Net | Twins mean | Diff | Cone (candidate / twins' rate) |
 |---|---|---|---|---:|---:|---:|---|
-| US-2026-11-27-G2_RET30-NXAT | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.33, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-AEHL | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.40, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-AMOD | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.40, DOUBLE_20=0/0.20 |
-| US-2026-11-27-G2_RET30-FOFO | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-RAYA | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.50, DOUBLE_20=0/0.50 |
-| US-2026-11-27-G2_RET30-MPU | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-SCLX | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.00, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-AIIO | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-BBCI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.60, DOUBLE_20=0/0.20 |
-| US-2026-11-27-G2_RET30-SPRC | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.25, DOUBLE_20=0/0.25 |
-| US-2026-11-27-G2_RET30-GOVX | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.40, DOUBLE_20=1/0.20 |
-| US-2026-11-27-G2_RET30-SIDU | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.40, DOUBLE_20=0/0.20 |
-| US-2026-11-27-G2_RET30-ECX | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.33, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-WXM | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-HUDI | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-FISN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.20 |
-| US-2026-11-27-G2_RET30-GMEX | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.00 |
-| US-2026-11-27-G2_RET30-YAAS | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.33, DOUBLE_20=0/0.33 |
-| US-2026-11-27-G2_RET30-SGLY | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| US-2026-12-24-G2_RET30-FBLG | NEXT1 | UNRESOLVABLE (recorded signal close 0.0316 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
-| US-2026-12-24-G2_RET30-SGLY | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.40 |
-| US-2026-12-24-G2_RET30-CLRB | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.40, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-24-G2_RET30-AXNX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-24-G2_RET30-BQ | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.50 |
-| US-2026-12-24-G2_RET30-TEAD | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=? |
-| US-2026-12-24-G2_RET30-WNW | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-24-G2_RET30-JUNS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-24-G2_RET30-TAOP | NEXT1 | UNRESOLVABLE (recorded signal close 0.2926 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
-| US-2026-12-24-G2_RET30-JDZG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-24-G2_RET30-RGP | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
-| US-2026-12-24-G2_RET30-NUCL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
-| US-2026-12-24-G2_RET30-REBN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.50 |
-| US-2026-12-24-G2_RET30-MWYN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
-| US-2026-12-24-G2_RET30-LGVN | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=0/0.60 |
-| US-2026-12-24-G2_RET30-RFL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1 |
-| US-2026-12-24-G2_RET30-CBUS | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=? |
-| CRYPTO-2026-12-08-G2_RET30-EDEN | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=1/0.20, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-12-08-G2_RET30-PORTAL | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.20, DOUBLE_20=0/0.20 |
-| CRYPTO-2026-12-08-G2_RET30-SNXXB | PATH20 | RESOLVED | PATH | n/a | n/a | n/a | RUN30_20=0/0.00, DOUBLE_20=0/0.00 |
-| CRYPTO-2026-12-22-G2_RET30-CYPHB | BASE5 | RESOLVED | TRADED | +19.99% | -7.37% | +27.36% | RUN30_5=0/0.00, FADE10_5=0/0.40, GAIN0_5=1/0.20, BEATS_TWINS_5=1/0.60 |
+| US-2026-12-18-G2_RET30-MOBX | BASE5 | RESOLVED | TRADED | -21.26% | +1.62% | -22.88% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
+| US-2026-12-18-G2_RET30-ZDGE | BASE5 | RESOLVED | TRADED | -5.26% | +1.27% | -6.53% | RUN30_5=0/0.00, FADE10_5=0/0.20, GAIN0_5=0/0.20, BEATS_TWINS_5=0/0.60 |
+| US-2026-12-18-G2_RET30-EUDA | BASE5 | RESOLVED | TRADED | -6.41% | -2.70% | -3.70% | RUN30_5=1/0.00, FADE10_5=0/0.20, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| US-2026-12-18-G2_RET30-TVGN | BASE5 | RESOLVED | TRADED | -38.59% | +4.23% | -42.82% | RUN30_5=0/0.00, FADE10_5=1/0.00, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
+| US-2026-12-18-G2_RET30-CABO | BASE5 | UNRESOLVABLE (no bars for the name in the scoring pull) |  | n/a | n/a | n/a |  |
+| US-2026-12-18-G2_RET30-PARA | BASE5 | RESOLVED | TRADED | -4.15% | +10.33% | -14.48% | RUN30_5=0/0.20, FADE10_5=0/0.40, GAIN0_5=0/0.60, BEATS_TWINS_5=0/0.60 |
+| US-2026-12-18-G2_RET30-TRVG | BASE5 | RESOLVED | TRADED | +7.35% | +3.17% | +4.18% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.80, BEATS_TWINS_5=1/0.40 |
+| US-2026-12-18-G2_RET30-ARAI | BASE5 | RESOLVED | TRADED | -5.95% | -12.35% | +6.40% | RUN30_5=0/0.00, FADE10_5=0/0.60, GAIN0_5=0/0.20, BEATS_TWINS_5=1/0.60 |
+| US-2026-12-18-G2_RET30-NWCL | BASE5 | RESOLVED | TRADED | +1.20% | +6.12% | -4.91% | RUN30_5=0/0.25, FADE10_5=0/0.25, GAIN0_5=1/0.50, BEATS_TWINS_5=0/0.50 |
+| US-2026-12-18-G2_RET30-YSS | BASE5 | RESOLVED | TRADED | -0.50% | +1.16% | -1.66% | RUN30_5=0/0.20, FADE10_5=0/0.20, GAIN0_5=0/0.40, BEATS_TWINS_5=1/0.40 |
+| US-2026-12-18-G2_RET30-JLHL | BASE5 | RESOLVED | TRADED | -24.49% | -4.73% | -19.76% | RUN30_5=0/0.00, FADE10_5=1/0.20, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| US-2026-12-18-G2_RET30-AIFC | BASE5 | RESOLVED | TRADED | -32.19% | -12.08% | -20.11% | RUN30_5=0/0.00, FADE10_5=1/0.60, GAIN0_5=0/0.00, BEATS_TWINS_5=0/0.40 |
+| US-2026-12-18-G2_RET30-HIT | BASE5 | UNRESOLVABLE (recorded signal close 0.2974 does not reconcile with the scoring bars (rtol 0.001)) |  | n/a | n/a | n/a |  |
+| US-2026-12-18-G2_RET30-BESS | BASE5 | RESOLVED | TRADED | -15.39% | -5.45% | -9.94% | RUN30_5=0/0.00, FADE10_5=1/0.40, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.60 |
+| US-2026-12-18-G2_RET30-CVRX | BASE5 | RESOLVED | TRADED | -11.63% | -10.82% | -0.80% | RUN30_5=0/0.00, FADE10_5=1/0.67, GAIN0_5=0/0.33, BEATS_TWINS_5=1/0.33 |
+| US-2026-12-18-G2_RET30-FXHO | BASE5 | RESOLVED | TRADED | -53.56% | -4.98% | -48.58% | RUN30_5=0/0.20, FADE10_5=1/0.20, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| US-2026-12-18-G2_RET30-PODC | BASE5 | RESOLVED | TRADED | -3.33% | -7.30% | +3.97% | RUN30_5=0/0.20, FADE10_5=0/0.20, GAIN0_5=0/0.00, BEATS_TWINS_5=1/0.60 |
+| US-2026-12-18-G2_RET30-CITR | BASE5 | RESOLVED | TRADED | -21.58% | -5.94% | -15.64% | RUN30_5=0/0.00, FADE10_5=1/0.60, GAIN0_5=0/0.40, BEATS_TWINS_5=0/0.40 |
+| US-2026-12-18-G2_RET30-BGDE | BASE5 | RESOLVED | TRADED | -23.79% | -4.30% | -19.50% | RUN30_5=0/0.00, FADE10_5=1/0.50, GAIN0_5=0/0.25, BEATS_TWINS_5=0/0.50 |
+| US-2026-12-18-G2_RET30-PASW | BASE5 | RESOLVED | TRADED | +3.95% | -2.71% | +6.67% | RUN30_5=0/0.00, FADE10_5=0/0.00, GAIN0_5=1/0.20, BEATS_TWINS_5=1/0.40 |
+| US-2026-12-28-G2_RET30-BDAI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1 |
+| US-2026-12-28-G2_RET30-SPPL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.40, BEATS_TWINS_1=0/0.60 |
+| US-2026-12-28-G2_RET30-MRNO | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| US-2026-12-28-G2_RET30-CTW | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-12-28-G2_RET30-TMDE | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1 |
+| US-2026-12-28-G2_RET30-COOT | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| US-2026-12-28-G2_RET30-RFL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1 |
+| US-2026-12-28-G2_RET30-SXTC | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-12-28-G2_RET30-UCAR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=1/0.40 |
+| US-2026-12-28-G2_RET30-BODI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1/0.60 |
+| US-2026-12-28-G2_RET30-MWG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.20, BEATS_TWINS_1=1/0.40 |
+| US-2026-12-28-G2_RET30-GVAI | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| US-2026-12-28-G2_RET30-FFR | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.20, UP10_1=0/0.20, BEATS_TWINS_1=0/0.40 |
+| US-2026-12-28-G2_RET30-XRX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| US-2026-12-28-G2_RET30-SNWV | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=0/0.20, BEATS_TWINS_1=1/0.40 |
+| US-2026-12-28-G2_RET30-ENRD | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.00, UP10_1=1/0.00, BEATS_TWINS_1=1 |
+| US-2026-12-28-G2_RET30-RPGL | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.20, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
+| US-2026-12-28-G2_RET30-SCAG | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.40 |
+| US-2026-12-28-G2_RET30-FLX | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=0/0.50, UP10_1=0/0.00, BEATS_TWINS_1=1/0.50 |
+| US-2026-12-28-G2_RET30-NIVF | NEXT1 | RESOLVED | PATH | n/a | n/a | n/a | DOWN10_1=1/0.00, UP10_1=0/0.00, BEATS_TWINS_1=0/0.60 |
 
