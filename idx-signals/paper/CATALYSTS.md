@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:37:33Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:50:04Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -30,7 +30,7 @@ Sets 158 over 34 signal sessions; events seen: SEALED 158, SKIP_REPEAT_90D 135, 
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
-Sets 401 over 26 signal sessions; events seen: SEALED 401, SKIP_NOT_IN_UNIVERSE 27, SKIP_NOT_PURCHASE 22977, SKIP_LATE 300, SKIP_NO_TICKER 23, SKIP_NOT_OPERATING 23, SKIP_REPEAT_90D 227; coverage gaps 1.
+Sets 401 over 26 signal sessions; events seen: SEALED 401, SKIP_NOT_IN_UNIVERSE 27, SKIP_NOT_PURCHASE 22977, SKIP_LATE 300, SKIP_NO_TICKER 23, SKIP_NOT_OPERATING 23, SKIP_REPEAT_90D 227; coverage gaps 2.
 - MEAN (signed edge over the twins) -0.17% over 321 pairs: **FAIL (futility) at the n>=240 look**
 - WIN_RATE 160 of 321 (49.8%): **FAIL (futility) at the n>=240 look**
 
