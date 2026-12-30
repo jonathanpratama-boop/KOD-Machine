@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:34:10Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:34:30Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 95 over 32 signal sessions; events seen: SEALED 95; coverage gaps 0.
+Sets 97 over 33 signal sessions; events seen: SEALED 97; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 5 distinct entry week(s).
 - MEAN (signed edge over the twins) -14.09% over 21 pairs: **accumulating (no look reached)**
 - WIN_RATE 10 of 21 (47.6%): **accumulating (no look reached)**
-- Classes: ABSTAIN 49, FIRE 46
+- Classes: ABSTAIN 49, FIRE 48
 - Descriptive H20_ABSTAIN: -4.19% over 21 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,20 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 833 tags: 216 true, 3 unknown.
 
 ## Latest sets
-
-### FORM4_SHARP MITT (TPG Mortgage Investment Trust, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4_SHARP-0001628280-26-081305`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.12 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001628280-26-081305` by Smith Nicholas P (Chief Investment Officer); purchases USD 792,756; top executive no; holding up +109.8%.
-Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001628280-26-081305.
-Twins (band+liq+mom+dd): SIDU 1.02, TBLA 1.98, ASPN 4.48, WRD 3.06, SGML 3.98, ASM 3.93, KOPN 2.75, NXH 1.19, GILT 4.96, SATL 2.63, VRRM 1.68, ITRG 1.47, XXI 4.18, TWI 4.58, SLDP 1.41, INDI 1.63, EGY 4.64, DUOT 2.78, VUZI 1.26, USAS 2.15.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
-
-### SEC13D MFA (MFA FINANCIAL, INC.) - accepted 2026-12-29T12:49:27-05:00, sealed 2026-12-29T23:10:08Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-SEC13D-0000904853-26-000009`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 6.65 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
-Filing `0000904853-26-000009` by Amster Howard; Item 4 intent words: board, merger, acquisition, director.
-Coverage **FIRE**; pre-entry move +1.53%, market value USD 672.0M, dilution filings 0.
-Twins (band+liq+mom+dd): ORC 5.29, DX 10.08, CALY 17.17, LBTYK 12.03, GTN 8.43.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12.
 
 ### SEC13D JOUT (JOHNSON OUTDOORS INC) - accepted 2026-12-29T16:08:25-05:00, sealed 2026-12-29T23:10:08Z, cutoff 2026-12-30T14:15:00Z
 Set `CAT-SEC13D-0000807249-26-000111`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 26.03 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
@@ -213,4 +199,18 @@ Filing `0001193125-26-515404` by Plancton; Item 4 intent words: board, director.
 Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
 Twins (band+liq+mom+dd): ALOY 5.11, MUX 9.92, ADIG 10.14, FRNM 10.87, NAVI 6.08.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.41; RUN30_20 p=0.11.
+
+### SEC13D_V2 APO (Apollo Global Management, Inc.) - accepted 2026-12-30T16:47:58-05:00, sealed 2026-12-30T23:34:27Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D_V2-0000950142-26-003394`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 114.14 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000950142-26-003394` by Stockholders Agreement ProxyCo LLC; cover page max 13.35% of class; strong intent: nominate, proxy; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 67,392.0M from XBRL; parent CAT-SEC13D-0000950142-26-003394.
+Twins (band+liq+mom+dd): AMP 473.82, VRTX 513.85, SUNB 80.72, MKC 46.67, HST 24.17, CVCO 643.23, ATO 164.58, TRV 385.44, MKL 1882.14, SNA 348.15, DXCM 82.01, COO 58.32, SONY 26.39, XEL 78.84, OGE 49.85, LNT 70.23, EPAM 159.65, XMTR 115.06, J 143.87, KHC 23.98.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 PSQL (Pasqal Holding SA) - accepted 2026-12-30T16:53:16-05:00, sealed 2026-12-30T23:34:27Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D_V2-0001193125-26-515404`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 5.22 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001193125-26-515404` by Plancton; cover page max 10.5% of class; strong intent: none; Item 5(c): 0 price(s).
+Coverage **FIRE**; market value USD 1,105.2M from COVER_PAGE; parent CAT-SEC13D-0001193125-26-515404.
+Twins (band+liq+mom+dd): ALOY 5.11, MUX 9.92, ADIG 10.14, FRNM 10.87, NAVI 6.08, TSSI 5.44, MNTN 5.84, HMH 13.23, CDNL 5.9, CMCL 17.56, LPTH 6.78, BVS 10.62, PBYI 7.55, FUBO 5.67, APPS 7.73, ABX 6.25, SUPV 5.41.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
