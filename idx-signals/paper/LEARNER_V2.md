@@ -2,8 +2,8 @@
 
 Judged against a climatology twin of itself (how often each statement comes true per family), on skill statements only: beating the twins, the stated catalyst happening, both, and the stock's own pump, dump or pump and dump (each only when most of its twins did not make the same move). A call is right only when its whole thesis came true. Confidence opens only when a time-uniform lower bound on its weekly forward gain is above zero and the last half-year still shows skill.
 
-- As of 2026-12-30T00:26:10Z: 2080 forecasts sealed, 7051 forward-scored pairs
-- Coverage: 2042 of 2042 sets due since the first forecast; forecasts without an external timestamp: 0
+- As of 2026-12-30T23:04:12Z: 2083 forecasts sealed, 7057 forward-scored pairs
+- Coverage: 2080 of 2080 sets due since the first forecast; forecasts without an external timestamp: 0
 - Claim (raw beats the anchor, Brier gain per 4-week block, overlap-robust t): 5317 pairs, 2 blocks, t -1.59: **accumulating (no look reached)**
 
 | Gate (kind/horizon) | Earned confidence (alpha) | Observations | Mean gain | Proof (lower bound) | Recent lower bound |
@@ -49,8 +49,8 @@ Judged against a climatology twin of itself (how often each statement comes true
 | SPEC_CRYPTO:PUMP_AND_DUMP_5 | 52.0 | 0.02 | 0.0204 | 0.0205 | 0.0204 |
 | SPEC_IDX:BEATS_TWINS_5 | 78.0 | 0.35 | 0.2331 | 0.2369 | 0.2331 |
 | SPEC_IDX:DUMP10_5 | 78.0 | 0.41 | 0.2654 | 0.2782 | 0.2654 |
-| SPEC_IDX:PUMP100_20 | 89.0 | 0.02 | 0.2360 | 0.2365 | 0.2360 |
-| SPEC_IDX:PUMP30_20 | 89.0 | 0.22 | 0.2495 | 0.2398 | 0.2495 |
+| SPEC_IDX:PUMP100_20 | 92.0 | 0.02 | 0.2287 | 0.2293 | 0.2287 |
+| SPEC_IDX:PUMP30_20 | 92.0 | 0.22 | 0.2418 | 0.2325 | 0.2418 |
 | SPEC_IDX:PUMP30_5 | 105.0 | 0.15 | 0.1268 | 0.1160 | 0.1268 |
 | SPEC_IDX:PUMP_AND_DUMP_5 | 78.0 | 0.00 | 0.0014 | 0.0014 | 0.0014 |
 | SPEC_US:BEATS_TWINS_5 | 561.0 | 0.37 | 0.2381 | 0.2404 | 0.2381 |
@@ -62,7 +62,7 @@ Judged against a climatology twin of itself (how often each statement comes true
 
 Calls (forward): shadow_BACK n 84.0: hit 0.38 vs anchor 0.31, theses {'market_made_it': 3, 'partly': 38, 'right': 32, 'wrong': 11} ({'hit': 32, 'miss': 52}); shadow_AVOID n 39.0: hit 0.85 vs anchor 0.71, theses {'right': 33, 'wrong': 6} ({'hit': 33, 'miss': 6})
 
-Reliability (raw): 0.0+ n 886: said 0.04, happened 0.03; 0.1+ n 608: said 0.15, happened 0.17; 0.2+ n 1203: said 0.25, happened 0.13; 0.3+ n 719: said 0.35, happened 0.34; 0.4+ n 1753: said 0.47, happened 0.28; 0.5+ n 1763: said 0.53, happened 0.25; 0.6+ n 107: said 0.64, happened 0.44; 0.7+ n 12: said 0.73, happened 0.42
+Reliability (raw): 0.0+ n 886: said 0.04, happened 0.03; 0.1+ n 614: said 0.15, happened 0.17; 0.2+ n 1203: said 0.25, happened 0.13; 0.3+ n 719: said 0.35, happened 0.34; 0.4+ n 1753: said 0.47, happened 0.28; 0.5+ n 1763: said 0.53, happened 0.25; 0.6+ n 107: said 0.64, happened 0.44; 0.7+ n 12: said 0.73, happened 0.42
 
 ## What it believes now
 
@@ -72,5 +72,5 @@ Reliability (raw): 0.0+ n 886: said 0.04, happened 0.03; 0.1+ n 608: said 0.15, 
 - **MECHANISM (SEC13D_V2:MECH_13DA_UP_60)**: distance from the 60-session high, in the call's direction -0.000 (sd 0.248); 20-session move in the call's direction +0.000 (sd 0.248); volume against its 20-session median +0.000 (sd 0.250); 5-session move in the call's direction -0.000 (sd 0.249); close near the day's high, in the call's direction -0.000 (sd 0.249); signal-day move in the call's direction +0.000 (sd 0.250); traded value (liquidity) -0.000 (sd 0.250); stake size (% of class) -0.000 (sd 0.250)
 - **TRIANGULATED (FORM4_SHARP:TRIANGULATED)**: traded value (liquidity) -0.216 (sd 0.133); purchase size -0.086 (sd 0.173); distance from the 60-session high, in the call's direction -0.081 (sd 0.189); volume against its 20-session median +0.047 (sd 0.166); a top executive bought +0.043 (sd 0.198); days from trade to filing -0.047 (sd 0.245); 5-session move in the call's direction -0.033 (sd 0.182); several insiders on one filing +0.032 (sd 0.242)
 - **PATH DUMP (shared)**: traded value (liquidity) -0.114 (sd 0.108); volume against its 20-session median +0.102 (sd 0.109); signal-day move +0.131 (sd 0.162); 20-session move +0.089 (sd 0.117); purchase size -0.132 (sd 0.195); a recent dilution filing -0.146 (sd 0.227); a top executive bought +0.125 (sd 0.203); several insiders on one filing -0.144 (sd 0.241)
-- **PATH PUMP (shared)**: distance from the 60-session high -0.320 (sd 0.112); traded value (liquidity) -0.252 (sd 0.097); close near the day's high +0.218 (sd 0.138); signal-day move -0.209 (sd 0.154); 20-session move +0.123 (sd 0.095); purchase size +0.176 (sd 0.207); volume against its 20-session median -0.072 (sd 0.086); market value +0.091 (sd 0.222)
+- **PATH PUMP (shared)**: distance from the 60-session high -0.323 (sd 0.112); traded value (liquidity) -0.248 (sd 0.097); close near the day's high +0.217 (sd 0.138); signal-day move -0.204 (sd 0.154); 20-session move +0.122 (sd 0.095); purchase size +0.175 (sd 0.207); volume against its 20-session median -0.070 (sd 0.086); market value +0.091 (sd 0.222)
 - **PATH PUMP_AND_DUMP (shared)**: 20-session move +0.264 (sd 0.168); distance from the 60-session high -0.150 (sd 0.193); signal-day move +0.064 (sd 0.217); volume against its 20-session median +0.049 (sd 0.168); filed during the signal session +0.051 (sd 0.242); same-source events on the issuer in 90 days +0.049 (sd 0.243); 5-session move +0.034 (sd 0.181); traded value (liquidity) -0.031 (sd 0.173)
