@@ -1,12 +1,12 @@
 # Certified dump calls (shadow, beside LEARNER v2.4)
 
-Generated 2026-12-29T23:07:36Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
+Generated 2026-12-30T23:31:49Z from paper/learner_v3.jsonl and the registers. Method and history check: `research/CALL_CERT_v1` (the certificate held on 2023: 44 calls, right 70.5%). This report changes nothing in v2.4.
 
 ## The three plain answers
 
 - **What is predicted:** for a US stock that just closed +30% or more, that it closes at least 10% lower at the next session while most of its twins do not. A call is made only when the shadow score clears a bar certified by Learn then Test.
 - **What counts as success:** the calls are wrong at most half the time (certified level 50%, confidence 95%); the realised losing rate stays at or under it.
-- **Evidence so far:** 710 live forecasts, 108 calls, 47 wrong of 100 (47.0%); p that the true rate exceeds 50%: 0.758.
+- **Evidence so far:** 725 live forecasts, 111 calls, 48 wrong of 101 (47.5%); p that the true rate exceeds 50%: 0.725.
 
 ## The bar
 
@@ -18,28 +18,43 @@ Generated 2026-12-29T23:07:36Z from paper/learner_v3.jsonl and the registers. Me
 
 | Signal session | Ticker | Shadow score | Bar | Call | v2.4 raw | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | YRD | 0.388 | 0.554 | - | 0.379 | pending |
-| 2026-12-29 | YDDL | 0.487 | 0.554 | - | 0.437 | pending |
-| 2026-12-29 | YAAS | 0.492 | 0.554 | - | 0.404 | pending |
-| 2026-12-29 | WTF | 0.489 | 0.554 | - | 0.405 | pending |
-| 2026-12-29 | VAI | 0.351 | 0.554 | - | 0.231 | pending |
+| 2026-12-30 | WTF | 0.537 | 0.556 | - | 0.400 | pending |
+| 2026-12-30 | TVRD | 0.411 | 0.556 | - | 0.305 | pending |
+| 2026-12-30 | SMX | 0.342 | 0.556 | - | 0.396 | pending |
+| 2026-12-30 | SGLY | 0.461 | 0.556 | - | 0.393 | pending |
+| 2026-12-30 | PLUT | 0.435 | 0.556 | - | 0.444 | pending |
+| 2026-12-30 | OLOX | 0.598 | 0.556 | **DUMP** | 0.563 | pending |
+| 2026-12-30 | NWGL | 0.706 | 0.556 | **DUMP** | 0.669 | pending |
+| 2026-12-30 | MWG | 0.440 | 0.556 | - | 0.273 | pending |
+| 2026-12-30 | JLHL | 0.462 | 0.556 | - | 0.257 | pending |
+| 2026-12-30 | INTZ | 0.479 | 0.556 | - | 0.402 | pending |
+| 2026-12-30 | HSCS | 0.453 | 0.556 | - | 0.370 | pending |
+| 2026-12-30 | FLL | 0.362 | 0.556 | - | 0.326 | pending |
+| 2026-12-30 | DWTX | 0.398 | 0.556 | - | 0.327 | pending |
+| 2026-12-30 | DFLI | 0.680 | 0.556 | **DUMP** | 0.617 | pending |
+| 2026-12-30 | CYCU | 0.518 | 0.556 | - | 0.546 | pending |
+| 2026-12-29 | YRD | 0.388 | 0.554 | - | 0.379 | did not dump |
+| 2026-12-29 | YDDL | 0.487 | 0.554 | - | 0.437 | did not dump |
+| 2026-12-29 | YAAS | 0.492 | 0.554 | - | 0.404 | dumped |
+| 2026-12-29 | WTF | 0.489 | 0.554 | - | 0.405 | did not dump |
+| 2026-12-29 | VAI | 0.351 | 0.554 | - | 0.231 | did not dump |
 | 2026-12-29 | TAOP | 0.457 | 0.554 | - | 0.346 | pending |
 | 2026-12-29 | SUNE | 0.418 | 0.554 | - | 0.336 | pending |
-| 2026-12-29 | SEED | 0.474 | 0.554 | - | 0.289 | pending |
+| 2026-12-29 | SEED | 0.474 | 0.554 | - | 0.289 | did not dump |
 | 2026-12-29 | RMSG | 0.452 | 0.554 | - | 0.320 | pending |
-| 2026-12-29 | RFL | 0.392 | 0.554 | - | 0.252 | pending |
-| 2026-12-29 | OWLS | 0.461 | 0.554 | - | 0.390 | pending |
-| 2026-12-29 | NCT | 0.448 | 0.554 | - | 0.406 | pending |
+| 2026-12-29 | RFL | 0.392 | 0.554 | - | 0.252 | dumped |
+| 2026-12-29 | OWLS | 0.461 | 0.554 | - | 0.390 | dumped |
+| 2026-12-29 | NCT | 0.448 | 0.554 | - | 0.406 | dumped |
 | 2026-12-29 | MMA | 0.304 | 0.554 | - | 0.210 | pending |
-| 2026-12-29 | LNKS | 0.449 | 0.554 | - | 0.430 | pending |
+| 2026-12-29 | LNKS | 0.449 | 0.554 | - | 0.430 | dumped |
 | 2026-12-29 | FOFO | 0.350 | 0.554 | - | 0.302 | pending |
-| 2026-12-29 | FLD | 0.489 | 0.554 | - | 0.314 | pending |
-| 2026-12-29 | ENRD | 0.631 | 0.554 | **DUMP** | 0.521 | pending |
-| 2026-12-29 | CSAI | 0.547 | 0.554 | - | 0.375 | pending |
-| 2026-12-29 | BXBL | 0.356 | 0.554 | - | 0.282 | pending |
-| 2026-12-29 | AUC | 0.344 | 0.554 | - | 0.275 | pending |
-| 2026-12-29 | AMBX | 0.431 | 0.554 | - | 0.323 | pending |
-| 2026-12-29 | AHMA | 0.408 | 0.554 | - | 0.289 | pending |
+| 2026-12-29 | FLD | 0.489 | 0.554 | - | 0.314 | did not dump |
+| 2026-12-29 | ENRD | 0.631 | 0.554 | **DUMP** | 0.521 | did not dump |
+| 2026-12-29 | CSAI | 0.547 | 0.554 | - | 0.375 | dumped |
+| 2026-12-29 | BXBL | 0.356 | 0.554 | - | 0.282 | did not dump |
+| 2026-12-29 | AUC | 0.344 | 0.554 | - | 0.275 | did not dump |
+| 2026-12-29 | AMBX | 0.431 | 0.554 | - | 0.323 | did not dump |
+| 2026-12-29 | AHMA | 0.408 | 0.554 | - | 0.289 | did not dump |
 | 2026-12-28 | XRX | 0.381 | 0.554 | - | 0.324 | dumped |
 | 2026-12-28 | UCAR | 0.521 | 0.554 | - | 0.419 | did not dump |
 | 2026-12-28 | TMDE | 0.414 | 0.554 | - | 0.352 | did not dump |
