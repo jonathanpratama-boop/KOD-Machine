@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:03:55Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:34:10Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 97 (FIRE 37, ABSTAIN 60) over 33 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 97, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 17; coverage gaps 2.
+Sets 99 (FIRE 38, ABSTAIN 61) over 34 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 99, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 18; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,20 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### FORM4_SHARP CLDI (Calidi Biotherapeutics, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4_SHARP-0001493152-26-058526`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 1.01 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001493152-26-058526` by Leftwich Scott (director), Poma Eric E (Chief Executive Officer), Schoeneck James A (director); purchases USD 950,000; top executive yes; holding up +10102.0%.
-Coverage **ABSTAIN** (DILUTION_RECENT); dilution filings 1; routine owners 0 of 3; parent CAT-FORM4-0001493152-26-058526.
-Twins (band+liq+mom+dd): CVV 4.56, LXEH 2.52, PLYX 2.59, MTEK 2.99, HBNB 4.98, ABVC 1.0497, LANV 1.01, NTIP 1.54, AENT 4.75, IMRN 1.266, EHGO 4.23, EDTK 1.04, THCH 1.355, BMHL 4.29, MWC 1.67, QH 3.71, MB 4.92, BGLC 1.29, GURE 3.24, AMBO 2.24.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
-
-### FORM4_SHARP FCHL (Fitness Champs Holdings Ltd) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
-Set `CAT-FORM4_SHARP-0001493152-26-058540`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 0.6749 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
-Form 4 `0001493152-26-058540` by Lee Joyce Jue Hui (CEO & Director); purchases USD 72,800; top executive yes; holding up n/a.
-Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001493152-26-058540.
-Twins (band+liq+mom+dd): NXAT 0.2504, MRLN 0.5647, VENU 0.952, RANI 0.537, TRUG 0.5025, AIB 0.3641, GANX 0.731, RDZN 0.778, BIRD 0.9381, EMAT 0.6752, CURR 0.67, JELD 0.5491, SID 0.5551, QTEX 0.7447, ELTX 0.8012, AXG 0.1058, GLDG 0.5837, CRBU 0.284, CHGG 0.4722, GMM 0.8517.
-Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.29; RUN30_20 p=0.07; MECH_SECOND_BUY_20 p=0.51.
-
 ### FORM4_SHARP MITT (TPG Mortgage Investment Trust, Inc.) - filed 2026-12-28, sealed 2026-12-29T10:32:33Z, cutoff 2026-12-29T14:15:00Z
 Set `CAT-FORM4_SHARP-0001628280-26-081305`, scan `SCAN-US-2026-12-28-G2_RET30`; signal close 4.12 on 2026-12-28; entry: the entry session's opening print (2026-12-29). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
 Form 4 `0001628280-26-081305` by Smith Nicholas P (Chief Investment Officer); purchases USD 792,756; top executive no; holding up +109.8%.
@@ -213,4 +199,18 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): VSA 1.36, BJDX 1.41, MDBH 1.07, AEI 1.3117, ALP 1.8.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
+
+### SEC13D APO (Apollo Global Management, Inc.) - accepted 2026-12-30T16:47:58-05:00, sealed 2026-12-30T23:34:07Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D-0000950142-26-003394`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 114.14 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Filing `0000950142-26-003394` by Stockholders Agreement ProxyCo LLC; Item 4 intent words: board, acquisition, proxy, nominate, director.
+Coverage **FIRE**; pre-entry move +0.00%, market value USD 67,392.0M, dilution filings 0.
+Twins (band+liq+mom+dd): AMP 473.82, VRTX 513.85, SUNB 80.72, MKC 46.67, HST 24.17.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.41; RUN30_20 p=0.11.
+
+### SEC13D PSQL (Pasqal Holding SA) - accepted 2026-12-30T16:53:16-05:00, sealed 2026-12-30T23:34:07Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D-0001193125-26-515404`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 5.22 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Filing `0001193125-26-515404` by Plancton; Item 4 intent words: board, director.
+Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
+Twins (band+liq+mom+dd): ALOY 5.11, MUX 9.92, ADIG 10.14, FRNM 10.87, NAVI 6.08.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.41; RUN30_20 p=0.11.
 
