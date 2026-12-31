@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:31:52Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:32:28Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -36,11 +36,11 @@ Sets 404 over 27 signal sessions; events seen: SEALED 404, SKIP_NOT_IN_UNIVERSE 
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
-Sets 401 over 26 signal sessions; events seen: SEALED 401; coverage gaps 0.
+Sets 404 over 27 signal sessions; events seen: SEALED 404; coverage gaps 0.
 Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 192, FIRE 209
+- Classes: ABSTAIN 193, FIRE 211
 - Descriptive H20_FIRE: +0.37% over 175 pairs
 - Descriptive H20_ABSTAIN: -0.38% over 146 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,27 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 848 tags: 219 true, 3 unknown.
 
 ## Latest sets
-
-### SEC13D APO (Apollo Global Management, Inc.) - accepted 2026-12-30T16:47:58-05:00, sealed 2026-12-30T23:34:07Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D-0000950142-26-003394`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 114.14 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Filing `0000950142-26-003394` by Stockholders Agreement ProxyCo LLC; Item 4 intent words: board, acquisition, proxy, nominate, director.
-Coverage **FIRE**; pre-entry move +0.00%, market value USD 67,392.0M, dilution filings 0.
-Twins (band+liq+mom+dd): AMP 473.82, VRTX 513.85, SUNB 80.72, MKC 46.67, HST 24.17.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.41; RUN30_20 p=0.11.
-
-### SEC13D PSQL (Pasqal Holding SA) - accepted 2026-12-30T16:53:16-05:00, sealed 2026-12-30T23:34:07Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D-0001193125-26-515404`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 5.22 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Filing `0001193125-26-515404` by Plancton; Item 4 intent words: board, director.
-Coverage **ABSTAIN** (MV_UNKNOWN); pre-entry move +0.00%, market value n/a, dilution filings 0.
-Twins (band+liq+mom+dd): ALOY 5.11, MUX 9.92, ADIG 10.14, FRNM 10.87, NAVI 6.08.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.41; RUN30_20 p=0.11.
-
-### SEC13D_V2 APO (Apollo Global Management, Inc.) - accepted 2026-12-30T16:47:58-05:00, sealed 2026-12-30T23:34:27Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D_V2-0000950142-26-003394`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 114.14 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0000950142-26-003394` by Stockholders Agreement ProxyCo LLC; cover page max 13.35% of class; strong intent: nominate, proxy; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 67,392.0M from XBRL; parent CAT-SEC13D-0000950142-26-003394.
-Twins (band+liq+mom+dd): AMP 473.82, VRTX 513.85, SUNB 80.72, MKC 46.67, HST 24.17, CVCO 643.23, ATO 164.58, TRV 385.44, MKL 1882.14, SNA 348.15, DXCM 82.01, COO 58.32, SONY 26.39, XEL 78.84, OGE 49.85, LNT 70.23, EPAM 159.65, XMTR 115.06, J 143.87, KHC 23.98.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.43; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
 ### SEC13D_V2 PSQL (Pasqal Holding SA) - accepted 2026-12-30T16:53:16-05:00, sealed 2026-12-30T23:34:27Z, cutoff 2026-12-31T14:15:00Z
 Set `CAT-SEC13D_V2-0001193125-26-515404`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 5.22 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
@@ -213,4 +192,25 @@ Form 4 `0001434653-26-000010` (1 filing(s)) by Garcia Rodriguez Roberto (directo
 Coverage **FIRE**; purchases USD 79,574, owners 1, top executive no, lag 2 days.
 Twins (band+liq+mom+dd): SNDR 27.26, LFUS 387.82, SFBS 35.23, HTFL 43.18, BC 69.9.
 Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
+
+### FORM4_SHARP STRL (STERLING INFRASTRUCTURE, INC.) - filed 2026-12-30, sealed 2026-12-31T10:32:19Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4_SHARP-0000874238-26-000130`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 285.62 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0000874238-26-000130` by ROSE B ANDREW (director); purchases USD 296,607; top executive no; holding up +152.9%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0000874238-26-000130.
+Twins (band+liq+mom+dd): DINO 89.55, FIX 1174.53, CCJ 65.48, DY 174.19, SMTC 106.79, ENPH 21.63, CBRS 114.18, SNDK 85.55, MTSI 229.15, SFM 48.52, FN 335.39, PAAS 31.88, HOOD 70.28, FCX 50.03, TWLO 177.04, CAT 574.12, CLS 225.45, OSCR 24.38, AEIS 214.95, DOCN 79.5.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08; MECH_SECOND_BUY_20 p=0.51.
+
+### FORM4_SHARP VTS (Vitesse Energy, Inc.) - filed 2026-12-30, sealed 2026-12-31T10:32:19Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4_SHARP-0001400706-26-000013`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 13.07 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001400706-26-000013` by Henderson James P (Chief Financial Officer); purchases USD 131,700; top executive yes; holding up +4.9%.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001400706-26-000013.
+Twins (band+liq+mom+dd): MBUU 19.76, FVRR 6.95, FPI 9.47, AMCX 9.26, CNNE 16.13, SLDB 6.56, MATV 10.5, CPS 17.72, WBTN 8.69, SPIR 8.05, SWIM 8.26, MASS 9.6, HTLD 9.86, DBVT 8.48, OPRT 10.76, RES 5.53, WNC 11.19, OCSL 10.96, AVBC 19.53, GRFS 7.06.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08; MECH_SECOND_BUY_20 p=0.51.
+
+### FORM4_SHARP OFG (OFG BANCORP) - filed 2026-12-30, sealed 2026-12-31T10:32:19Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4_SHARP-0001434653-26-000010`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 43.06 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001434653-26-000010` by Garcia Rodriguez Roberto (director); purchases USD 79,574; top executive no; holding up +584.8%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001434653-26-000010.
+Twins (band+liq+mom+dd): SNDR 27.26, LFUS 387.82, SFBS 35.23, HTFL 43.18, BC 69.9, AVA 35.92, OXM 23.29, CNX 34.01, IBOC 57.87, GIL 33.96, INGR 85.12, HHH 72.66, SR 78.53, HTO 54.05, GLBE 37.09, SEB 3551.58, BOKF 112.02, TNET 60.82, PEGA 28.39, NGVT 54.99.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08; MECH_SECOND_BUY_20 p=0.51.
 
