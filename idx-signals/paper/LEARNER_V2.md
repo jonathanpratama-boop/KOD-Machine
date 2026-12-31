@@ -2,8 +2,8 @@
 
 Judged against a climatology twin of itself (how often each statement comes true per family), on skill statements only: beating the twins, the stated catalyst happening, both, and the stock's own pump, dump or pump and dump (each only when most of its twins did not make the same move). A call is right only when its whole thesis came true. Confidence opens only when a time-uniform lower bound on its weekly forward gain is above zero and the last half-year still shows skill.
 
-- As of 2026-12-31T00:26:50Z: 2109 forecasts sealed, 7404 forward-scored pairs
-- Coverage: 2080 of 2080 sets due since the first forecast; forecasts without an external timestamp: 0
+- As of 2026-12-31T10:32:54Z: 2119 forecasts sealed, 7404 forward-scored pairs
+- Coverage: 2086 of 2086 sets due since the first forecast; forecasts without an external timestamp: 0
 - Claim (raw beats the anchor, Brier gain per 4-week block, overlap-robust t): 5317 pairs, 2 blocks, t -1.59: **accumulating (no look reached)**
 
 | Gate (kind/horizon) | Earned confidence (alpha) | Observations | Mean gain | Proof (lower bound) | Recent lower bound |
