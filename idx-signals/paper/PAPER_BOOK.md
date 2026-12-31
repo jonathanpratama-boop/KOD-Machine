@@ -4,27 +4,27 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-31T23:07:32.515433Z; latest US scan session: 2026-12-31.
+- Assessed 2026-12-31T23:07:59.244064Z; latest US scan session: 2026-12-31.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-31T23:02:52Z (signal session 2026-12-31).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
 - SEC contact is configured in the checked execution context; successful source access and a sealed forecast still require verification.
 
-Generated 2026-12-31T23:07:32Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
+Generated 2026-12-31T23:07:59Z. Paper only: no orders, no money. Protocol: `research/PAPER_BOOK_v1/protocol.json`.
 
 ## The three plain answers
 
 - **What does it do?** For every US stock that just closed +30%, KOD says DONT_BUY when its dump-tomorrow probability is 0.46 or more, otherwise BUY_OK. The KOD book buys every BUY_OK at the next open and sells five sessions later; $1,000 a position, real costs.
-- **Evidence so far?** 734 spikes planned, 538 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
+- **Evidence so far?** 734 spikes planned, 557 trades closed. The verdict waits for the planned look at 300 closed trades; until then the numbers are a running tally.
 - **What counts as success?** Two separate questions, each at the planned look: DONT_BUY works if the skipped spikes do worse than the bought ones (95% bound below zero); the KOD book makes money if its average trade is above zero (95% bound above zero).
 
 ## The books
 
 | Book | What it holds | Positions | Open | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|---:|
-| KOD | every BUY_OK | 632 | 112 | 472 | 142 | $-31,737 | -6.72% |
-| ALL | every spike | 734 | 141 | 538 | 160 | $-39,977 | -7.43% |
-| AVOIDED | every DONT_BUY (kept out) | 102 | 29 | 66 | 18 | $-8,240 | -12.49% |
+| KOD | every BUY_OK | 632 | 96 | 486 | 146 | $-31,011 | -6.38% |
+| ALL | every spike | 734 | 120 | 557 | 166 | $-40,162 | -7.21% |
+| AVOIDED | every DONT_BUY (kept out) | 102 | 24 | 71 | 20 | $-9,152 | -12.89% |
 | OWNER | spikes you confirmed BUY | 0 | 0 | 0 | 0 | $+0 | - |
 
 ## Every spike
@@ -151,25 +151,25 @@ Generated 2026-12-31T23:07:32Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-23 | ARMP | 0.19 | BUY_OK | - | OPEN | - |
 | 2026-12-23 | AOMC | 0.25 | BUY_OK | - | OPEN | - |
 | 2026-12-23 | ALOY | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | ZBAO | 0.63 | DONT_BUY | - | OPEN | - |
-| 2026-12-22 | VBIO | 0.36 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | UAMY | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | SOC | 0.31 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | SNES | 0.21 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | SIF | 0.22 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | NCI | 0.61 | DONT_BUY | - | OPEN | - |
-| 2026-12-22 | NAMI | 0.25 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | KLXE | 0.25 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | JUNS | 0.70 | DONT_BUY | - | OPEN | - |
-| 2026-12-22 | HAIN | 0.31 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | FRGT | 0.67 | DONT_BUY | - | OPEN | - |
-| 2026-12-22 | FLD | 0.31 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | DFSC | 0.24 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | DAVA | 0.23 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | CPHI | 0.43 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | CELU | 0.32 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | AIMD | 0.31 | BUY_OK | - | OPEN | - |
-| 2026-12-22 | AATD | 0.48 | DONT_BUY | - | OPEN | - |
+| 2026-12-22 | ZBAO | 0.63 | DONT_BUY | - | TRADED | -21.74% |
+| 2026-12-22 | VBIO | 0.36 | BUY_OK | - | TRADED | -28.81% |
+| 2026-12-22 | UAMY | 0.21 | BUY_OK | - | TRADED | -6.57% |
+| 2026-12-22 | SOC | 0.31 | BUY_OK | - | TRADED | -5.45% |
+| 2026-12-22 | SNES | 0.21 | BUY_OK | - | TRADED | -6.02% |
+| 2026-12-22 | SIF | 0.22 | BUY_OK | - | TRADED | -0.29% |
+| 2026-12-22 | NCI | 0.61 | DONT_BUY | - | TRADED | -53.76% |
+| 2026-12-22 | NAMI | 0.25 | BUY_OK | - | TRADED | -18.57% |
+| 2026-12-22 | KLXE | 0.25 | BUY_OK | - | TRADED | -7.13% |
+| 2026-12-22 | JUNS | 0.70 | DONT_BUY | - | TRADED | +13.35% |
+| 2026-12-22 | HAIN | 0.31 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-22 | FRGT | 0.67 | DONT_BUY | - | TRADED | -32.84% |
+| 2026-12-22 | FLD | 0.31 | BUY_OK | - | TRADED | +116.17% |
+| 2026-12-22 | DFSC | 0.24 | BUY_OK | - | TRADED | +71.43% |
+| 2026-12-22 | DAVA | 0.23 | BUY_OK | - | TRADED | +11.30% |
+| 2026-12-22 | CPHI | 0.43 | BUY_OK | - | UNRESOLVABLE | - |
+| 2026-12-22 | CELU | 0.32 | BUY_OK | - | TRADED | +18.40% |
+| 2026-12-22 | AIMD | 0.31 | BUY_OK | - | TRADED | -21.84% |
+| 2026-12-22 | AATD | 0.48 | DONT_BUY | - | TRADED | +3.86% |
 | 2026-12-21 | XRX | 0.32 | BUY_OK | - | TRADED | +11.17% |
 | 2026-12-21 | WTF | 0.31 | BUY_OK | - | TRADED | +286.86% |
 | 2026-12-21 | VRAX | 0.38 | BUY_OK | - | UNRESOLVABLE | - |
@@ -181,7 +181,7 @@ Generated 2026-12-31T23:07:32Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-21 | OLB | 0.56 | DONT_BUY | - | TRADED | -20.01% |
 | 2026-12-21 | MYND | 0.26 | BUY_OK | - | TRADED | +2.12% |
 | 2026-12-21 | MODD | 0.22 | BUY_OK | - | TRADED | -17.53% |
-| 2026-12-21 | MEGL | 0.45 | BUY_OK | - | OPEN | - |
+| 2026-12-21 | MEGL | 0.45 | BUY_OK | - | TRADED | -13.09% |
 | 2026-12-21 | LXEH | 0.30 | BUY_OK | - | TRADED | -44.37% |
 | 2026-12-21 | KITT | 0.42 | BUY_OK | - | TRADED | -18.26% |
 | 2026-12-21 | KAPA | 0.47 | DONT_BUY | - | TRADED | +22.48% |
@@ -191,7 +191,7 @@ Generated 2026-12-31T23:07:32Z. Paper only: no orders, no money. Protocol: `rese
 | 2026-12-21 | GRSD | 0.24 | BUY_OK | - | TRADED | +6.47% |
 | 2026-12-21 | GOVX | 0.57 | DONT_BUY | - | TRADED | -16.95% |
 | 2026-12-21 | EUDA | 0.31 | BUY_OK | - | TRADED | -26.80% |
-| 2026-12-21 | DPU | 0.34 | BUY_OK | - | OPEN | - |
+| 2026-12-21 | DPU | 0.34 | BUY_OK | - | TRADED | -36.94% |
 | 2026-12-21 | DOGZ | 0.27 | BUY_OK | - | TRADED | -26.85% |
 | 2026-12-21 | DGNX | 0.24 | BUY_OK | - | TRADED | +9.74% |
 | 2026-12-21 | CURX | 0.34 | BUY_OK | - | TRADED | -29.86% |
@@ -848,15 +848,15 @@ The same books three ways. As frozen counts every planned spike. Known at the ti
 
 | Book | View | Positions | Closed | Wins | P&L | Average trade |
 |---|---|---:|---:|---:|---:|---:|
-| KOD | As frozen | 632 | 472 | 142 | $-31,737 | -6.72% |
-| KOD | Known at the time | 624 | 464 | 139 | $-29,841 | -6.43% |
-| KOD | Corrected | 601 | 443 | 129 | $-31,414 | -7.09% |
-| ALL | As frozen | 734 | 538 | 160 | $-39,977 | -7.43% |
-| ALL | Known at the time | 726 | 530 | 157 | $-38,082 | -7.19% |
-| ALL | Corrected | 681 | 491 | 141 | $-37,401 | -7.62% |
-| AVOIDED | As frozen | 102 | 66 | 18 | $-8,240 | -12.49% |
-| AVOIDED | Known at the time | 102 | 66 | 18 | $-8,240 | -12.49% |
-| AVOIDED | Corrected | 80 | 48 | 12 | $-5,986 | -12.47% |
+| KOD | As frozen | 632 | 486 | 146 | $-31,011 | -6.38% |
+| KOD | Known at the time | 624 | 478 | 143 | $-29,115 | -6.09% |
+| KOD | Corrected | 601 | 457 | 133 | $-30,688 | -6.72% |
+| ALL | As frozen | 734 | 557 | 166 | $-40,162 | -7.21% |
+| ALL | Known at the time | 726 | 549 | 163 | $-38,267 | -6.97% |
+| ALL | Corrected | 681 | 507 | 146 | $-37,079 | -7.31% |
+| AVOIDED | As frozen | 102 | 71 | 20 | $-9,152 | -12.89% |
+| AVOIDED | Known at the time | 102 | 71 | 20 | $-9,152 | -12.89% |
+| AVOIDED | Corrected | 80 | 50 | 13 | $-6,390 | -12.78% |
 | OWNER | As frozen | 0 | 0 | 0 | $+0 | - |
 | OWNER | Known at the time | 0 | 0 | 0 | $+0 | - |
 | OWNER | Corrected | 0 | 0 | 0 | $+0 | - |
