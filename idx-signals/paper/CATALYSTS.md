@@ -1,10 +1,10 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-30T23:50:14Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:27:55Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
-Sets 99 (FIRE 38, ABSTAIN 61) over 34 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 99, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 18; coverage gaps 2.
+Sets 101 (FIRE 38, ABSTAIN 63) over 34 signal sessions; events seen: SKIP_NOT_IN_UNIVERSE 40, SEALED 101, SKIP_NOT_OPERATING 19, SKIP_LATE 7, SKIP_NO_TICKER 11, SKIP_REPEAT_90D 18; coverage gaps 2.
 
 | Class | Paired | Sessions | Mean net | Mean diff vs twins | t | p (one-sided) |
 |---|---|---|---|---|---|---|
@@ -109,20 +109,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 
 ## Latest sets
 
-### SEC13D_V2 JOUT (JOHNSON OUTDOORS INC) - accepted 2026-12-29T16:08:25-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-SEC13D_V2-0000807249-26-000111`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 26.03 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0000807249-26-000111` by GAMCO INVESTORS, INC. ET AL; cover page max 4.5% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 242.8M from COVER_PAGE; parent CAT-SEC13D-0000807249-26-000111.
-Twins (band+liq+mom+dd): IMOS 36.63, FLXS 55.27, KRUS 20.01, LGIH 32.99, FNGD 26.63, SGP 26.26, WRLD 112.62, ROOT 37.38, CMPR 50.4, TBN 21.26, ADV 20.94, BXC 51.04, CTRN 36, RAPP 22.24, HVT 21.81, SPRB 34.77, OPY 79.44, INVX 21.85, HOV 49.86.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### SEC13D_V2 UTI (UNIVERSAL TECHNICAL INSTITUTE INC) - accepted 2026-12-29T16:22:01-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-SEC13D_V2-0001193125-26-513488`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 28.79 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001193125-26-513488` by Coliseum Capital Management, LLC; cover page max 6.42% of class; strong intent: none; Item 5(c): 24 price(s).
-Coverage **FIRE**; market value USD 1,586.3M from XBRL; parent CAT-SEC13D-0001193125-26-513488.
-Twins (band+liq+mom+dd): BEAM 27.03, PRG 46.87, PLUS 107.89, LINC 27.95, BCO 133.67, MYRG 322.74, BATRK 59.68, NHI 64.63, TRMD 40.68, PAGP 26.33, SOBO 37.08, BBNX 25.98, CURB 29.53, TRUP 39.44, COAG 48.7, NP 29.25, TRS 38.31, SGRY 27.69, CARG 32.86, MANE 148.84.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
 ### SEC13D_V2 NAGE (Niagen Bioscience, Inc.) - accepted 2026-12-29T17:00:03-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
 Set `CAT-SEC13D_V2-0001012975-26-001233`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 1.84 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
 Filing `0001012975-26-001233` by Fried Robert N; cover page max 6.1% of class; strong intent: none; Item 5(c): 0 price(s).
@@ -213,4 +199,18 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): CRBU 0.2842, DEFT 0.2529, OXSQ 0.5723, CGTX 0.605, CMPX 0.7195.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.38; FADE10_20 p=0.39; RUN30_20 p=0.25.
+
+### SEC13D CNTY (CENTURY CASINOS INC /CO/) - accepted 2026-12-30T19:43:10-05:00, sealed 2026-12-31T10:27:51Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D-0000911916-26-000083`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 0.588 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Filing `0000911916-26-000083` by HOETZINGER PETER; Item 4 intent words: none.
+Coverage **ABSTAIN** (MICROCAP); pre-entry move +0.00%, market value USD 16.5M, dilution filings 0.
+Twins (band+liq+mom+dd): MBOT 0.7848, PETS 0.8934, AUID 0.31, RUBI 0.8175, OPAL 0.86.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.13.
+
+### SEC13D MTXL (Eos SENOLYTIX, Inc.) - accepted 2026-12-30T20:09:23-05:00, sealed 2026-12-31T10:27:51Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D-0001493152-26-058925`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 10.51 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Filing `0001493152-26-058925` by Winograd Jerold; Item 4 intent words: none.
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 38.4M, dilution filings 1.
+Twins (band+liq+mom+dd): ACFN 15.9, RDIB 12.34, AKA 8.79, PCSA 15.43, CSBR 9.31.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.13.
 
