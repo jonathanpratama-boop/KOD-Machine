@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:27:55Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:29:01Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -47,11 +47,11 @@ Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 
 ## SEC13D_V2 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-SEC13D_V2-v1`)
 
-Sets 97 over 33 signal sessions; events seen: SEALED 97; coverage gaps 0.
+Sets 99 over 33 signal sessions; events seen: SEALED 99; coverage gaps 0.
 Decision sample: FIRE sets, window H20, 6 distinct entry week(s).
 - MEAN (signed edge over the twins) -11.34% over 23 pairs: **accumulating (no look reached)**
 - WIN_RATE 12 of 23 (52.2%): **accumulating (no look reached)**
-- Classes: ABSTAIN 49, FIRE 48
+- Classes: ABSTAIN 51, FIRE 48
 - Descriptive H20_ABSTAIN: -2.78% over 22 pairs
 - Descriptive H60_FIRE: n/a over 0 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,20 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 848 tags: 219 true, 3 unknown.
 
 ## Latest sets
-
-### SEC13D_V2 NAGE (Niagen Bioscience, Inc.) - accepted 2026-12-29T17:00:03-05:00, sealed 2026-12-29T23:10:46Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-SEC13D_V2-0001012975-26-001233`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 1.84 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001012975-26-001233` by Fried Robert N; cover page max 6.1% of class; strong intent: none; Item 5(c): 0 price(s).
-Coverage **FIRE**; market value USD 145.7M from XBRL; parent CAT-SEC13D-0001012975-26-001233.
-Twins (band+liq+mom+dd): TAOX 1.64, INDP 2.99, TII 1.48, TDUP 1.53, TGEN 1.77, NKLR 1.93, PSNY 2, IFRX 1.15, NTWK 4.06, CIA 3.03, HRZN 3.19, NTHI 3.12, ALGS 1.85, BWEN 2.2, SLI 1.04, LUCK 3.69, NRXS 4.8, SPAI 2.46, RGC 4.59, JRVR 2.78.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.12; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### DILUTION_8K AIM - event `0001493152-26-058554`, accepted 2026-12-29T09:28:22-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-DILUTION_8K-0001493152-26-058554`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 0.153 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +2.00%.
-Twins (band+liq+mom+dd): IBG 0.81, GXAI 0.371, LZMH 0.856, CRGO 0.681, RCON 0.9601.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
 
 ### DILUTION_8K ONFO - event `0001213900-26-133397`, accepted 2026-12-29T11:00:16-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
 Set `CAT-DILUTION_8K-0001213900-26-133397`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 0.3632 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
@@ -213,4 +199,18 @@ Filing `0001493152-26-058925` by Winograd Jerold; Item 4 intent words: none.
 Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 38.4M, dilution filings 1.
 Twins (band+liq+mom+dd): ACFN 15.9, RDIB 12.34, AKA 8.79, PCSA 15.43, CSBR 9.31.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.13.
+
+### SEC13D_V2 CNTY (CENTURY CASINOS INC /CO/) - accepted 2026-12-30T19:43:10-05:00, sealed 2026-12-31T10:28:57Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D_V2-0000911916-26-000083`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 0.588 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0000911916-26-000083` by HOETZINGER PETER; cover page max 4.9% of class; strong intent: none; Item 5(c): no transactions.
+Coverage **ABSTAIN** (MICROCAP); market value USD 16.5M from XBRL; parent CAT-SEC13D-0000911916-26-000083.
+Twins (band+liq+mom+dd): MBOT 0.7848, PETS 0.8934, AUID 0.31, RUBI 0.8175, OPAL 0.86, PSIG 0.374, NMG 0.7777, IHRT 0.4457, GRSD 0.5047, CHRS 0.5399, TAOP 0.2821, BZFD 0.545, WETO 0.6798, AIAI 0.4608, FTCI 0.9067, FFR 0.7046, FAMI 0.2406, PLAG 0.4105.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### SEC13D_V2 MTXL (Eos SENOLYTIX, Inc.) - accepted 2026-12-30T20:09:23-05:00, sealed 2026-12-31T10:28:57Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-SEC13D_V2-0001493152-26-058925`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 10.51 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
+Filing `0001493152-26-058925` by Winograd Jerold; cover page max 9.9905% of class; strong intent: none; Item 5(c): 4 price(s).
+Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 38.4M from XBRL; parent CAT-SEC13D-0001493152-26-058925.
+Twins (band+liq+mom+dd): JG 6.3, PLRZ 9.61, APLM 17.86, VHC 8.83, RDIB 12.34, AERT 6.75, ONMD 6, AIIR 7.25, PCSA 15.43, ELOX 13, MXC 8.94, GSIW 11.33, ACFN 15.9, UG 8, AKA 8.79, HDL 9.475, XLO 8.1.
+Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
