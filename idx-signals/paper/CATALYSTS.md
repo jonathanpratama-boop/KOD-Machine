@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:29:12Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2026-12-31T10:31:52Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -30,7 +30,7 @@ Sets 158 over 34 signal sessions; events seen: SEALED 158, SKIP_REPEAT_90D 135, 
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
-Sets 401 over 26 signal sessions; events seen: SEALED 401, SKIP_NOT_IN_UNIVERSE 27, SKIP_NOT_PURCHASE 22977, SKIP_LATE 300, SKIP_NO_TICKER 23, SKIP_NOT_OPERATING 23, SKIP_REPEAT_90D 227; coverage gaps 2.
+Sets 404 over 27 signal sessions; events seen: SEALED 404, SKIP_NOT_IN_UNIVERSE 28, SKIP_NOT_PURCHASE 23595, SKIP_LATE 308, SKIP_NO_TICKER 24, SKIP_NOT_OPERATING 24, SKIP_REPEAT_90D 231; coverage gaps 2.
 - MEAN (signed edge over the twins) -0.17% over 321 pairs: **FAIL (futility) at the n>=240 look**
 - WIN_RATE 160 of 321 (49.8%): **FAIL (futility) at the n>=240 look**
 
@@ -108,27 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 848 tags: 219 true, 3 unknown.
 
 ## Latest sets
-
-### DILUTION_8K ONFO - event `0001213900-26-133397`, accepted 2026-12-29T11:00:16-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-DILUTION_8K-0001213900-26-133397`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 0.3632 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move -11.41%.
-Twins (band+liq+mom+dd): CDTG 0.7503, MYSE 0.6104, YJ 1, EPSM 0.6253, MNOV 0.4027.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
-
-### DILUTION_8K AMBX - event `0001193125-26-513492`, accepted 2026-12-29T16:23:53-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-DILUTION_8K-0001193125-26-513492`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 15.5 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): FJDI 10, PBHC 17.855, CLYD 7.59, RACD 11.02, BDCI 10.27.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
-
-### DILUTION_8K GNSS - event `0001193125-26-513650`, accepted 2026-12-29T17:07:58-05:00, sealed 2026-12-29T23:11:10Z, cutoff 2026-12-30T14:15:00Z
-Set `CAT-DILUTION_8K-0001193125-26-513650`, scan `SCAN-US-2026-12-29-G2_RET30`; signal close 1.16 on 2026-12-29; entry: the entry session's opening print (2026-12-30). Windows: H20: entry +1, hold 20.
-Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
-Coverage **FIRE**; pre-entry move +0.00%.
-Twins (band+liq+mom+dd): VSA 1.36, BJDX 1.41, MDBH 1.07, AEI 1.3117, ALP 1.8.
-Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.36; FADE10_20 p=0.41; RUN30_20 p=0.24.
 
 ### SEC13D APO (Apollo Global Management, Inc.) - accepted 2026-12-30T16:47:58-05:00, sealed 2026-12-30T23:34:07Z, cutoff 2026-12-31T14:15:00Z
 Set `CAT-SEC13D-0000950142-26-003394`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 114.14 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
@@ -213,4 +192,25 @@ Filing `0001493152-26-058925` by Winograd Jerold; cover page max 9.9905% of clas
 Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 38.4M from XBRL; parent CAT-SEC13D-0001493152-26-058925.
 Twins (band+liq+mom+dd): JG 6.3, PLRZ 9.61, APLM 17.86, VHC 8.83, RDIB 12.34, AERT 6.75, ONMD 6, AIIR 7.25, PCSA 15.43, ELOX 13, MXC 8.94, GSIW 11.33, ACFN 15.9, UG 8, AKA 8.79, HDL 9.475, XLO 8.1.
 Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
+
+### FORM4 STRL (STERLING INFRASTRUCTURE, INC.) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4-0000874238-26-000130`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 285.62 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Form 4 `0000874238-26-000130` (1 filing(s)) by ROSE B ANDREW (director).
+Coverage **FIRE**; purchases USD 296,607, owners 1, top executive no, lag 7 days.
+Twins (band+liq+mom+dd): DINO 89.55, FIX 1174.53, CCJ 65.48, DY 174.19, SMTC 106.79.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
+
+### FORM4 VTS (Vitesse Energy, Inc.) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4-0001400706-26-000013`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 13.07 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Form 4 `0001400706-26-000013` (1 filing(s)) by Henderson James P (Chief Financial Officer).
+Coverage **FIRE**; purchases USD 131,700, owners 1, top executive yes, lag 0 days.
+Twins (band+liq+mom+dd): MBUU 19.76, FVRR 6.95, FPI 9.47, AMCX 9.26, CNNE 16.13.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
+
+### FORM4 OFG (OFG BANCORP) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
+Set `CAT-FORM4-0001434653-26-000010`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 43.06 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
+Form 4 `0001434653-26-000010` (1 filing(s)) by Garcia Rodriguez Roberto (director).
+Coverage **FIRE**; purchases USD 79,574, owners 1, top executive no, lag 2 days.
+Twins (band+liq+mom+dd): SNDR 27.26, LFUS 387.82, SFBS 35.23, HTFL 43.18, BC 69.9.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
 
