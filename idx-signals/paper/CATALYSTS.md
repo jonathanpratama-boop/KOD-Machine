@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T10:30:19Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T10:30:56Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -36,11 +36,11 @@ Sets 407 over 28 signal sessions; events seen: SEALED 407, SKIP_NOT_IN_UNIVERSE 
 
 ## FORM4_SHARP (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4_SHARP-v1`)
 
-Sets 404 over 27 signal sessions; events seen: SEALED 404; coverage gaps 0.
+Sets 407 over 28 signal sessions; events seen: SEALED 407; coverage gaps 0.
 Decision sample: FIRE sets, window H60, 0 distinct entry week(s).
 - MEAN (signed edge over the twins) n/a over 0 pairs: **accumulating (no look reached)**
 - WIN_RATE 0 of 0 (n/a): **accumulating (no look reached)**
-- Classes: ABSTAIN 193, FIRE 211
+- Classes: ABSTAIN 195, FIRE 212
 - Descriptive H20_FIRE: +0.41% over 183 pairs
 - Descriptive H20_ABSTAIN: -0.23% over 154 pairs
 - Descriptive H60_ABSTAIN: n/a over 0 pairs
@@ -108,27 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 867 tags: 228 true, 3 unknown.
 
 ## Latest sets
-
-### SEC13D_V2 MTXL (Eos SENOLYTIX, Inc.) - accepted 2026-12-30T20:09:23-05:00, sealed 2026-12-31T10:28:57Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D_V2-0001493152-26-058925`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 10.51 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0001493152-26-058925` by Winograd Jerold; cover page max 9.9905% of class; strong intent: none; Item 5(c): 4 price(s).
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); market value USD 38.4M from XBRL; parent CAT-SEC13D-0001493152-26-058925.
-Twins (band+liq+mom+dd): JG 6.3, PLRZ 9.61, APLM 17.86, VHC 8.83, RDIB 12.34, AERT 6.75, ONMD 6, AIIR 7.25, PCSA 15.43, ELOX 13, MXC 8.94, GSIW 11.33, ACFN 15.9, UG 8, AKA 8.79, HDL 9.475, XLO 8.1.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
-
-### FORM4 STRL (STERLING INFRASTRUCTURE, INC.) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-FORM4-0000874238-26-000130`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 285.62 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Form 4 `0000874238-26-000130` (1 filing(s)) by ROSE B ANDREW (director).
-Coverage **FIRE**; purchases USD 296,607, owners 1, top executive no, lag 7 days.
-Twins (band+liq+mom+dd): DINO 89.55, FIX 1174.53, CCJ 65.48, DY 174.19, SMTC 106.79.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
-
-### FORM4 VTS (Vitesse Energy, Inc.) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-FORM4-0001400706-26-000013`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 13.07 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Form 4 `0001400706-26-000013` (1 filing(s)) by Henderson James P (Chief Financial Officer).
-Coverage **FIRE**; purchases USD 131,700, owners 1, top executive yes, lag 0 days.
-Twins (band+liq+mom+dd): MBUU 19.76, FVRR 6.95, FPI 9.47, AMCX 9.26, CNNE 16.13.
-Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.08.
 
 ### FORM4 OFG (OFG BANCORP) - filed 2026-12-30, sealed 2026-12-31T10:31:45Z, cutoff 2026-12-31T14:15:00Z
 Set `CAT-FORM4-0001434653-26-000010`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 43.06 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
@@ -213,4 +192,25 @@ Form 4 `0001231919-26-001805` (1 filing(s)) by RA CAPITAL MANAGEMENT, L.P. (dire
 Coverage **FIRE**; purchases USD 1,862,337, owners 5, top executive no, lag 0 days.
 Twins (band+liq+mom+dd): AVBP 10.03, DBVT 8.28, MGTX 7.43, LOVE 6.2, QVCG 7.72.
 Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09.
+
+### FORM4_SHARP NESR (National Energy Services Reunited Corp.) - filed 2026-12-31, sealed 2027-01-01T10:30:53Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4_SHARP-0000947871-26-001151`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 21.21 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0000947871-26-001151` by Al-Nowais Yousif Mohammed Ali Nasser (director); purchases USD 10,126,325; top executive no; holding up +204.4%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0000947871-26-001151.
+Twins (band+liq+mom+dd): GPI 250.64, ECO 96.16, ARQT 32.21, LNTH 102.35, CWST 96.39, BATRK 58.195, PSN 55.38, MLAB 147.97, NOVT 140.63, TDS 33.5, CHEF 116.28, CTRI 24.29, RELX 42.54, FMS 21.23, ATRO 71.925, FOX 65.56, XERS 20.95, DNLI 21.72, HNI 49.3, OPLN 36.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09; MECH_SECOND_BUY_20 p=0.55.
+
+### FORM4_SHARP MPU (Mega Matrix Inc) - filed 2026-12-31, sealed 2027-01-01T10:30:53Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4_SHARP-0001213900-26-134633`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 6.765 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001213900-26-134633` by Demir Yaman (director); purchases USD 114,950; top executive no; holding up n/a.
+Coverage **FIRE**; dilution filings 0; routine owners 0 of 1; parent CAT-FORM4-0001213900-26-134633.
+Twins (band+liq+mom+dd): RNAC 5.54, PCYO 8.67, CMT 18, JRSH 5.92, LMNR 9.29, RMBI 12.76, ACOG 8.06, INBK 19.94, FNRN 13.74, OPHC 7.38, OPTX 7.29, BSET 17.1, AFRI 11.23, KWY 7.26, RNA 6.31, AMBX 14.15, KRO 6.48, EVI 17.18, PHAR 10.85, MKTW 17.56.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09; MECH_SECOND_BUY_20 p=0.55.
+
+### FORM4_SHARP BBTX (Bambusa Therapeutics, Inc.) - filed 2026-12-31, sealed 2027-01-01T10:30:53Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4_SHARP-0001231919-26-001805`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 13.88 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M20: 20 sessions.
+Form 4 `0001231919-26-001805` by RA CAPITAL MANAGEMENT, L.P. (director), RA Capital Healthcare Fund LP (director), RA Capital Nexus Fund III, L.P. (director), Kolchinsky Peter (director), Shah Rajeev M. (director); purchases USD 1,862,337; top executive no; holding up +2.1%.
+Coverage **ABSTAIN** (NOT_SHARP); dilution filings 0; routine owners 0 of 5; parent CAT-FORM4-0001231919-26-001805.
+Twins (band+liq+mom+dd): AVBP 10.03, DBVT 8.28, MGTX 7.43, LOVE 6.2, QVCG 7.72, KURA 6.68, DSGN 8.13, CLPT 6.28, HELP 7.675, AEVA 9.175, BETR 9.89, IPX 11.85, SES 6.4, LTGO 11.15, GPRK 7.74, HNRG 9.2, ZUMZ 10.73, ARVN 5.78, GLSI 15.46, CAL 9.07.
+Cone: BEATS_TWINS_60 p=0.50; GAIN0_60 p=0.50; BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09; MECH_SECOND_BUY_20 p=0.55.
 
