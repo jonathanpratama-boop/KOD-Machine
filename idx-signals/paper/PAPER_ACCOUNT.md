@@ -4,7 +4,7 @@
 
 **PARTIAL_INPUT — The latest US scan has unscanned names; full input coverage cannot be claimed.**
 
-- Assessed 2026-12-31T23:08:54.945593Z; latest US scan session: 2026-12-31.
+- Assessed 2027-01-01T23:02:11.732364Z; latest US scan session: 2026-12-31.
 - Latest compatible LEARNER v2.4 forecast: 2026-12-31T23:02:52Z (signal session 2026-12-31).
 - Eligible sets awaiting forecasts: 0; historical sets missed before cutoff: 32.
 - Existing plan and account totals below are historical records, not proof that new input is flowing.
