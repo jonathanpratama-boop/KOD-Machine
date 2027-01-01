@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T23:02:40Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T23:03:13Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -94,7 +94,7 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 | FORM4_SHARP | GAIN0_20 | 337 | 0.36 | 0.50 | 0.36 | 0.250 | 0.250 |
 | FORM4_SHARP | FADE10_20 | 337 | 0.30 | 0.50 | 0.35 | 0.250 | 0.250 |
 | FORM4_SHARP | RUN30_20 | 337 | 0.09 | 0.50 | 0.10 | 0.250 | 0.250 |
-| FORM4_SHARP | MECH_SECOND_BUY_20 | 270 | 0.55 | 0.50 | n/a | 0.250 | 0.250 |
+| FORM4_SHARP | MECH_SECOND_BUY_20 | 272 | 0.56 | 0.50 | n/a | 0.250 | 0.250 |
 | SEC13D_V2 | GAIN0_20 | 47 | 0.36 | 0.55 | 0.35 | 0.266 | 0.250 |
 | SEC13D_V2 | BEATS_TWINS_20 | 47 | 0.49 | 0.50 | n/a | 0.250 | 0.250 |
 | SEC13D_V2 | FADE10_20 | 47 | 0.40 | 0.50 | 0.44 | 0.250 | 0.250 |
