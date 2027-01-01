@@ -1,6 +1,6 @@
 # Catalyst Register
 
-Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T10:28:54Z). Nothing here is a result until a look is reached.
+Protocol `KOD-CATALYST-REGISTER-v1` (sha256 `fd027bbdd1a5`), `research/CATALYST_REGISTER_v1/PROTOCOL.md`. Paper only; derived from `paper/catalysts.jsonl` (generated 2027-01-01T10:30:19Z). Nothing here is a result until a look is reached.
 
 ## SEC13D (counted at each look)
 
@@ -30,7 +30,7 @@ Sets 163 over 35 signal sessions; events seen: SEALED 163, SKIP_REPEAT_90D 139, 
 
 ## FORM4 (counted at each look; direction +1; `KOD-CATALYST-FAMILY-FORM4-v1`)
 
-Sets 404 over 27 signal sessions; events seen: SEALED 404, SKIP_NOT_IN_UNIVERSE 28, SKIP_NOT_PURCHASE 23595, SKIP_LATE 308, SKIP_NO_TICKER 24, SKIP_NOT_OPERATING 24, SKIP_REPEAT_90D 231; coverage gaps 2.
+Sets 407 over 28 signal sessions; events seen: SEALED 407, SKIP_NOT_IN_UNIVERSE 28, SKIP_NOT_PURCHASE 23880, SKIP_LATE 308, SKIP_NO_TICKER 24, SKIP_NOT_OPERATING 25, SKIP_REPEAT_90D 232; coverage gaps 2.
 - MEAN (signed edge over the twins) -0.29% over 337 pairs: **FAIL (futility) at the n>=240 look**
 - WIN_RATE 170 of 337 (50.4%): **FAIL (futility) at the n>=240 look**
 
@@ -108,27 +108,6 @@ Families SEC13D, DILUTION_8K, FORM4, parents only, one record per set; the paire
 867 tags: 228 true, 3 unknown.
 
 ## Latest sets
-
-### SEC13D CNTY (CENTURY CASINOS INC /CO/) - accepted 2026-12-30T19:43:10-05:00, sealed 2026-12-31T10:27:51Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D-0000911916-26-000083`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 0.588 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Filing `0000911916-26-000083` by HOETZINGER PETER; Item 4 intent words: none.
-Coverage **ABSTAIN** (MICROCAP); pre-entry move +0.00%, market value USD 16.5M, dilution filings 0.
-Twins (band+liq+mom+dd): MBOT 0.7848, PETS 0.8934, AUID 0.31, RUBI 0.8175, OPAL 0.86.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.13.
-
-### SEC13D MTXL (Eos SENOLYTIX, Inc.) - accepted 2026-12-30T20:09:23-05:00, sealed 2026-12-31T10:27:51Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D-0001493152-26-058925`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 10.51 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20.
-Filing `0001493152-26-058925` by Winograd Jerold; Item 4 intent words: none.
-Coverage **ABSTAIN** (DILUTION_RECENT, MICROCAP); pre-entry move +0.00%, market value USD 38.4M, dilution filings 1.
-Twins (band+liq+mom+dd): ACFN 15.9, RDIB 12.34, AKA 8.79, PCSA 15.43, CSBR 9.31.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.38; RUN30_20 p=0.13.
-
-### SEC13D_V2 CNTY (CENTURY CASINOS INC /CO/) - accepted 2026-12-30T19:43:10-05:00, sealed 2026-12-31T10:28:57Z, cutoff 2026-12-31T14:15:00Z
-Set `CAT-SEC13D_V2-0000911916-26-000083`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 0.588 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
-Filing `0000911916-26-000083` by HOETZINGER PETER; cover page max 4.9% of class; strong intent: none; Item 5(c): no transactions.
-Coverage **ABSTAIN** (MICROCAP); market value USD 16.5M from XBRL; parent CAT-SEC13D-0000911916-26-000083.
-Twins (band+liq+mom+dd): MBOT 0.7848, PETS 0.8934, AUID 0.31, RUBI 0.8175, OPAL 0.86, PSIG 0.374, NMG 0.7777, IHRT 0.4457, GRSD 0.5047, CHRS 0.5399, TAOP 0.2821, BZFD 0.545, WETO 0.6798, AIAI 0.4608, FTCI 0.9067, FFR 0.7046, FAMI 0.2406, PLAG 0.4105.
-Cone: GAIN0_20 p=0.55; BEATS_TWINS_20 p=0.50; FADE10_20 p=0.40; RUN30_20 p=0.13; GAIN0_60 p=0.50; BEATS_TWINS_60 p=0.50; MECH_13DA_UP_60 p=0.50.
 
 ### SEC13D_V2 MTXL (Eos SENOLYTIX, Inc.) - accepted 2026-12-30T20:09:23-05:00, sealed 2026-12-31T10:28:57Z, cutoff 2026-12-31T14:15:00Z
 Set `CAT-SEC13D_V2-0001493152-26-058925`, scan `SCAN-US-2026-12-30-G2_RET30`; signal close 10.51 on 2026-12-30; entry: the entry session's opening print (2026-12-31). Windows: H20: entry +1, hold 20; H60: entry +1, hold 60; M60: 60 calendar days.
@@ -213,4 +192,25 @@ Direction -1; protocol `KOD-CATALYST-FAMILY-DILUTION_8K-v1`.
 Coverage **FIRE**; pre-entry move +0.00%.
 Twins (band+liq+mom+dd): ORIQ 10.55, ETSS 10.06, PLCI 10.02, HBIO 8.77, AIFU 13.86.
 Cone: LOSES_TO_TWINS_20 p=0.55; GAIN0_20 p=0.38; FADE10_20 p=0.39; RUN30_20 p=0.25.
+
+### FORM4 NESR (National Energy Services Reunited Corp.) - filed 2026-12-31, sealed 2027-01-01T10:30:12Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4-0000947871-26-001151`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 21.21 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20.
+Form 4 `0000947871-26-001151` (1 filing(s)) by Al-Nowais Yousif Mohammed Ali Nasser (director).
+Coverage **FIRE**; purchases USD 10,126,325, owners 1, top executive no, lag 1 days.
+Twins (band+liq+mom+dd): GPI 250.64, ECO 96.16, ARQT 32.21, LNTH 102.35, CWST 96.39.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09.
+
+### FORM4 MPU (Mega Matrix Inc) - filed 2026-12-31, sealed 2027-01-01T10:30:12Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4-0001213900-26-134633`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 6.765 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20.
+Form 4 `0001213900-26-134633` (1 filing(s)) by Demir Yaman (director).
+Coverage **FIRE**; purchases USD 114,950, owners 1, top executive no, lag 1 days.
+Twins (band+liq+mom+dd): RNAC 5.54, PCYO 8.67, CMT 18, JRSH 5.92, LMNR 9.29.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09.
+
+### FORM4 BBTX (Bambusa Therapeutics, Inc.) - filed 2026-12-31, sealed 2027-01-01T10:30:12Z, cutoff 2027-01-04T14:15:00Z
+Set `CAT-FORM4-0001231919-26-001805`, scan `SCAN-US-2026-12-31-G2_RET30`; signal close 13.88 on 2026-12-31; entry: the entry session's opening print (2027-01-04). Windows: H20: entry +1, hold 20.
+Form 4 `0001231919-26-001805` (1 filing(s)) by RA CAPITAL MANAGEMENT, L.P. (director), RA Capital Healthcare Fund LP (director), RA Capital Nexus Fund III, L.P. (director), Kolchinsky Peter (director), Shah Rajeev M. (director).
+Coverage **FIRE**; purchases USD 1,862,337, owners 5, top executive no, lag 0 days.
+Twins (band+liq+mom+dd): AVBP 10.03, DBVT 8.28, MGTX 7.43, LOVE 6.2, QVCG 7.72.
+Cone: BEATS_TWINS_20 p=0.50; GAIN0_20 p=0.36; FADE10_20 p=0.30; RUN30_20 p=0.09.
 
